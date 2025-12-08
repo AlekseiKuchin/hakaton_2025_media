@@ -2,12 +2,19 @@
 
 
 ### Быстрый запуск:
-git clone  
+git clone git@github.com:AlekseiKuchin/hakaton_2025_media.git  
 cd hakaton_2025  
 Установить uv: pip install uv  
-uv init  
 uv sync  
+docker compose up -d  
 
+В файле main.py указать количество страниц и категорию новостей в аргументе category. Допустимые значения:  
+ - "business"  # Бизнес  
+ - "policy" # Политика  
+ - "economy" # Экономика  
+ - "incidents" # Происшествия  
+
+и запустить uv run python main.py
 
 ### Структура проекта:
 

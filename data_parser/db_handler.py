@@ -7,13 +7,13 @@ from psycopg2.extensions import connection
 from psycopg2.extras import DictCursor
 
 class DatabaseHandler:
-    def __init__(self, db_config: dict):
+    def __init__(self, db_config: dict, source_name: str):
         """
         Инициализация обработчика БД.
         db_config: словарь с параметрами подключения.
         """
         self.conn = self._get_conn(db_config)
-        self.source_name = "report.az"
+        self.source_name = source_name
 
     def _get_conn(self, db_config: dict) -> connection:
         return psycopg2.connect(
@@ -21,10 +21,6 @@ class DatabaseHandler:
             **db_config
         )
 
-    def calc_hash(self, text: str) -> str:
-        norm = " ".join(text.strip().split())
-        return hashlib.sha256(norm.encode("utf-8")).hexdigest()
-    
     def create_table(self) -> None:
         """
         Создаём таблицу, если ранее не создана.
@@ -40,7 +36,6 @@ class DatabaseHandler:
                     text TEXT NOT NULL,
                     published_at TIMESTAMP,
                     language VARCHAR(10),
-                    content_hash VARCHAR(64),
                     created_at TIMESTAMP DEFAULT NOW(),
                     updated_at TIMESTAMP DEFAULT NOW()
                 );
@@ -55,20 +50,18 @@ class DatabaseHandler:
         text: str,
         published_at: Optional[datetime],
     ) -> None:
-        content_hash = self.calc_hash(text)
         with self.conn.cursor() as cur:
             cur.execute("""
                 INSERT INTO articles (
                     source_name, category_code, url, title, text,
-                    published_at, language, content_hash
-                ) VALUES (%s, %s, %s, %s, %s, %s, 'az', %s)
+                    published_at, language
+                ) VALUES (%s, %s, %s, %s, %s, %s, 'az')
                 ON CONFLICT (url) DO UPDATE SET
                     title = EXCLUDED.title,
                     text = EXCLUDED.text,
                     published_at = COALESCE(EXCLUDED.published_at, articles.published_at),
-                    content_hash = EXCLUDED.content_hash,
                     updated_at = NOW()
-            """, (self.source_name, section_code, url, title, text, published_at, content_hash))
+            """, (self.source_name, section_code, url, title, text, published_at))
             print(f"✓ Вставлено/обновлено: {cur.rowcount} строк(а)")
         self.conn.commit()
 

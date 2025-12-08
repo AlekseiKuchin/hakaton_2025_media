@@ -1,31 +1,28 @@
 import time
-
 from .db_handler import DatabaseHandler
 from .html_parser import HtmlParser
-
+from .site_configs import SITE_CONFIGS
 class NewsCrawler:
-    SECTION_MAP = {
-        "biznes": "biznes-xeberleri", # Бизнес
-        "siyaset": "siyasi-xeberler", #Политика
-        "iqtisadiyyat": "iqtisadiyyat-xeberleri", #Экономика
-        "cemiyyet": "cemiyyet" #Происшествия
-    }
-    BASE_URL = "https://report.az"
 
-    db_handler: "DatabaseHandler"
-    html_parser: "HtmlParser"
-
-    def __init__(self, db_config: dict) -> None:
-        self.db_handler = DatabaseHandler(db_config)
-        self.html_parser = HtmlParser()
+    def __init__(self, db_config: dict, site: str = "report.az") -> None:
+        if site not in SITE_CONFIGS:
+            raise ValueError(f"Unknown site '{site}'. Available: {list(SITE_CONFIGS.keys())}")
+        
+        self.site = site
+        self.config = SITE_CONFIGS[site]
+        self.base_url = f"https://{site}"
+        self.db_handler = DatabaseHandler(db_config, source_name=site)
+        self.html_parser = HtmlParser(site=site)
         self.seen_urls: set[str] = set()
 
-    def crawl_section(self, max_pages: int = 10, category: str = "biznes") -> None:
-        if category not in self.SECTION_MAP:
-            raise ValueError(f"Неизвестная категория '{category}'. Доступные: {list(self.SECTION_MAP.keys())}")
+    def crawl_section(self,
+                      max_pages: int = 10,
+                      category: str = "biznes") -> None:
+        if category not in self.config["section_map"]:
+            raise ValueError(f"Неизвестная категория '{category}'. Доступные: {list(self.config['section_map'].keys())}")
 
-        section_path = self.SECTION_MAP[category]
-        section_url = f"{self.BASE_URL}/{section_path}"
+        section_path = self.config["section_map"][category]
+        section_url = f"{self.base_url}/{section_path}/"
 
         category_code = category
         self.seen_urls.clear()
@@ -33,7 +30,12 @@ class NewsCrawler:
         page = 1
 
         while page <= max_pages:
-            list_url = section_url if page == 1 else f"{section_url}/page/{page}"
+            if page == 1:
+                list_url = section_url
+            else:
+                paging = self.config["paging_format"].format(page=page)
+                list_url = f"{section_url}{paging}"
+            
             print(f"\nСтраница листинга: {list_url}")
             soup = self.html_parser.get_soup(list_url)
             if not soup:

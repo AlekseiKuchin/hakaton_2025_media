@@ -8,5 +8,17 @@ if __name__ == "__main__":
         "host": "localhost",
         "port": 5432,
     }
-    crawler = NewsCrawler(db_config)
-    crawler.crawl_section(max_pages=20, category="biznes")
+    
+    # For report.az
+    crawler_report = NewsCrawler(db_config, site="report.az")
+    crawler_report.crawl_section(max_pages=1,
+                                 category="business")
+    
+    # For az.trend.az
+    crawler_trend = NewsCrawler(db_config, site="az.trend.az")
+    crawler_trend.crawl_section(max_pages=1,
+                                category="policy")
+
+    crawler_1news = NewsCrawler(db_config, site="1news.az")
+    crawler_1news.crawl_section(max_pages=1,
+                                category="incidents")
