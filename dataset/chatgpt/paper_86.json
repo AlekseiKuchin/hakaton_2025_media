@@ -1,0 +1,78 @@
+{
+  "article_id": 86,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251210114434443-ABB-bu-defe-sehiyye-sektorunu-arashdirdi",
+  "title": "ABB bu dəfə səhiyyə sektorunu araşdırdı!",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "ABB",
+        "org_type": "bank",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "ABB daha bir araşdırma-hesabatını ictimaiyyətlə bölüşüb.",
+          "Azərbaycanda bu təcrübəni ilk dəfə məhz ABB tətbiq edib.",
+          "ABB-nin müasir, faydalı və universal məhsul və xidmətləri barədə məlumatları Bankın filial və şöbələrindən, https://abb-bank.az/ rəsmi internet səhifəsindən və ya 937 nömrəli Məlumat Mərkəzindən, həmçinin sosial şəbəkələrdəki korporativ səhifələrindən əldə etmək olar."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bu baxımdan Azərbaycanın səhiyyə sektorundakı vəziyyətin təhlili də çox aktualdır.",
+          "ABB-nin təqdim etdiyi hesabatda ölkəmizin demoqrafik göstəriciləri, səhiyyə xərcləri, insanların ömür müddəti, xəstəliklərdən ölüm səbəbləri, xəstə vətəndaşların sayı, müalicə-profilaktika xidmətləri və s. ilə bağlı detallı məlumatlar, sektorda aparılan islahatları dəstəkləyən təkliflər var.",
+          "Azərbaycanda bu təcrübəni ilk dəfə məhz ABB tətbiq edib."
+        ]
+      },
+      {
+        "name": "bütün dünya",
+        "country": null,
+        "evidence_sentences": [
+          "Hazırda dünya sürətlə artan xroniki və yoluxucu xəstəliklər, demoqrafik yaşlanma, institusional resursların məhdudluğu kimi ciddi çağırışlarla üz-üzədir.",
+          "2050-ci ilə qədər bütün dünyada yaşı 60-dan çox olan əhali sayının 2 milyardı keçəcəyi gözlənilir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "report_publication",
+      "description": "ABB səhiyyə sektoruna həsr olunmuş yeni araşdırma-hesabat hazırlayıb və ictimaiyyətə təqdim edib, hesabatda Azərbaycanın demoqrafik göstəriciləri, səhiyyə xərcləri və sektorda islahatları dəstəkləyən təkliflər yer alıb.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "ABB"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "ABB daha bir araşdırma-hesabatını ictimaiyyətlə bölüşüb.",
+        "Bankın hazırladığı yeni hesabat səhiyyə sektoruna həsr edilib.",
+        "ABB-nin təqdim etdiyi hesabatda ölkəmizin demoqrafik göstəriciləri, səhiyyə xərcləri, insanların ömür müddəti, xəstəliklərdən ölüm səbəbləri, xəstə vətəndaşların sayı, müalicə-profilaktika xidmətləri və s. ilə bağlı detallı məlumatlar, sektorda aparılan islahatları dəstəkləyən təkliflər var.",
+        "Maraqlı tərəflər üçün faydalı olan bu cür araşdırma-hesabatların hazırlanması bir çox xarici bankların geniş istifadə etdiyi təcrübədir. Azərbaycanda bu təcrübəni ilk dəfə məhz ABB tətbiq edib."
+      ]
+    },
+    {
+      "event_type": "trend_analysis",
+      "description": "Məqalədə bütün dünyada xroniki və yoluxucu xəstəliklərin artması, demoqrafik yaşlanma və 2050-ci ilə qədər 60 yaşdan yuxarı əhalinin sayının 2 milyardı keçəcəyi proqnozu kimi qlobal səhiyyə çağırışları təsvir olunur.",
+      "date": "2050",
+      "location": "bütün dünya",
+      "participants_persons": [],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Hazırda dünya sürətlə artan xroniki və yoluxucu xəstəliklər, demoqrafik yaşlanma, institusional resursların məhdudluğu kimi ciddi çağırışlarla üz-üzədir.",
+        "Ürək-damar xəstəlikləri, xərçəng və diabet kimi qeyri-yoluxucu xəstəliklərin genişlənməsi, peyvənd təminatındakı fasilələr və antimikrob müqavimətinin yüksəlməsi ölkələrin səhiyyə sistemlərinin dayanıqlılığını zəiflədir.",
+        "2050-ci ilə qədər bütün dünyada yaşı 60-dan çox olan əhali sayının 2 milyardı keçəcəyi gözlənilir.",
+        "Bu da uzunmüddətli tibbi xidmətlərə və inkişaf etmiş diaqnostik imkanlara tələbatı kəskin artıracaq."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,252 @@
+{
+  "article_id": 127,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251204090935523-Bu-gun-dehshetli-Guneshli-yatagi-faciesinden-10-il-otur",
+  "title": "Bu gün dəhşətli “Günəşli yatağı” faciəsindən 10 il ötür",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Respublikasının Prezidenti",
+        "role_in_story": "\"Günəşli\" yatağındakı qəza ilə əlaqədar Azərbaycanda 6 dekabrı matəm günü elan edib.",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Hadisə ilə əlaqədar olaraq Azərbaycan Respublikası Prezident İlham Əliyevin qərarı ilə Azərbaycanda 6 dekabr matəm günü elan olunub."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "SOCAR",
+        "org_type": "dövlət neft şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "SOCAR-ın rəsmi açıqlamasında bildirilib ki, su altındakı 10 saylı platformanın qaz kəməri qasırğa səbəbindən zədələnib və nəticədə yanğın baş verib."
+        ]
+      },
+      {
+        "name": "Dövlət Neft Şirkəti",
+        "org_type": "dövlət neft şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "6 dekabr tarixində səhər radələrində Dövlət Neft Şirkətinin yaydığı məlumatda qeyd edilib ki, xilasetmə işləri fasiləsiz olaraq davam edir."
+        ]
+      },
+      {
+        "name": "Fövqəladə Hallar Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qəza baş verəndən qısa müddət sonra Fövqəladə Hallar Nazirliyinin \"Günəşli\" yatağında növbədə olan \"Vixr-9\" yanğınsöndürən gəmisi, daha sonra isə \"Vixr-5\" yanğınsöndürən, \"Avior\" dalğıc gəmiləri özülə yaxınlaşaraq dərhal əməliyyata başlayıb."
+        ]
+      },
+      {
+        "name": "AZAL",
+        "org_type": "aviasiya şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "FHN-in həmin xilasedicilərinin bir qrupu AZAL-a məxsus helikopterlə, digər qrupu isə \"Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi\" QSC-yə məxsus \"Müslüm Maqomayev\" gəmisi ilə özülə çıxıb, qayıqdan 26 nəfər, özüldən üç nəfəri təxliyə edərək həmin gəmiyə götürüb."
+        ]
+      },
+      {
+        "name": "Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi QSC",
+        "org_type": "dövlət gəmiçiliyi şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "FHN-in həmin xilasedicilərinin bir qrupu AZAL-a məxsus helikopterlə, digər qrupu isə \"Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi\" QSC-yə məxsus \"Müslüm Maqomayev\" gəmisi ilə özülə çıxıb, qayıqdan 26 nəfər, özüldən üç nəfəri təxliyə edərək həmin gəmiyə götürüb."
+        ]
+      },
+      {
+        "name": "Vixr-9",
+        "org_type": "yanğınsöndürən gəmi",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qəza baş verəndən qısa müddət sonra Fövqəladə Hallar Nazirliyinin \"Günəşli\" yatağında növbədə olan \"Vixr-9\" yanğınsöndürən gəmisi, daha sonra isə \"Vixr-5\" yanğınsöndürən, \"Avior\" dalğıc gəmiləri özülə yaxınlaşaraq dərhal əməliyyata başlayıb."
+        ]
+      },
+      {
+        "name": "Vixr-5",
+        "org_type": "yanğınsöndürən gəmi",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qəza baş verəndən qısa müddət sonra Fövqəladə Hallar Nazirliyinin \"Günəşli\" yatağında növbədə olan \"Vixr-9\" yanğınsöndürən gəmisi, daha sonra isə \"Vixr-5\" yanğınsöndürən, \"Avior\" dalğıc gəmiləri özülə yaxınlaşaraq dərhal əməliyyata başlayıb."
+        ]
+      },
+      {
+        "name": "Avior",
+        "org_type": "dalğıc gəmisi",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qəza baş verəndən qısa müddət sonra Fövqəladə Hallar Nazirliyinin \"Günəşli\" yatağında növbədə olan \"Vixr-9\" yanğınsöndürən gəmisi, daha sonra isə \"Vixr-5\" yanğınsöndürən, \"Avior\" dalğıc gəmiləri özülə yaxınlaşaraq dərhal əməliyyata başlayıb."
+        ]
+      },
+      {
+        "name": "Topaz-Diqnizi",
+        "org_type": "gəmi",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Eyni zamanda \"Topaz-Diqnizi\", \"Endeavour\", \"Protektor\", \"Lənkəran\" gəmiləri də yanğınsöndürmə və xilasetmə işlərinə cəlb olunub."
+        ]
+      },
+      {
+        "name": "Endeavour",
+        "org_type": "gəmi",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Eyni zamanda \"Topaz-Diqnizi\", \"Endeavour\", \"Protektor\", \"Lənkəran\" gəmiləri də yanğınsöndürmə və xilasetmə işlərinə cəlb olunub."
+        ]
+      },
+      {
+        "name": "Protektor",
+        "org_type": "gəmi",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Eyni zamanda \"Topaz-Diqnizi\", \"Endeavour\", \"Protektor\", \"Lənkəran\" gəmiləri də yanğınsöndürmə və xilasetmə işlərinə cəlb olunub."
+        ]
+      },
+      {
+        "name": "Lənkəran",
+        "org_type": "gəmi",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Eyni zamanda \"Topaz-Diqnizi\", \"Endeavour\", \"Protektor\", \"Lənkəran\" gəmiləri də yanğınsöndürmə və xilasetmə işlərinə cəlb olunub."
+        ]
+      },
+      {
+        "name": "Müslüm Maqomayev",
+        "org_type": "gəmi",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "FHN-in həmin xilasedicilərinin bir qrupu AZAL-a məxsus helikopterlə, digər qrupu isə \"Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi\" QSC-yə məxsus \"Müslüm Maqomayev\" gəmisi ilə özülə çıxıb, qayıqdan 26 nəfər, özüldən üç nəfəri təxliyə edərək həmin gəmiyə götürüb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Günəşli yatağı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bu gün \"Günəşli\" yatağında baş verən faciədən on il ötür."
+        ]
+      },
+      {
+        "name": "10 saylı Dərin Dəniz Özülü",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Faciə neft yatağının 10 saylı Dərin Dəniz Özülündə baş verib."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Hadisə ilə əlaqədar olaraq Azərbaycan Respublikası Prezident İlham Əliyevin qərarı ilə Azərbaycanda 6 dekabr matəm günü elan olunub."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "sənaye qəzası və yanğın",
+      "description": "2015-ci il 4 dekabrda \"Günəşli\" yatağının 10 saylı Dərin Dəniz Özülündə qaz kəmərinin qasırğa səbəbindən zədələnməsi nəticəsində güclü yanğın baş verib, 63 nəfər zərər çəkib, 16 nəfər həlak olub, 16 nəfər itkin düşüb.",
+      "date": "2015-12-04",
+      "location": "Günəşli yatağı, 10 saylı Dərin Dəniz Özülü, Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "SOCAR"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "1news.azxatırladır ki, yanğın 2015-ci ilin 4 dekabrında baş verib.",
+        "Faciə neft yatağının 10 saylı Dərin Dəniz Özülündə baş verib.",
+        "Nəticədə 63 nəfər zərər çəkib. Onlardan 16-sı həlak olub, 16-sı itkin düşüb.",
+        "SOCAR-ın rəsmi açıqlamasında bildirilib ki, su altındakı 10 saylı platformanın qaz kəməri qasırğa səbəbindən zədələnib və nəticədə yanğın baş verib."
+      ]
+    },
+    {
+      "event_type": "yanğınsöndürmə və ilkin xilasetmə əməliyyatı",
+      "description": "Qəza baş verəndən qısa müddət sonra Fövqəladə Hallar Nazirliyinin və digər gəmilərin iştirakı ilə platformada yanğınsöndürmə və xilasetmə əməliyyatları başlayıb.",
+      "date": "2015-12-04",
+      "location": "Günəşli yatağı, 10 saylı Dərin Dəniz Özülü, Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Fövqəladə Hallar Nazirliyi",
+        "Vixr-9",
+        "Vixr-5",
+        "Avior",
+        "Topaz-Diqnizi",
+        "Endeavour",
+        "Protektor",
+        "Lənkəran"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Qəza baş verəndən qısa müddət sonra Fövqəladə Hallar Nazirliyinin \"Günəşli\" yatağında növbədə olan \"Vixr-9\" yanğınsöndürən gəmisi, daha sonra isə \"Vixr-5\" yanğınsöndürən, \"Avior\" dalğıc gəmiləri özülə yaxınlaşaraq dərhal əməliyyata başlayıb.",
+        "Eyni zamanda \"Topaz-Diqnizi\", \"Endeavour\", \"Protektor\", \"Lənkəran\" gəmiləri də yanğınsöndürmə və xilasetmə işlərinə cəlb olunub."
+      ]
+    },
+    {
+      "event_type": "təxliyə əməliyyatı",
+      "description": "5 dekabrda ikinci xilasetmə qayığındakı işçilərin təxliyəsi həyata keçirilib, AZAL helikopteri və \"Müslüm Maqomayev\" gəmisi vasitəsilə ümumilikdə 33 nəfər təxliyə olunub, bir nəfərin cəsədi sudan çıxarılıb.",
+      "date": "2015-12-05",
+      "location": "Günəşli yatağı, 10 saylı Dərin Dəniz Özülü, Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Fövqəladə Hallar Nazirliyi",
+        "AZAL",
+        "Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi QSC",
+        "Müslüm Maqomayev"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "5 dekabr tarixində ikinci xilasetmə qayığındakı işçilərin təxliyə edilməsi əməliyyatı həyata keçirilib.",
+        "FHN-in həmin xilasedicilərinin bir qrupu AZAL-a məxsus helikopterlə, digər qrupu isə \"Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi\" QSC-yə məxsus \"Müslüm Maqomayev\" gəmisi ilə özülə çıxıb, qayıqdan 26 nəfər, özüldən üç nəfəri təxliyə edərək həmin gəmiyə götürüb.",
+        "Beləliklə, 33 nəfər təxliyə edilib, bir nəfərin isə cəsədi sudan çıxarılıb."
+      ]
+    },
+    {
+      "event_type": "xilasetmə işlərinin davam etməsi",
+      "description": "6 dekabr səhər saatlarınadək Dövlət Neft Şirkətinin məlumatına görə, qəza rayonunda xilasetmə işləri fasiləsiz davam etdirilib.",
+      "date": "2015-12-06",
+      "location": "Günəşli yatağı, 10 saylı Dərin Dəniz Özülü, Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Neft Şirkəti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "6 dekabr tarixində səhər radələrində Dövlət Neft Şirkətinin yaydığı məlumatda qeyd edilib ki, xilasetmə işləri fasiləsiz olaraq davam edir."
+      ]
+    },
+    {
+      "event_type": "matəm günü elan edilməsi",
+      "description": "\"Günəşli\" yatağındakı faciə ilə bağlı Prezident İlham Əliyevin qərarı ilə Azərbaycanda 6 dekabr matəm günü elan edilib.",
+      "date": "2015-12-06",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Hadisə ilə əlaqədar olaraq Azərbaycan Respublikası Prezident İlham Əliyevin qərarı ilə Azərbaycanda 6 dekabr matəm günü elan olunub."
+      ]
+    }
+  ],
+  "risks": []
+}

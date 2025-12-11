@@ -1,0 +1,58 @@
+{
+  "article_id": 30,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128446.html",
+  "title": "Prezident İlham Əliyev Donald Trampa təşəkkür edib",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Prezident",
+        "role_in_story": "Donald Trampa təşəkkür məktubu ünvanlayan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyev Amerika Birləşmiş Ştatlarının Prezidenti Donald Trampa məktub ünvanlayıb."
+        ]
+      },
+      {
+        "name": "Donald Tramp",
+        "position": "Amerika Birləşmiş Ştatlarının Prezidenti",
+        "role_in_story": "Məktubun ünvanlandığı şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyev Amerika Birləşmiş Ştatlarının Prezidenti Donald Trampa məktub ünvanlayıb."
+        ]
+      }
+    ],
+    "organizations": [],
+    "locations": [
+      {
+        "name": "Amerika Birləşmiş Ştatları",
+        "country": "Amerika Birləşmiş Ştatları",
+        "evidence_sentences": [
+          "Prezident İlham Əliyev Amerika Birləşmiş Ştatlarının Prezidenti Donald Trampa məktub ünvanlayıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Diplomatik yazışma",
+      "description": "Prezident İlham Əliyev ABŞ Prezidenti Donald Trampa məktub ünvanlayaraq ona təşəkkür edib.",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "İlham Əliyev",
+        "Donald Tramp"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Prezident İlham Əliyev Amerika Birləşmiş Ştatlarının Prezidenti Donald Trampa məktub ünvanlayıb."
+      ]
+    }
+  ],
+  "risks": []
+}

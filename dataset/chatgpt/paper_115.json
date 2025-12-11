@@ -1,0 +1,82 @@
+{
+  "article_id": 115,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251205020458393-Cloudflare-istifade-eden-bir-chox-veb-resurslarinda-muveqqeti-dayanma-bash-verib",
+  "title": "“Cloudflare” istifadə edən bir çox veb resurslarında müvəqqəti dayanma baş verib",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Cloudflare",
+        "org_type": "texnoloji şirkət / bulud xidməti təminatçısı",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu gün \"Cloudflare\"in qlobal infrastrukturunda müşahidə olunan fasilələr nəticəsində ölkəmizdə \"Cloudflare\"xidmətindən istifadə edən bir çox veb resurslarında müvəqqəti dayanma baş verib.",
+          "Bildirilir ki, dayanmalara səbəb kimi \"Cloudflar\"in son günlərdə \"Aisuru botnet\" tərəfindən həyata keçirilən rekord həcmli DDoS hücumlarını dəf etməsi ilə əlaqəli yük artımı göstərilir.",
+          "Şirkət hücumları neytrallaşdırsa da, qlobal trafikdə yaranan dalğalanmalar bəzi lokal resursların əlçatanlığında qısamüddətli problemlərə səbəb olub."
+        ]
+      },
+      {
+        "name": "Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Elektron Təhlükəsizlik Xidməti (ETX)",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu barədə Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Elektron Təhlükəsizlik Xidməti (ETX) məlumat yayıb."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu barədə Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Elektron Təhlükəsizlik Xidməti (ETX) məlumat yayıb."
+        ]
+      },
+      {
+        "name": "Aisuru botnet",
+        "org_type": "botnet / kiberqrup",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bildirilir ki, dayanmalara səbəb kimi \"Cloudflar\"in son günlərdə \"Aisuru botnet\" tərəfindən həyata keçirilən rekord həcmli DDoS hücumlarını dəf etməsi ilə əlaqəli yük artımı göstərilir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "ölkəmiz",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bu gün \"Cloudflare\"in qlobal infrastrukturunda müşahidə olunan fasilələr nəticəsində ölkəmizdə \"Cloudflare\"xidmətindən istifadə edən bir çox veb resurslarında müvəqqəti dayanma baş verib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "kibertəhlükəsizlik insidenti və xidmət dayanması",
+      "description": "\"Cloudflare\"in qlobal infrastrukturunda baş verən fasilələr və \"Aisuru botnet\" tərəfindən həyata keçirilən rekord həcmli DDoS hücumlarının dəf edilməsi ilə bağlı yük artımı nəticəsində Azərbaycanda \"Cloudflare\" xidmətindən istifadə edən bir çox veb resurslarında müvəqqəti dayanma qeydə alınıb, lakin sonradan xidmətlər tam bərpa edilib.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Cloudflare",
+        "Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Elektron Təhlükəsizlik Xidməti (ETX)",
+        "Aisuru botnet"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bu gün \"Cloudflare\"in qlobal infrastrukturunda müşahidə olunan fasilələr nəticəsində ölkəmizdə \"Cloudflare\"xidmətindən istifadə edən bir çox veb resurslarında müvəqqəti dayanma baş verib.",
+        "Bildirilir ki, dayanmalara səbəb kimi \"Cloudflar\"in son günlərdə \"Aisuru botnet\" tərəfindən həyata keçirilən rekord həcmli DDoS hücumlarını dəf etməsi ilə əlaqəli yük artımı göstərilir.",
+        "Şirkət hücumları neytrallaşdırsa da, qlobal trafikdə yaranan dalğalanmalar bəzi lokal resursların əlçatanlığında qısamüddətli problemlərə səbəb olub.",
+        "Hazırda xidmətlər tam bərpa edilib və sabit fəaliyyət göstərir."
+      ]
+    }
+  ],
+  "risks": []
+}

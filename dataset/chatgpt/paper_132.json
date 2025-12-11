@@ -1,0 +1,119 @@
+{
+  "article_id": 132,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251203012906310-Yasamalda-yanginda-helak-olan-Konul-Velibeylinin-qizi-komadan-ayilib",
+  "title": "Yasamalda yanğında həlak olan Könül Vəlibəylinin qızı komadan ayılıb",
+  "entities": {
+    "persons": [
+      {
+        "name": "Ləman Qulamova",
+        "position": null,
+        "role_in_story": "Yasamalda yanğında xəsarət almış və Yeni Klinikanın Reanimasiya şöbəsində müalicə olunan pasiyent",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Noyabrın 21-də Yasamal rayonu, M.Seyidov küçəsində yerləşən yaşayış binasında baş vermiş yanğında xəsarət almış 2000-ci il təvəllüdlü Ləman Qulamovanın vəziyyəti açıqlanıb.",
+          "\"Xəstə koma vəziyyətindən çıxıb, süni tənəffüs aparatından ayrılıb, huşu açıqdır və adekvatdır.",
+          "Bildirilib ki, onun Yeni Klinikanın Reanimasiya şöbəsində müalicəsi davam etdirilir."
+        ]
+      },
+      {
+        "name": "Könül Vəlibəyli",
+        "position": null,
+        "role_in_story": "Yasamalda yanğında həlak olan və komadan ayılan Ləman Qulamovanın anası",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Yasamalda yanğında həlak olan Könül Vəlibəylinin qızı komadan ayılıb"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Yeni Klinika",
+        "org_type": "xəstəxana",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az APA-ya istinadən xəbər verir ki, bu barədə Yeni Klinikadan məlumat verilib.",
+          "Bildirilib ki, onun Yeni Klinikanın Reanimasiya şöbəsində müalicəsi davam etdirilir."
+        ]
+      },
+      {
+        "name": "APA",
+        "org_type": "xəbər agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az APA-ya istinadən xəbər verir ki, bu barədə Yeni Klinikadan məlumat verilib."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "xəbər saytı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az APA-ya istinadən xəbər verir ki, bu barədə Yeni Klinikanın məlumat verilib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Yasamal rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Noyabrın 21-də Yasamal rayonu, M.Seyidov küçəsində yerləşən yaşayış binasında baş vermiş yanğında xəsarət almış 2000-ci il təvəllüdlü Ləman Qulamovanın vəziyyəti açıqlanıb."
+        ]
+      },
+      {
+        "name": "M.Seyidov küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Noyabrın 21-də Yasamal rayonu, M.Seyidov küçəsində yerləşən yaşayış binasında baş vermiş yanğında xəsarət almış 2000-ci il təvəllüdlü Ləman Qulamovanın vəziyyəti açıqlanıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "yanğın",
+      "description": "Yasamal rayonu, M.Seyidov küçəsində yerləşən yaşayış binasında yanğın nəticəsində Ləman Qulamova xəsarət alıb və anası Könül Vəlibəyli həlak olub.",
+      "date": "2025-11-21",
+      "location": "Yasamal rayonu, M.Seyidov küçəsi",
+      "participants_persons": [
+        "Ləman Qulamova",
+        "Könül Vəlibəyli"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Noyabrın 21-də Yasamal rayonu, M.Seyidov küçəsində yerləşən yaşayış binasında baş vermiş yanğında xəsarət almış 2000-ci il təvəllüdlü Ləman Qulamovanın vəziyyəti açıqlanıb.",
+        "Yasamalda yanğında həlak olan Könül Vəlibəylinin qızı komadan ayılıb"
+      ]
+    },
+    {
+      "event_type": "tibbi_vəziyyət_yenilənməsi",
+      "description": "Yanğında xəsarət alan Ləman Qulamovanın Yeni Klinikanın Reanimasiya şöbəsində müalicəsi davam edir, o, koma vəziyyətindən çıxıb və süni tənəffüs aparatından ayrılıb.",
+      "date": null,
+      "location": "Yeni Klinika",
+      "participants_persons": [
+        "Ləman Qulamova"
+      ],
+      "participants_organizations": [
+        "Yeni Klinika",
+        "APA",
+        "1news.az"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bildirilib ki, onun Yeni Klinikanın Reanimasiya şöbəsində müalicəsi davam etdirilir.",
+        "Hazırda pasiyentin vəziyyəti ağır stabildir.",
+        "\"Xəstə koma vəziyyətindən çıxıb, süni tənəffüs aparatından ayrılıb, huşu açıqdır və adekvatdır.",
+        "Bununla belə, yüksək axımlı oksigen müalicəsi ilə tənəffüs dəstəyi davam etdirilir\", - məlumatda qeyd olunub.",
+        "Tənəffüs patterni (xəstənin nəfəs alıb-vermə tərzinin xarakteri) hələlik tam normallaşmadığından, intensiv müayinə və müalicə tədbirləri planlı şəkildə davam etdirilir."
+      ]
+    }
+  ],
+  "risks": []
+}

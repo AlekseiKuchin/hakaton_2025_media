@@ -1,0 +1,109 @@
+{
+  "article_id": 36,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128414.html",
+  "title": "Azərbaycan Biznesinin İnkişafı Fondu Açıq Səhmdar Cəmiyyətinə çevrilib - FƏRMAN",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Prezident",
+        "role_in_story": "Fərmanı imzalayan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trend xəbər verir ki, bununla bağlı Prezident İlham Əliyev Fərman imzalayıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Biznesinin İnkişafı Fondu",
+        "org_type": "publik hüquqi şəxs",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dövlət qeydiyyatına alınana qədər Fond fəaliyyətini publik hüquqi şəxs kimi davam etdirəcək.",
+          "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC eyni adlı publik hüquqi şəxsin hüquqi varisidir"
+        ]
+      },
+      {
+        "name": "İqtisadiyyat Nazirliyi",
+        "org_type": "nazirlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Fərmana əsasən, İqtisadiyyat Nazirliyinin tabeliyindəki Fond ASC-yə çevrilmə yolu ilə yenidən təşkil edilib"
+        ]
+      },
+      {
+        "name": "Müşahidə Şurası",
+        "org_type": "idarəetmə orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Cəmiyyətin fəaliyyətinə ümumi rəhbərliyi 5 üzvdən ibarət Müşahidə Şurası həyata keçirəcək"
+        ]
+      },
+      {
+        "name": "İdarə Heyəti",
+        "org_type": "idarəetmə orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "cari idarəetmə isə sədr və 4 müavinindən ibarət İdarə Heyəti tərəfindən təmin ediləcək"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Fərmanla Cəmiyyətin ümumi yığıncağının səlahiyyətləri Azərbaycan Respublikasının Prezidentinə, İqtisadiyyat Nazirliyinə və Müşahidə Şurasına bölünüb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "reorganization",
+      "description": "Azərbaycan Biznesinin İnkişafı Fondunun Açıq Səhmdar Cəmiyyətinə çevrilməsi",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Biznesinin İnkişafı Fondu",
+        "İqtisadiyyat Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan Biznesinin İnkişafı Fondu Açıq Səhmdar Cəmiyyətinə çevrilib.",
+        "Fərmana əsasən, İqtisadiyyat Nazirliyinin tabeliyindəki Fond ASC-yə çevrilmə yolu ilə yenidən təşkil edilib"
+      ]
+    },
+    {
+      "event_type": "governance_change",
+      "description": "Cəmiyyətin idarəetmə strukturunun təşkili və səlahiyyətlərin bölüşdürülməsi",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Müşahidə Şurası",
+        "İdarə Heyəti",
+        "İqtisadiyyat Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Cəmiyyətin fəaliyyətinə ümumi rəhbərliyi 5 üzvdən ibarət Müşahidə Şurası həyata keçirəcək, cari idarəetmə isə sədr və 4 müavinindən ibarət İdarə Heyəti tərəfindən təmin ediləcək.",
+        "Fərmanla Cəmiyyətin ümumi yığıncağının səlahiyyətləri Azərbaycan Respublikasının Prezidentinə, İqtisadiyyat Nazirliyinə və Müşahidə Şurasına bölünüb."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,97 @@
+{
+  "article_id": 136,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251203124057717-Mesafeden-distant-ish-emek-muqavilesiyle-tenzimlenecek",
+  "title": "Məsafədən (distant) iş əmək müqaviləsiylə tənzimlənəcək",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Milli Məclisin Regional məsələlər komitəsi",
+        "org_type": "parlament komitəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az APA-ya istinadən xəbər verir ki, bununla bağlı təklif layihəsi Milli Məclisin Regional məsələlər komitəsinin bugünkü iclasında müzakirə olunub."
+        ]
+      },
+      {
+        "name": "Əmək Məcəlləsi",
+        "org_type": "qanunvericilik aktı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Əmək Məcəlləsinə \"Məsafədən (distant) iş\" anlayışı əlavə edilir.",
+          "Qeyd edilib ki, Əmək Məcəlləsi işəgötürənin xammalından (materialından), istehsal vasitələrindən istifadə etməklə əmək funksiyasını öz evində, habelə məsafədən (distant) iş formasında yerinə yetirən işçilərə də şamil edilir."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az APA-ya istinadən xəbər verir ki, bununla bağlı təklif layihəsi Milli Məclisin Regional məsələlər komitəsinin bugünkü iclasında müzakirə olunub."
+        ]
+      },
+      {
+        "name": "APA",
+        "org_type": "xəbər agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az APA-ya istinadən xəbər verir ki, bununla bağlı təklif layihəsi Milli Məclisin Regional məsələlər komitəsinin bugünkü iclasında müzakirə olunub."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "komitə iclası",
+      "description": "Milli Məclisin Regional məsələlər komitəsinin bugünkü iclasında Əmək Məcəlləsinə \"Məsafədən (distant) iş\" anlayışının əlavə olunmasına dair təklif layihəsi müzakirə edilib.",
+      "date": null,
+      "location": "Milli Məclis",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milli Məclisin Regional məsələlər komitəsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "1news.az APA-ya istinadən xəbər verir ki, bununla bağlı təklif layihəsi Milli Məclisin Regional məsələlər komitəsinin bugünkü iclasında müzakirə olunub."
+      ]
+    },
+    {
+      "event_type": "qanunvericilik dəyişikliyi təklifi",
+      "description": "Əmək Məcəlləsinin 3-cü maddəsinə işçilərin əmək funksiyalarının məsafədən (distant) iş formasında yerinə yetirilməsi üçün \"Məsafədən (distant) iş\" anlayışının əlavə edilməsi təklif olunub və bu sahədə qanunvericiliyin formalaşdırılması prioritet istiqamət kimi müəyyən edilib.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milli Məclisin Regional məsələlər komitəsi",
+        "Əmək Məcəlləsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Sənəddə vurğulanıb ki, prioritet istiqamət olaraq işçilərin əmək funksiyalarının distant iş formasında yerinə yetirilməsi sahəsi üzrə qanunvericiliyin formalaşdırılması müəyyən etmək, bu xüsusda işçilərin distant iş formasında əmək funksiyasının yerinə yetirilməsinin hüquqi əsasının yaradılmasını təmin etmək məqsədilə Məcəllənin 3-cü maddəsinə \"Məsafədən (distant) iş\" anlayışı gətirilib."
+      ]
+    },
+    {
+      "event_type": "əmək münasibətlərinin tənzimlənməsi",
+      "description": "Əmək Məcəlləsinin tətbiq dairəsinin genişləndirilməsi ilə işəgötürənin xammalından və istehsal vasitələrindən istifadə etməklə əmək funksiyasını öz evində və ya məsafədən (distant) iş formasında yerinə yetirən işçilər də Məcəllənin tələblərinə şamil edilir.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Əmək Məcəlləsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Qeyd edilib ki, Əmək Məcəlləsi işəgötürənin xammalından (materialından), istehsal vasitələrindən istifadə etməklə əmək funksiyasını öz evində, habelə məsafədən (distant) iş formasında yerinə yetirən işçilərə də şamil edilir."
+      ]
+    }
+  ],
+  "risks": []
+}

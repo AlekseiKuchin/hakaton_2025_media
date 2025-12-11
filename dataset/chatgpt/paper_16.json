@@ -1,0 +1,76 @@
+{
+  "article_id": 16,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/orxan-memmedov-texnologiya-tehlukesizliyi-guclendirdiyi-qeder-yeni-riskler-de-yaradir",
+  "title": "Orxan Məmmədov: \"Texnologiya təhlükəsizliyi gücləndirdiyi qədər yeni risklər də yaradır\"",
+  "entities": {
+    "persons": [
+      {
+        "name": "Orxan Məmmədov",
+        "position": "İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyinin İdarə Heyətinin sədri",
+        "role_in_story": "Sənaye Təhlükəsizliyi Zirvəsi 2025-də sənaye təhlükəsizliyi və müasir texnologiyaların yaratdığı yeni risklər barədə çıxış edən rəsmi şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyinin İdarə Heyətinin sədri Orxan Məmmədov \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib.",
+          "O. Məmmədov bildirib ki, sənaye təhlükəsizliyi artıq yalnız əməyin mühafizəsi ilə məhdudlaşmır, eyni zamanda sağlamlıq və ətraf mühitin qorunmasını da əhatə edir"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyi",
+        "org_type": "dövlət agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyinin İdarə Heyətinin sədri Orxan Məmmədov \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib."
+        ]
+      },
+      {
+        "name": "İqtisadiyyat Nazirliyi",
+        "org_type": "nazirlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyinin İdarə Heyətinin sədri Orxan Məmmədov \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib."
+        ]
+      },
+      {
+        "name": "Sənaye Təhlükəsizliyi Zirvəsi 2025",
+        "org_type": "tədbir",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyinin İdarə Heyətinin sədri Orxan Məmmədov \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "çıxış",
+      "description": "Orxan Məmmədov Sənaye Təhlükəsizliyi Zirvəsi 2025-də müasir texnologiyaların sənaye təhlükəsizliyinə təsiri və yaratdığı yeni risklər, habelə KOB-larda təhlükəsiz istehsalat mühitinin əhəmiyyəti barədə çıxış edib.",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "Orxan Məmmədov"
+      ],
+      "participants_organizations": [
+        "İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyi",
+        "İqtisadiyyat Nazirliyi",
+        "Sənaye Təhlükəsizliyi Zirvəsi 2025"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Müasir texnologiyaların istehsal prosesinə sürətlə inteqrasiyası sənaye təhlükəsizliyinin təmin olunmasında yeni imkanlarla yanaşı, yeni risklər də formalaşdırır.",
+        "xəbər verir ki, bunu İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyinin İdarə Heyətinin sədri Orxan Məmmədov \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib.",
+        "O. Məmmədov bildirib ki, sənaye təhlükəsizliyi artıq yalnız əməyin mühafizəsi ilə məhdudlaşmır, eyni zamanda sağlamlıq və ətraf mühitin qorunmasını da əhatə edir: \"Bu da təhlükəsizlik anlayışının daha geniş məzmun kəsb etdiyini göstərir.",
+        "O bildirib ki, KOB-lar üçün təhlükəsizlik yalnız öhdəlik deyil, həm də uzunmüddətli inkişaf üçün iqtisadi üstünlükdür: \"Lakin mikro və kiçik müəssisələrin maliyyə imkanlarının məhdudluğu, informasiya və təcrübə çatışmazlığı bu sahədə müəyyən çətinliklər yaradır\"."
+      ]
+    }
+  ],
+  "risks": []
+}

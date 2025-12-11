@@ -1,0 +1,417 @@
+{
+  "article_id": 129,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251203113543391-Ramiz-Mehdiyev-barede-her-kese-belli-heqiqet-ve-ya-yashatdigini-yashamadan-olmezsen",
+  "title": "Ramiz Mehdiyev barədə hər kəsə bəlli həqiqət, və ya yaşatdığını yaşamadan ölməzsən",
+  "entities": {
+    "persons": [
+      {
+        "name": "Ramiz Mehdiyev",
+        "position": null,
+        "role_in_story": "Gültəkin Hacıbəylinin siyasi karyerasına təsir etdiyi, ona Bakıda mənzil və deputat mandatı verdiyi, həmçinin müxtəlif cinayətlər və xəyanətlərdə ittiham olunan şəxs",
+        "risk_types": [
+          "corruption_bribery",
+          "conflict_of_interest"
+        ],
+        "evidence_sentences": [
+          "Müsahibəsində Ramiz Mehdiyevi “kristal” şəxs adlandıran Hacıbəyli bunun qarşılığını da artıqlaması ilə alıb.",
+          "Bu günlərdə mediada yayımlanan xəbərdə sübut olundu ki, Mehdiyev ona Bakının mərkəzində 179 və 178 kvadrat metrlik 2 ev hədiyyə edib, eyni zamanda 2 dəfə də mandat sahibi olub.",
+          "Bəlkə də Allah Ramiz Mehdiyevə 87 il ömrü ona görə verdi ki, etdiyi bütün cinayətlər və xəyanətlər üzə çıxsın."
+        ]
+      },
+      {
+        "name": "Gültəkin Hacıbəyli",
+        "position": "keçmiş Milli Məclis deputatı, blogger",
+        "role_in_story": "Ramiz Mehdiyevin dəstəyi ilə Milli Məclisə deputat olduğu, ondan mənzil və mandat aldığı, həm hakimiyyət, həm də müxalifət dövrlərində Mehdiyevə işlədiyi iddia olunan siyasətçi",
+        "risk_types": [
+          "corruption_bribery",
+          "conflict_of_interest"
+        ],
+        "evidence_sentences": [
+          "Universitetdə adi müəllim olan Gültəkin Hacıbəylinin siyasətdə parlaması birbaşa Mehdiyevin hakimiyyətdə at oynatdığı dövrə təsadüf edir.",
+          "Qərb Universitetində müəllim işləyən Hacıbəyli cəmi 27 yaşında ölkənin ən ali tribunasına - Milli Məclisə deputat seçilir.",
+          "Müsahibəsində Ramiz Mehdiyevi “kristal” şəxs adlandıran Hacıbəyli bunun qarşılığını da artıqlaması ilə alıb.",
+          "Bu günlərdə mediada yayımlanan xəbərdə sübut olundu ki, Mehdiyev ona Bakının mərkəzində 179 və 178 kvadrat metrlik 2 ev hədiyyə edib, eyni zamanda 2 dəfə də mandat sahibi olub.",
+          "Sadiqlik o qədər güclü olub, daha sonra müxalifətə keçib, yenə də ona “işləyib”."
+        ]
+      },
+      {
+        "name": "Əli Kərimli",
+        "position": null,
+        "role_in_story": "Milli Şurada parlayan sima kimi təqdim olunan, hakimiyyəti zorla ələ keçirməyə çalışmaqda ittiham olunan müxalifət siyasətçisi",
+        "risk_types": [
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "Daha sonra o siyasətdən getdiyini açıqladı və Milli Şuranın sədri Cəmil Həsənli seçildi, parlayan simaları isə Əli Kərimli və Gültəkin Hacıbəyli oldu.",
+          "Hakimiyyətə gəlmək üçün rəngdən rəngə bürünən, şeytanla belə əməkdaşlığa hazır olan Əli Kərimli elə bu yolla hakimiyyəti zorla ələ keçirməyə çalışıb."
+        ]
+      },
+      {
+        "name": "Rüstəm İbrahimbəyov",
+        "position": "Milyarderlər İttifaqının və Milli Şuranın ilk sədri",
+        "role_in_story": "Milyarderlər İttifaqının parlayan ulduzu və Milli Şuranın ilk sədri kimi təqdim olunan müxalif xadim",
+        "risk_types": [
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "İlk sədri isə Milyarderlər İttifaqının parlayan ulduzu Rüstəm İbrahimbəyov oldu.",
+          "“Milyarderlər İttifaqı”nın 2013-cü il seçkiləri ərəfəsində qurulması heç də təsadüfi deyildi. Niyyət aydın idi: Rusiyada yaşayan milyarderlər maddi yardım göstərəcək, Azərbaycan daxilindəki müxalif qüvvələr də hakimiyyətə siyasi təzyiq edəcək və hakimiyyəti ələ keçirəcək."
+        ]
+      },
+      {
+        "name": "Cəmil Həsənli",
+        "position": "Milli Şuranın sədri",
+        "role_in_story": "Rüstəm İbrahimbəyov siyasətdən getdikdən sonra Milli Şuranın sədri seçilən şəxs",
+        "risk_types": [
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "Daha sonra o siyasətdən getdiyini açıqladı və Milli Şuranın sədri Cəmil Həsənli seçildi, parlayan simaları isə Əli Kərimli və Gültəkin Hacıbəyli oldu.",
+          "Bu qurum 2013-cü il prezident seçkiləri ərəfəsində müxalifət partiya və təşkilatlarını bir araya gətirmək üçün formalaşdırılmış geniş koalisiya idi."
+        ]
+      },
+      {
+        "name": "Hacibey Heyderli",
+        "position": "yazar",
+        "role_in_story": "Məqalənin müəllifi, hadisələri və şəxsləri təhlil edən və ittihamlar irəli sürən şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Müəllif: Hacibey Heyderli"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Milyarderlər İttifaqı / Rusiya Azərbaycanlıları Təşkilatları İttifaqı (RATİ)",
+        "org_type": "siyasi-diaspor təşkilatı",
+        "country": "Azərbaycan",
+        "risk_types": [
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "Bütün bunların fonunda 2012-ci ilin sonlarında Azərbaycanda Milyarderlər İttifaqı - rəsmi adıyla Rusiya Azərbaycanlıları Təşkilatları İttifaqı (RATİ) yarandı.",
+          "Əsl məqsəd isə Rusiyada yaşayan varlı azərbaycanlıları (milyarderləri) bir çətir altında birləşdirərək Azərbaycanın daxili siyasətinə təsir etmək və hakimiyyəti zorla ələ keçirmək idi.",
+          "“Milyarderlər İttifaqı” qısa müddət ərzində mətbuatda ifşa olunduğuna və Rusiyanın planı olduğu üzə çıxdıqdan sonra özlərini Demokratik Qüvvələrin Milli Şurası adlandıraraq yeni libasa büründü və yeni təşkilat yarandı."
+        ]
+      },
+      {
+        "name": "Demokratik Qüvvələrin Milli Şurası",
+        "org_type": "müxalifət koalisiyası",
+        "country": "Azərbaycan",
+        "risk_types": [
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "“Milyarderlər İttifaqı” qısa müddət ərzində mətbuatda ifşa olunduğuna və Rusiyanın planı olduğu üzə çıxdıqdan sonra özlərini Demokratik Qüvvələrin Milli Şurası adlandıraraq yeni libasa büründü və yeni təşkilat yarandı.",
+          "Bu qurum 2013-cü il prezident seçkiləri ərəfəsində müxalifət partiya və təşkilatlarını bir araya gətirmək üçün formalaşdırılmış geniş koalisiya idi.",
+          "Elə 2019-cu ildən sonra (Mehdiyevin işdən çıxdığı dövr) Milli Şuranın heç bir aksiya və mitinq keçirmədiyi də bir daha onu sübut edir ki, bu qüvvələrin hərəkətverici qüvvəsi məhz Gültəkin Hacıbəyli olub."
+        ]
+      },
+      {
+        "name": "Azərbaycan Xalq Cəbhəsi Partiyası (AXCP)",
+        "org_type": "siyasi partiya",
+        "country": "Azərbaycan",
+        "risk_types": [
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "Milli Şuranın tərkibində olan əsas siyasi partiyalar isə Azərbaycan Xalq Cəbhəsi Partiyası (AXCP) və Müsavat Partiyası idi."
+        ]
+      },
+      {
+        "name": "Müsavat Partiyası",
+        "org_type": "siyasi partiya",
+        "country": "Azərbaycan",
+        "risk_types": [
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "Milli Şuranın tərkibində olan əsas siyasi partiyalar isə Azərbaycan Xalq Cəbhəsi Partiyası (AXCP) və Müsavat Partiyası idi."
+        ]
+      },
+      {
+        "name": "NİDA Gənclər Hərəkatı",
+        "org_type": "gənclər hərəkatı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“facebook” söyüşçül gənclərin (xüsusən NİDA Gənclər Hərəkatı) tribunası çevrilmişdi, hakimiyyəti müdafiə edən şəxslər ən ağır təhqir və təhdidlərə məruz qalırdı."
+        ]
+      },
+      {
+        "name": "Milli Məclis",
+        "org_type": "parlament",
+        "country": "Azərbaycan",
+        "risk_types": [
+          "corruption_bribery",
+          "conflict_of_interest"
+        ],
+        "evidence_sentences": [
+          "Qərb Universitetində müəllim işləyən Hacıbəyli cəmi 27 yaşında ölkənin ən ali tribunasına - Milli Məclisə deputat seçilir.",
+          "Bu günlərdə mediada yayımlanan xəbərdə sübut olundu ki, Mehdiyev ona Bakının mərkəzində 179 və 178 kvadrat metrlik 2 ev hədiyyə edib, eyni zamanda 2 dəfə də mandat sahibi olub."
+        ]
+      },
+      {
+        "name": "Qərb Universiteti",
+        "org_type": "universitet",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qərb Universitetində müəllim işləyən Hacıbəyli cəmi 27 yaşında ölkənin ən ali tribunasına - Milli Məclisə deputat seçilir."
+        ]
+      },
+      {
+        "name": "Facebook",
+        "org_type": "sosial şəbəkə platforması",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "“facebook” söyüşçül gənclərin (xüsusən NİDA Gənclər Hərəkatı) tribunası çevrilmişdi, hakimiyyəti müdafiə edən şəxslər ən ağır təhqir və təhdidlərə məruz qalırdı."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "2012-2013-cü ililər Azərbaycan üçün həm daxildə, həm də xaricdə siyasi aktivliyin pik həddə olduğu dövr idi.",
+          "Bütün bunların fonunda 2012-ci ilin sonlarında Azərbaycanda Milyarderlər İttifaqı - rəsmi adıyla Rusiya Azərbaycanlıları Təşkilatları İttifaqı (RATİ) yarandı."
+        ]
+      },
+      {
+        "name": "Rusiya",
+        "country": "Rusiya",
+        "evidence_sentences": [
+          "Təkcə Rusiyadan deyil, Qərbdən də ölkəmizə saysız-hesabsız hücumlar olurdu.",
+          "Qurumun üzvləri arasında Rusiyada yaşayan varlı azərbaycanlılar - biznesmenlər, oliqarxlar, ictimai xadimlər və s. vardı."
+        ]
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bu günlərdə mediada yayımlanan xəbərdə sübut olundu ki, Mehdiyev ona Bakının mərkəzində 179 və 178 kvadrat metrlik 2 ev hədiyyə edib, eyni zamanda 2 dəfə də mandat sahibi olub."
+        ]
+      },
+      {
+        "name": "Qərb",
+        "country": null,
+        "evidence_sentences": [
+          "Təkcə Rusiyadan deyil, Qərbdən də ölkəmizə saysız-hesabsız hücumlar olurdu."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "siyasi_təşkilatın_yaradılması",
+      "description": "2012-ci ilin sonlarında Azərbaycanda Rusiyada yaşayan varlı azərbaycanlıları birləşdirmək üçün Milyarderlər İttifaqı / Rusiya Azərbaycanlıları Təşkilatları İttifaqı (RATİ) yaradılır və məqsəd kimi formal olaraq Rusiyadakı azərbaycanlıların maraqlarını qorumaq göstərilir.",
+      "date": "2012",
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milyarderlər İttifaqı / Rusiya Azərbaycanlıları Təşkilatları İttifaqı (RATİ)"
+      ],
+      "related_risk_types": [
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "Bütün bunların fonunda 2012-ci ilin sonlarında Azərbaycanda Milyarderlər İttifaqı - rəsmi adıyla Rusiya Azərbaycanlıları Təşkilatları İttifaqı (RATİ) yarandı.",
+        "Qurumun üzvləri arasında Rusiyada yaşayan varlı azərbaycanlılar - biznesmenlər, oliqarxlar, ictimai xadimlər və s. vardı."
+      ]
+    },
+    {
+      "event_type": "siyasi_təşkilatın_gizli_məqsədləri",
+      "description": "Məqaləyə görə, Milyarderlər İttifaqının əsl məqsədi Rusiyada yaşayan milyarderləri bir çətir altında birləşdirərək Azərbaycanın daxili siyasətinə təsir etmək və hakimiyyəti zorla ələ keçirmək idi.",
+      "date": "2012-2013",
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milyarderlər İttifaqı / Rusiya Azərbaycanlıları Təşkilatları İttifaqı (RATİ)"
+      ],
+      "related_risk_types": [
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "Əsl məqsəd isə Rusiyada yaşayan varlı azərbaycanlıları (milyarderləri) bir çətir altında birləşdirərək Azərbaycanın daxili siyasətinə təsir etmək və hakimiyyəti zorla ələ keçirmək idi.",
+        "“Milyarderlər İttifaqı”nın 2013-cü il seçkiləri ərəfəsində qurulması heç də təsadüfi deyildi. Niyyət aydın idi: Rusiyada yaşayan milyarderlər maddi yardım göstərəcək, Azərbaycan daxilindəki müxalif qüvvələr də hakimiyyətə siyasi təzyiq edəcək və hakimiyyəti ələ keçirəcək."
+      ]
+    },
+    {
+      "event_type": "siyasi_təşkilatın_yenidən_təşkilatlanması",
+      "description": "Milyarderlər İttifaqı mətbuatda ifşa olunub Rusiyanın planı olduğu üzə çıxdıqdan sonra özünü Demokratik Qüvvələrin Milli Şurası adlandıraraq yeni təşkilat kimi çıxış edir.",
+      "date": "2013",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Rüstəm İbrahimbəyov",
+        "Cəmil Həsənli",
+        "Əli Kərimli",
+        "Gültəkin Hacıbəyli"
+      ],
+      "participants_organizations": [
+        "Milyarderlər İttifaqı / Rusiya Azərbaycanlıları Təşkilatları İttifaqı (RATİ)",
+        "Demokratik Qüvvələrin Milli Şurası",
+        "Azərbaycan Xalq Cəbhəsi Partiyası (AXCP)",
+        "Müsavat Partiyası"
+      ],
+      "related_risk_types": [
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "“Milyarderlər İttifaqı” qısa müddət ərzində mətbuatda ifşa olunduğuna və Rusiyanın planı olduğu üzə çıxdıqdan sonra özlərini Demokratik Qüvvələrin Milli Şurası adlandıraraq yeni libasa büründü və yeni təşkilat yarandı.",
+        "Bu qurum 2013-cü il prezident seçkiləri ərəfəsində müxalifət partiya və təşkilatlarını bir araya gətirmək üçün formalaşdırılmış geniş koalisiya idi.",
+        "Milli Şuranın tərkibində olan əsas siyasi partiyalar isə Azərbaycan Xalq Cəbhəsi Partiyası (AXCP) və Müsavat Partiyası idi.",
+        "İlk sədri isə Milyarderlər İttifaqının parlayan ulduzu Rüstəm İbrahimbəyov oldu. Daha sonra o siyasətdən getdiyini açıqladı və Milli Şuranın sədri Cəmil Həsənli seçildi, parlayan simaları isə Əli Kərimli və Gültəkin Hacıbəyli oldu."
+      ]
+    },
+    {
+      "event_type": "seçki_nəticəsi",
+      "description": "Qərb Universitetində müəllim işləyən Gültəkin Hacıbəyli 27 yaşında Milli Məclisə deputat seçilir.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Gültəkin Hacıbəyli"
+      ],
+      "participants_organizations": [
+        "Qərb Universiteti",
+        "Milli Məclis"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Qərb Universitetində müəllim işləyən Hacıbəyli cəmi 27 yaşında ölkənin ən ali tribunasına - Milli Məclisə deputat seçilir."
+      ]
+    },
+    {
+      "event_type": "rüşvət_iddiası",
+      "description": "Məqalədə iddia olunur ki, Ramiz Mehdiyev Gültəkin Hacıbəyliyə Bakının mərkəzində iki böyük mənzil hədiyyə edib və onu iki dəfə deputat mandatı ilə təmin edib, Hacıbəyli isə müsahibəsində onu “kristal” şəxs adlandırıb.",
+      "date": "2025",
+      "location": "Bakı",
+      "participants_persons": [
+        "Ramiz Mehdiyev",
+        "Gültəkin Hacıbəyli"
+      ],
+      "participants_organizations": [
+        "Milli Məclis"
+      ],
+      "related_risk_types": [
+        "corruption_bribery",
+        "conflict_of_interest"
+      ],
+      "evidence_sentences": [
+        "Müsahibəsində Ramiz Mehdiyevi “kristal” şəxs adlandıran Hacıbəyli bunun qarşılığını da artıqlaması ilə alıb.",
+        "Bu günlərdə mediada yayımlanan xəbərdə sübut olundu ki, Mehdiyev ona Bakının mərkəzində 179 və 178 kvadrat metrlik 2 ev hədiyyə edib, eyni zamanda 2 dəfə də mandat sahibi olub."
+      ]
+    },
+    {
+      "event_type": "hakimiyyətin_zorla_ələ_keçirilməsi_cəhdi_iddiası",
+      "description": "Müəllifə görə, Əli Kərimli və onunla bağlı qüvvələr Milyarderlər İttifaqı/Milli Şura mexanizmi ilə hakimiyyəti zorla ələ keçirməyə çalışıblar.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Əli Kərimli",
+        "Ramiz Mehdiyev"
+      ],
+      "participants_organizations": [
+        "Demokratik Qüvvələrin Milli Şurası",
+        "Milyarderlər İttifaqı / Rusiya Azərbaycanlıları Təşkilatları İttifaqı (RATİ)"
+      ],
+      "related_risk_types": [
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "Əsl məqsəd isə Rusiyada yaşayan varlı azərbaycanlıları (milyarderləri) bir çətir altında birləşdirərək Azərbaycanın daxili siyasətinə təsir etmək və hakimiyyəti zorla ələ keçirmək idi.",
+        "Hakimiyyətə gəlmək üçün rəngdən rəngə bürünən, şeytanla belə əməkdaşlığa hazır olan Əli Kərimli elə bu yolla hakimiyyəti zorla ələ keçirməyə çalışıb."
+      ]
+    },
+    {
+      "event_type": "siyasi_fəaliyyətin_zəifləməsi",
+      "description": "Ramiz Mehdiyev işdən çıxdıqdan sonra Milli Şuranın aksiya və mitinqlər keçirmədiyi, bunun da Gültəkin Hacıbəylinin bu qurumun hərəkətverici qüvvəsi olduğunu göstərdiyi bildirilir.",
+      "date": "2019",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Gültəkin Hacıbəyli",
+        "Ramiz Mehdiyev"
+      ],
+      "participants_organizations": [
+        "Demokratik Qüvvələrin Milli Şurası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Elə 2019-cu ildən sonra (Mehdiyevin işdən çıxdığı dövr) Milli Şuranın heç bir aksiya və mitinq keçirmədiyi də bir daha onu sübut edir ki, bu qüvvələrin hərəkətverici qüvvəsi məhz Gültəkin Hacıbəyli olub."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "corruption_bribery",
+      "description": "Məqalədə Ramiz Mehdiyevin Gültəkin Hacıbəyliyə Bakının mərkəzində iki böyük mənzil hədiyyə etməsi və onu iki dəfə deputat mandatı ilə təmin etməsi, bunun qarşılığında Hacıbəylinin onu açıq şəkildə tərifləməsi və dəstəkləməsi rüşvət və qeyri-rəsmi ödəniş kimi təqdim olunur.",
+      "persons_involved": [
+        "Ramiz Mehdiyev",
+        "Gültəkin Hacıbəyli"
+      ],
+      "organizations_involved": [
+        "Milli Məclis"
+      ],
+      "events_related": [
+        "Məqalədə iddia olunur ki, Ramiz Mehdiyev Gültəkin Hacıbəyliyə Bakının mərkəzində iki böyük mənzil hədiyyə edib və onu iki dəfə deputat mandatı ilə təmin edib, Hacıbəyli isə müsahibəsində onu “kristal” şəxs adlandırıb."
+      ],
+      "evidence_sentences": [
+        "Müsahibəsində Ramiz Mehdiyevi “kristal” şəxs adlandıran Hacıbəyli bunun qarşılığını da artıqlaması ilə alıb.",
+        "Bu günlərdə mediada yayımlanan xəbərdə sübut olundu ki, Mehdiyev ona Bakının mərkəzində 179 və 178 kvadrat metrlik 2 ev hədiyyə edib, eyni zamanda 2 dəfə də mandat sahibi olub."
+      ]
+    },
+    {
+      "risk_type": "conflict_of_interest",
+      "description": "Ramiz Mehdiyevin siyasi nüfuzundan istifadə edərək Gültəkin Hacıbəylini gənc yaşda Milli Məclisə deputat seçdirməsi, ona mənzillər və mandatlar verməsi, Hacıbəylinin isə Mehdiyevi “kristal” şəxs adlandıraraq həm hakimiyyət, həm də müxalifət dövründə ona işləməsi şəxsi maraqların və siyasi fəaliyyətin toqquşması kimi təqdim olunur.",
+      "persons_involved": [
+        "Ramiz Mehdiyev",
+        "Gültəkin Hacıbəyli"
+      ],
+      "organizations_involved": [
+        "Milli Məclis"
+      ],
+      "events_related": [
+        "Qərb Universitetində müəllim işləyən Gültəkin Hacıbəyli 27 yaşında Milli Məclisə deputat seçilir.",
+        "Məqalədə iddia olunur ki, Ramiz Mehdiyev Gültəkin Hacıbəyliyə Bakının mərkəzində iki böyük mənzil hədiyyə edib və onu iki dəfə deputat mandatı ilə təmin edib, Hacıbəyli isə müsahibəsində onu “kristal” şəxs adlandırıb."
+      ],
+      "evidence_sentences": [
+        "Universitetdə adi müəllim olan Gültəkin Hacıbəylinin siyasətdə parlaması birbaşa Mehdiyevin hakimiyyətdə at oynatdığı dövrə təsadüf edir.",
+        "Qərb Universitetində müəllim işləyən Hacıbəyli cəmi 27 yaşında ölkənin ən ali tribunasına - Milli Məclisə deputat seçilir.",
+        "Müsahibəsində Ramiz Mehdiyevi “kristal” şəxs adlandıran Hacıbəyli bunun qarşılığını da artıqlaması ilə alıb.",
+        "Bu günlərdə mediada yayımlanan xəbərdə sübut olundu ki, Mehdiyev ona Bakının mərkəzində 179 və 178 kvadrat metrlik 2 ev hədiyyə edib, eyni zamanda 2 dəfə də mandat sahibi olub.",
+        "Sadiqlik o qədər güclü olub, daha sonra müxalifətə keçib, yenə də ona “işləyib”."
+      ]
+    },
+    {
+      "risk_type": "criminal_ties",
+      "description": "Məqalədə Milyarderlər İttifaqı/RATİ və onu əvəz edən Demokratik Qüvvələrin Milli Şurasının Rusiyanın planı kimi yaradıldığı, məqsədin milyarderlərin maliyyə dəstəyi ilə Azərbaycanın daxili siyasətinə təsir göstərmək və müxalif qüvvələr vasitəsilə hakimiyyəti zorla ələ keçirmək olduğu, həmçinin Əli Kərimlinin bu yolla hakimiyyəti zorla ələ keçirməyə çalışdığı iddia olunur.",
+      "persons_involved": [
+        "Əli Kərimli",
+        "Rüstəm İbrahimbəyov",
+        "Cəmil Həsənli",
+        "Ramiz Mehdiyev"
+      ],
+      "organizations_involved": [
+        "Milyarderlər İttifaqı / Rusiya Azərbaycanlıları Təşkilatları İttifaqı (RATİ)",
+        "Demokratik Qüvvələrin Milli Şurası",
+        "Azərbaycan Xalq Cəbhəsi Partiyası (AXCP)",
+        "Müsavat Partiyası"
+      ],
+      "events_related": [
+        "Məqaləyə görə, Milyarderlər İttifaqının əsl məqsədi Rusiyada yaşayan milyarderləri bir çətir altında birləşdirərək Azərbaycanın daxili siyasətinə təsir etmək və hakimiyyəti zorla ələ keçirmək idi.",
+        "Milyarderlər İttifaqı mətbuatda ifşa olunub Rusiyanın planı olduğu üzə çıxdıqdan sonra özünü Demokratik Qüvvələrin Milli Şurası adlandıraraq yeni təşkilat kimi çıxış edir.",
+        "Müəllifə görə, Əli Kərimli və onunla bağlı qüvvələr Milyarderlər İttifaqı/Milli Şura mexanizmi ilə hakimiyyəti zorla ələ keçirməyə çalışıblar."
+      ],
+      "evidence_sentences": [
+        "Əsl məqsəd isə Rusiyada yaşayan varlı azərbaycanlıları (milyarderləri) bir çətir altında birləşdirərək Azərbaycanın daxili siyasətinə təsir etmək və hakimiyyəti zorla ələ keçirmək idi.",
+        "“Milyarderlər İttifaqı”nın 2013-cü il seçkiləri ərəfəsində qurulması heç də təsadüfi deyildi. Niyyət aydın idi: Rusiyada yaşayan milyarderlər maddi yardım göstərəcək, Azərbaycan daxilindəki müxalif qüvvələr də hakimiyyətə siyasi təzyiq edəcək və hakimiyyəti ələ keçirəcək.",
+        "“Milyarderlər İttifaqı” qısa müddət ərzində mətbuatda ifşa olunduğuna və Rusiyanın planı olduğu üzə çıxdıqdan sonra özlərini Demokratik Qüvvələrin Milli Şurası adlandıraraq yeni libasa büründü və yeni təşkilat yarandı.",
+        "Hakimiyyətə gəlmək üçün rəngdən rəngə bürünən, şeytanla belə əməkdaşlığa hazır olan Əli Kərimli elə bu yolla hakimiyyəti zorla ələ keçirməyə çalışıb."
+      ]
+    }
+  ]
+}

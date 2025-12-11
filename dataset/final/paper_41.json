@@ -1,0 +1,50 @@
+{
+  "article_id": 41,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251211100142803-BDYPI-Elverishsiz-hava-sheraiti-yollarda-qeza-riskini-artirir",
+  "title": "BDYPİ: Əlverişsiz hava şəraiti yollarda qəza riskini artırır",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Baş Dövlət Yol Polisi İdarəsi (BDYPİ)",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu barədə1news.az-a Baş Dövlət Yol Polisi İdarəsinin (BDYPİ) mətbuat xidmətindən məlumat verilib."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu barədə1news.az-a Baş Dövlət Yol Polisi İdarəsinin (BDYPİ) mətbuat xidmətindən məlumat verilib."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "rəsmi xəbərdarlıq",
+      "description": "BDYPİ əlverişsiz hava şəraitində yollarda qəza riskinin artması ilə bağlı xəbərdarlıq edib və sürücülərə təhlükəsizlik qaydalarına riayət etmələri barədə müraciət edib",
+      "date": null,
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Baş Dövlət Yol Polisi İdarəsi (BDYPİ)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Son günlər qeydə alınan ağır yol-nəqliyyat hadisələrinin təhlili göstərir ki, mövsümlə əlaqədar havaların yağıntılı keçməsi, xüsusilə səhər və axşam saatlarında müşahidə edilən məhdud görmə şəraiti yollarda qəza riskini əhəmiyyətli dərəcədə artırır",
+        "Odur ki, bir daha sürücülərə müraciət edir və onları əlverişsiz hava şəraitində daha məsuliyyətli davranmağa, sürət həddini yol və hava vəziyyətinə uyğun seçməyə, normadan artıq ara məsafəsi saxlamağa çağırırıq"
+      ]
+    }
+  ],
+  "risks": []
+}

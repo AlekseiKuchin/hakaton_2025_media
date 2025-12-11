@@ -1,0 +1,106 @@
+{
+  "article_id": 87,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251210112609987-Qadin-avtobus-surucusu-sukan-arxasinda-musiqi-dinleyib-Resmi-achiqlama",
+  "title": "Qadın avtobus sürücüsü sükan arxasında musiqi dinləyib? - Rəsmi açıqlama",
+  "entities": {
+    "persons": [
+      {
+        "name": "Əsmər Əliyeva",
+        "position": "“BakuBus” MMC-nin Marketinq və İctimaiyyətlə əlaqələr şöbəsinin müdiri",
+        "role_in_story": "Qurumun rəsmisi kimi qadın avtobus sürücüsü ilə bağlı yayılan videoya rəsmi açıqlama verir",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu məsələ ilə bağlı “BakuBus” MMC-nin Marketinq və İctimaiyyətlə əlaqələr şöbəsinin müdiriƏsmər Əliyeva1news.az-ın sorğusuna cavabında bildirib ki, sosial şəbəkələrdə yayılan video sürücünün fəaliyyətinə aidiyyəti olmayan şəkildə hazırlanıb.",
+          "Əsmər ƏliyevaQurum rəsmisi bildirib ki, “BakuBus”ın istismarında olan bütün avtobuslarda təhlükəsizlik tələblərinə uyğun şəkildə radio və musiqi sistemləri deaktiv edilib.",
+          "Əsmər Əliyeva əlavə edib ki, qadın sürücülərin fəaliyyəti cəmiyyətdə həm təqdir, həm də maraq doğurduğu üçün onlar tez-tez sərnişinlər tərəfindən videoya çəkilir."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "BakuBus MMC",
+        "org_type": "ictimai nəqliyyat şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu məsələ ilə bağlı “BakuBus” MMC-nin Marketinq və İctimaiyyətlə əlaqələr şöbəsinin müdiriƏsmər Əliyeva1news.az-ın sorğusuna cavabında bildirib ki, sosial şəbəkələrdə yayılan video sürücünün fəaliyyətinə aidiyyəti olmayan şəkildə hazırlanıb.",
+          "Qurum rəsmisi bildirib ki, “BakuBus”ın istismarında olan bütün avtobuslarda təhlükəsizlik tələblərinə uyğun şəkildə radio və musiqi sistemləri deaktiv edilib.",
+          "Qeyd edək ki, noyabrın 24-dən “BakuBus” MMC-də qadın sürücülər fəaliyyətə başlayıb. Qadın sürücülər 140 və 121E ekspres marşrutlarını idarə edirlər."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu məsələ ilə bağlı “BakuBus” MMC-nin Marketinq və İctimaiyyətlə əlaqələr şöbəsinin müdiriƏsmər Əliyeva1news.az-ın sorğusuna cavabında bildirib ki, sosial şəbəkələrdə yayılan video sürücünün fəaliyyətinə aidiyyəti olmayan şəkildə hazırlanıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakıda qadın avtobus sürücüləri vəzifələrinin icrasına başlayıblar - FOTO"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "media_controversy",
+      "description": "Qadın avtobus sürücüsünün idarəetmə zamanı musiqi dinləməsi ilə bağlı video sosial şəbəkələrdə yayılıb və geniş müzakirələrə səbəb olub.",
+      "date": null,
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "BakuBus MMC"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dünəndən qadın avtobus sürücüsünün idarəetmə zamanı musiqi dinləməsi ilə bağlı yayılan görüntü sosial şəbəkələrdə geniş müzakirələrə səbəb olub."
+      ]
+    },
+    {
+      "event_type": "official_statement",
+      "description": "“BakuBus” MMC-nin rəsmisi Əsmər Əliyeva yayılan videonun sərnişin tərəfindən çəkildiyini, sonradan üzərinə musiqi əlavə olunduğunu və sürücünün fəaliyyətinə aidiyyəti olmadığını, həmçinin avtobuslarda radio və musiqi sistemlərinin deaktiv edildiyini və sükan arxasında mobil telefondan istifadəni qadağan edən intizam qaydalarını açıqlayıb.",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "Əsmər Əliyeva"
+      ],
+      "participants_organizations": [
+        "BakuBus MMC",
+        "1news.az"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bu məsələ ilə bağlı “BakuBus” MMC-nin Marketinq və İctimaiyyətlə əlaqələr şöbəsinin müdiriƏsmər Əliyeva1news.az-ın sorğusuna cavabında bildirib ki, sosial şəbəkələrdə yayılan video sürücünün fəaliyyətinə aidiyyəti olmayan şəkildə hazırlanıb:",
+        "Sosial şəbəkələrdə “BakuBus” MMC-nin qadın sürücüsü ilə bağlı yayılan video görüntülərə dair bildiririk ki, sözügedən görüntülərin sürücünün fəaliyyətinə hər hansı bir aidiyyəti yoxdur. Qeyd olunan video sərnişin tərəfindən çəkilmiş, daha sonra üzərinə musiqi əlavə edilib.",
+        "Qurum rəsmisi bildirib ki, “BakuBus”ın istismarında olan bütün avtobuslarda təhlükəsizlik tələblərinə uyğun şəkildə radio və musiqi sistemləri deaktiv edilib:",
+        "Məlumat üçün bildiririk ki, “BakuBus” MMC-nin istismarında olan bütün avtobuslarda təhlükəsizlik tələblərinə uyğun olaraq radio və musiqi sistemləri deaktiv edilib. Eyni zamanda, avtobusun idarə edilməsi zamanı mobil telefondan istifadə daxili intizam qaydalarına ziddir və bu hal aşkarlandıqda sürücü barəsində müvafiq intizam tədbirləri tətbiq olunur."
+      ]
+    },
+    {
+      "event_type": "operational_change",
+      "description": "“BakuBus” MMC-də qadın sürücülər 24 noyabr tarixindən etibarən fəaliyyətə başlayaraq 140 və 121E ekspres marşrutlarını idarə edirlər.",
+      "date": "24 noyabr",
+      "location": "Bakı",
+      "participants_persons": [],
+      "participants_organizations": [
+        "BakuBus MMC"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Qadın sürücülərimiz 24 noyabr tarixindən etibarən fəaliyyətə başlayıb və onların ictimai nəqliyyatda fəaliyyəti cəmiyyətdə təqdirlə yanaşı maraq da doğurur.",
+        "Qeyd edək ki, noyabrın 24-dən “BakuBus” MMC-də qadın sürücülər fəaliyyətə başlayıb. Qadın sürücülər 140 və 121E ekspres marşrutlarını idarə edirlər."
+      ]
+    }
+  ],
+  "risks": []
+}

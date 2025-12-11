@@ -1,0 +1,75 @@
+{
+  "article_id": 96,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208044515933-Bezi-satish-obyektlerinde-mensheyi-melum-olmayan-turshu-novlerinin-satishi-ashkarlanib",
+  "title": "Bəzi satış obyektlərində mənşəyi məlum olmayan turşu növlərinin satışı aşkarlanıb",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Qida Təhlükəsizliyi Agentliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qida Təhlükəsizliyi Agentliyi tərəfindən Tərtər, Qusar və Bərdə rayonlarında fəaliyyət göstərən ərzaq bazarlarında monitorinqlər həyata keçirilib."
+        ]
+      },
+      {
+        "name": "AQTA",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu barədə AQTA məlumat yayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Tərtər",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Qida Təhlükəsizliyi Agentliyi tərəfindən Tərtər, Qusar və Bərdə rayonlarında fəaliyyət göstərən ərzaq bazarlarında monitorinqlər həyata keçirilib."
+        ]
+      },
+      {
+        "name": "Qusar",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Qida Təhlükəsizliyi Agentliyi tərəfindən Tərtər, Qusar və Bərdə rayonlarında fəaliyyət göstərən ərzaq bazarlarında monitorinqlər həyata keçirilib."
+        ]
+      },
+      {
+        "name": "Bərdə",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Qida Təhlükəsizliyi Agentliyi tərəfindən Tərtər, Qusar və Bərdə rayonlarında fəaliyyət göstərən ərzaq bazarlarında monitorinqlər həyata keçirilib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "monitorinq",
+      "description": "Qida Təhlükəsizliyi Agentliyi tərəfindən ərzaq bazarlarında monitorinqlər aparılıb və qida təhlükəsizliyi qaydalarının pozulması halları aşkarlanıb",
+      "date": null,
+      "location": "Tərtər, Qusar və Bərdə rayonları",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Qida Təhlükəsizliyi Agentliyi",
+        "AQTA"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Qida Təhlükəsizliyi Agentliyi tərəfindən Tərtər, Qusar və Bərdə rayonlarında fəaliyyət göstərən ərzaq bazarlarında monitorinqlər həyata keçirilib.",
+        "Bildirilib ki, aparılan nəzarət tədbirləri zamanı satış məntəqələrində bir sıra nöqsanlar aşkarlanıb.",
+        "Bəzi satış obyektlərində mənşəyi məlum olmayan turşu növlərinin satışı da aşkarlanıb.",
+        "Aşkarlanmış nöqsanların aradan qaldırılması üçün bazar sahiblərinə müvafiq göstərişlər verilib."
+      ]
+    }
+  ],
+  "risks": []
+}

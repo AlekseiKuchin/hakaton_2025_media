@@ -1,0 +1,143 @@
+{
+  "article_id": 45,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251210055236474-Edliyye-Akademiyasinin-rektoru-teyin-edilen-Rovshen-Ismayilov-kimdir-DOSYE",
+  "title": "Ədliyyə Akademiyasının rektoru təyin edilən Rövşən İsmayılov kimdir? - DOSYE",
+  "entities": {
+    "persons": [
+      {
+        "name": "Rövşən Rəhim oğlu İsmayılov",
+        "position": "Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru",
+        "role_in_story": "Ədliyyə Akademiyasının yeni rektoru kimi təyin olunan əsas şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin sərəncamı ilə Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilib.",
+          "2000-ci ildə Odessa Milli Hüquq Akademiyasında hüquq elmləri namizədi alimlik dərəcəsi alıb",
+          "22 iyun 2010-cu ildə Prezidentin təqdimatı əsasında Milli Məclisin qərarı ilə Azərbaycan Respublikası Konstitusiya Məhkəməsinin hakimi vəzifəsinə təyin olunub."
+        ]
+      },
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Respublikasının Prezidenti",
+        "role_in_story": "Təyinatı həyata keçirən şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin sərəncamı ilə Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Respublikası Ədliyyə Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin sərəncamı ilə Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilib."
+        ]
+      },
+      {
+        "name": "Ədliyyə Akademiyası",
+        "org_type": "təhsil müəssisəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin sərəncamı ilə Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilib."
+        ]
+      },
+      {
+        "name": "Bakı Dövlət Universiteti",
+        "org_type": "universitet",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1994-cü ildə Bakı Dövlət Universitetinin hüquq fakültəsini bitirib və həmin ildən BDU-nun Konstitusiya hüququ kafedrasında müəllim vəzifəsində çalışıb."
+        ]
+      },
+      {
+        "name": "Odessa Milli Hüquq Akademiyası",
+        "org_type": "universitet",
+        "country": "Ukrayna",
+        "risk_types": [],
+        "evidence_sentences": [
+          "2000-ci ildə Odessa Milli Hüquq Akademiyasında hüquq elmləri namizədi alimlik dərəcəsi alıb"
+        ]
+      },
+      {
+        "name": "Xəzər Universiteti",
+        "org_type": "universitet",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1997-ci ilin fevralından 2003-cü ilə kimi isə Xəzər Universitetində müəllim işləyib."
+        ]
+      },
+      {
+        "name": "İndiana Universiteti",
+        "org_type": "universitet",
+        "country": "ABŞ",
+        "risk_types": [],
+        "evidence_sentences": [
+          "2002-ci ildə (fevral-iyun) və 2005-ci ildə (yanvar-avqust) ABŞ-nin İndiana Universitetində elmi məzuniyyət və Fulbrayt proqramı çərçivəsində elmi tədqiqat aparıb."
+        ]
+      },
+      {
+        "name": "Mərkəzi Seçki Komissiyası",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "2006-cı ilin fevral ayında Azərbaycan Respublikası Milli Məclisinin qərarı ilə Mərkəzi Seçki Komissiyasının üzvü təyin olunub."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikası Konstitusiya Məhkəməsi",
+        "org_type": "məhkəmə orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "22 iyun 2010-cu ildə Prezidentin təqdimatı əsasında Milli Məclisin qərarı ilə Azərbaycan Respublikası Konstitusiya Məhkəməsinin hakimi vəzifəsinə təyin olunub."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Rövşən İsmayılov 1971-ci il mayın 8-də Bakı şəhərində anadan olub."
+        ]
+      },
+      {
+        "name": "Odessa",
+        "country": "Ukrayna",
+        "evidence_sentences": [
+          "2000-ci ildə Odessa Milli Hüquq Akademiyasında hüquq elmləri namizədi alimlik dərəcəsi alıb"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "təyinat",
+      "description": "Rövşən İsmayılov Ədliyyə Akademiyasının rektoru təyin edilib",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Rövşən Rəhim oğlu İsmayılov",
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikası Ədliyyə Nazirliyi",
+        "Ədliyyə Akademiyası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Prezident İlham Əliyevin sərəncamı ilə Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilib."
+      ]
+    }
+  ],
+  "risks": []
+}

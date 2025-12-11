@@ -1,0 +1,104 @@
+{
+  "article_id": 25,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128504.html",
+  "title": "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatının əməkdaşları Ulu Öndərin məzarını ziyarət ediblər (FOTO)",
+  "entities": {
+    "persons": [
+      {
+        "name": "Heydər Əliyev",
+        "position": "Ulu öndər",
+        "role_in_story": "Ümummilli Lider, anım günü qeyd olunan şəxsiyyət",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatının əməkdaşları 12 dekabr - Ulu öndər Heydər Əliyevin anım günü ilə əlaqədar olaraq Ümummilli Liderin məzarını ziyarət edib"
+        ]
+      },
+      {
+        "name": "Cəlil Xəlilov",
+        "position": "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatının sədri, polkovnik",
+        "role_in_story": "Təşkilat sədri, çıxış edən şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Ümummilli Liderin Azərbaycan xalqı və dövləti qarşısındakı tarixi xidmətlərinə diqqət çəkən Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatının sədri polkovnik Cəlil Xəlilov, Heydər Əliyev ideyalarının hər zaman yaşayacağını, dövlətimizin inkişafına bundan sonra da töhfə verəcəyini bildirib."
+        ]
+      },
+      {
+        "name": "İlham Əliyev",
+        "position": "Müzəffər Ali Baş Komandan",
+        "role_in_story": "Çıxışda qeyd edilən dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Müzəffər Ali Baş Komandan İlham Əliyevin ətrafında sıx birləşməkdə davam etməlidirlər."
+        ]
+      },
+      {
+        "name": "Zərifə Əliyeva",
+        "position": "görkəmli oftalmoloq-alim, akademik",
+        "role_in_story": "Məzarı ziyarət edilən alim",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Daha sonra veteranlar görkəmli oftalmoloq-alim, akademik Zərifə Əliyevanın məzarı üzərinə gül dəstələri qoyub, böyük alimin əziz xatirəsini ehtiramla yad ediblər."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatı",
+        "org_type": "veteran təşkilatı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatının əməkdaşları 12 dekabr - Ulu öndər Heydər Əliyevin anım günü ilə əlaqədar olaraq Ümummilli Liderin məzarını ziyarət edib",
+          "Trendxəbər verir ki, bu barədə Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatı məlumat yayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Ümummilli Liderin Azərbaycan xalqı və dövləti qarşısındakı tarixi xidmətlərinə diqqət çəkən"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "ziyarət",
+      "description": "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatının əməkdaşları Heydər Əliyevin anım günündə onun məzarını ziyarət edib",
+      "date": "12 dekabr",
+      "location": null,
+      "participants_persons": [
+        "Cəlil Xəlilov"
+      ],
+      "participants_organizations": [
+        "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatı"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatının əməkdaşları 12 dekabr - Ulu öndər Heydər Əliyevin anım günü ilə əlaqədar olaraq Ümummilli Liderin məzarını ziyarət edib, əbədiyaşar liderin abidəsi önünə əkil və gül dəstələri qoyublar."
+      ]
+    },
+    {
+      "event_type": "ziyarət",
+      "description": "Veteranlar Zərifə Əliyevanın məzarını ziyarət edib gül dəstələri qoyublar",
+      "date": "12 dekabr",
+      "location": null,
+      "participants_persons": [
+        "Zərifə Əliyeva"
+      ],
+      "participants_organizations": [
+        "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatı"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Daha sonra veteranlar görkəmli oftalmoloq-alim, akademik Zərifə Əliyevanın məzarı üzərinə gül dəstələri qoyub, böyük alimin əziz xatirəsini ehtiramla yad ediblər."
+      ]
+    }
+  ],
+  "risks": []
+}

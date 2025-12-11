@@ -1,0 +1,219 @@
+{
+  "article_id": 99,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208035427990-Azerbaycan-Qirgizistan-Hokumetlerarasi-Komissiyasinin-6-ci-iclasi-kechirilib",
+  "title": "Azərbaycan-Qırğızıstan Hökümətlərarası Komissiyasının 6-cı iclası keçirilib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Samir Şərifov",
+        "position": "Azərbaycan Respublikası Baş nazirinin müavini, Komissiyanın Azərbaycan tərəfdən həmsədri",
+        "role_in_story": "İclasa sədrlik edib və Protokolu imzalayıb",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikası Baş nazirinin müavini, Komissiyanın Azərbaycan tərəfdən həmsədri Samir Şərifovun... sədrlik etdikləri iclasda hər iki ölkənin müvafiq dövlət qurumlarının səlahiyyətli nümayəndələri iştirak ediblər.",
+          "Sonda Azərbaycan Respublikası Baş nazirinin müavini Samir Şərifov... iclasının Protokolunu imzaladılar."
+        ]
+      },
+      {
+        "name": "Bakıt Torobayev",
+        "position": "Qırğız Respublikası Nazirlər Kabineti sədrinin müavini, Komissiyanın Qırğızıstan tərəfdən həmsədri",
+        "role_in_story": "İclasa sədrlik edib, Protokolu imzalayıb və sənaye obyektlərinə baş çəkib",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qırğız Respublikası Nazirlər Kabineti sədrinin müavini, Komissiyanın Qırğızıstan tərəfdən həmsədri Bakıt Torobayevin sədrlik etdikləri iclasda hər iki ölkənin müvafiq dövlət qurumlarının səlahiyyətli nümayəndələri iştirak ediblər.",
+          "Dekabrın 7-də Bakıt Torobayevin rəhbərlik etdiyi nümayəndə heyəti Sumqayıt sənaye parkındakı... zavodu ilə tanış olub."
+        ]
+      },
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Respublikasının Prezidenti",
+        "role_in_story": "İki ölkə arasındakı siyasi dialoqun qurucusu kimi qeyd olunub",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Tərəflər... iki ölkə prezidentləri – Prezident İlham Əliyev və Prezident Sadır Japarov arasında mövcud olan mütəmadi siyasi dialoqun... həlledici rol oynadığını vurğulayıblar."
+        ]
+      },
+      {
+        "name": "Sadır Japarov",
+        "position": "Qırğız Respublikasının Prezidenti",
+        "role_in_story": "İki ölkə arasındakı siyasi dialoqun qurucusu kimi qeyd olunub",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Tərəflər... iki ölkə prezidentləri – Prezident İlham Əliyev və Prezident Sadır Japarov arasında mövcud olan mütəmadi siyasi dialoqun... həlledici rol oynadığını vurğulayıblar."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Nazirlər Kabineti",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az bu barədə Nazirlər Kabinetinə istinadən xəbər verir."
+        ]
+      },
+      {
+        "name": "Azərbaycan-Qırğızıstan İnkişaf Fondu",
+        "org_type": "Fond",
+        "country": "Beynəlxalq",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan-Qırğızıstan İnkişaf Fondunun fəaliyyəti yüksək qiymətləndirilmiş..."
+        ]
+      },
+      {
+        "name": "AZPROMO",
+        "org_type": "Dövlət agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "AZPROMO ilə Qırğızıstan Ticarət-Sənaye Palatası arasında Azərbaycan-Qırğızıstan Biznes Şurasının yaradılması... razılaşdırılmışdır."
+        ]
+      },
+      {
+        "name": "Qırğızıstan Ticarət-Sənaye Palatası",
+        "org_type": "Biznes assosiasiyası",
+        "country": "Qırğızıstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "AZPROMO ilə Qırğızıstan Ticarət-Sənaye Palatası arasında Azərbaycan-Qırğızıstan Biznes Şurasının yaradılması... razılaşdırılmışdır."
+        ]
+      },
+      {
+        "name": "SOCAR",
+        "org_type": "Dövlət şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Enerji sahəsində... SOCAR-la Qırğızstannefteqaz arasında əməkdaşlığın genişləndirilməsi... dair razılıq əldə olunub."
+        ]
+      },
+      {
+        "name": "Qırğızstannefteqaz",
+        "org_type": "Dövlət şirkəti",
+        "country": "Qırğızıstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Enerji sahəsində... SOCAR-la Qırğızstannefteqaz arasında əməkdaşlığın genişləndirilməsi... dair razılıq əldə olunub."
+        ]
+      },
+      {
+        "name": "Azərkosmos",
+        "org_type": "Dövlət agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İclasdan sonra Hökumətlərarası Komissiyanın Qırğız Respublikasından olan üzvləri Kosmik Agentliyin fəaliyyəti ilə tanış olmaq üçün “Azərkosmos”a gediblər."
+        ]
+      },
+      {
+        "name": "Bakı Gəmiqayırma zavodu",
+        "org_type": "Sənaye müəssisəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dekabrın 9-da qonaqlar Bakı Gəmiqayırma və Heydər Əliyev adına Neft emalı zavodlarının işi ilə də tanış olacaqlar."
+        ]
+      },
+      {
+        "name": "Heydər Əliyev adına Neft emalı zavodu",
+        "org_type": "Sənaye müəssisəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dekabrın 9-da qonaqlar Bakı Gəmiqayırma və Heydər Əliyev adına Neft emalı zavodlarının işi ilə də tanış olacaqlar."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "8 dekabr tarixində Bakı şəhərində Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar əməkdaşlıq üzrə birgə Hökümətlərarası Komissiyasının 6-cı iclası keçirilib."
+        ]
+      },
+      {
+        "name": "İssık-Kul gölü",
+        "country": "Qırğızıstan",
+        "evidence_sentences": [
+          "İssık-Kul gölü sahilində beşulduzlu otel tikintisinin dəstəklənməsi... razılaşdırılmışdır."
+        ]
+      },
+      {
+        "name": "Sumqayıt sənaye parkı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dekabrın 7-də Bakıt Torobayevin rəhbərlik etdiyi nümayəndə heyəti Sumqayıt sənaye parkındakı... zavodu ilə tanış olub."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Meeting",
+      "description": "Azərbaycan-Qırğızıstan Hökümətlərarası Komissiyasının 6-cı iclası",
+      "date": "8 dekabr",
+      "location": "Bakı",
+      "participants_persons": [
+        "Samir Şərifov",
+        "Bakıt Torobayev"
+      ],
+      "participants_organizations": [
+        "Nazirlər Kabineti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "8 dekabr tarixində Bakı şəhərində Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar əməkdaşlıq üzrə birgə Hökümətlərarası Komissiyasının 6-cı iclası keçirilib."
+      ]
+    },
+    {
+      "event_type": "Agreement",
+      "description": "Hökümətlərarası Komissiyanın 6-cı iclasının Protokolunun imzalanması",
+      "date": "8 dekabr",
+      "location": "Bakı",
+      "participants_persons": [
+        "Samir Şərifov",
+        "Bakıt Torobayev"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Sonda Azərbaycan Respublikası Baş nazirinin müavini Samir Şərifov və Qırğız Respublikası Nazirlər Kabineti sədrinin müavini Bakıt Torobayev... Protokolu imzaladılar."
+      ]
+    },
+    {
+      "event_type": "Visit",
+      "description": "Qırğızıstan nümayəndə heyətinin Sumqayıt sənaye parkına səfəri",
+      "date": "7 dekabr",
+      "location": "Sumqayıt",
+      "participants_persons": [
+        "Bakıt Torobayev"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dekabrın 7-də Bakıt Torobayevin rəhbərlik etdiyi nümayəndə heyəti Sumqayıt sənaye parkındakı İstifadə olunmuş mühərrik və sənaye yağlarının emalı və baza yağlarının istehsalı zavodu ilə tanış olub."
+      ]
+    },
+    {
+      "event_type": "Visit",
+      "description": "Qırğızıstan nümayəndə heyətinin Azərkosmos-a səfəri",
+      "date": "8 dekabr",
+      "location": "Bakı",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərkosmos"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "İclasdan sonra Hökumətlərarası Komissiyanın Qırğız Respublikasından olan üzvləri Kosmik Agentliyin fəaliyyəti ilə tanış olmaq üçün “Azərkosmos”a gediblər."
+      ]
+    }
+  ],
+  "risks": []
+}

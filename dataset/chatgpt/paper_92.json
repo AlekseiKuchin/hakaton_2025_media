@@ -1,0 +1,92 @@
+{
+  "article_id": 92,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251209022822565-Yash-heddine-gore-dovlet-qulluguna-xitam-verilenlere-birdefelik-haqq-odenilecek",
+  "title": "Yaş həddinə görə dövlət qulluğuna xitam verilənlərə birdəfəlik haqq ödəniləcək",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Milli Məclis",
+        "org_type": "parlament",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış “Dövlət qulluğu haqqında” qanuna təklif edilən dəyişiklikdə əksini tapıb."
+        ]
+      },
+      {
+        "name": "Milli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsi",
+        "org_type": "parlament komitəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış “Dövlət qulluğu haqqında” qanuna təklif edilən dəyişiklikdə əksini tapıb."
+        ]
+      },
+      {
+        "name": "Milli Məclisin Mədəniyyət komitəsi",
+        "org_type": "parlament komitəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış “Dövlət qulluğu haqqında” qanuna təklif edilən dəyişiklikdə əksini tapıb."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az-ın APA-ya istinadən xəbərinə görə, bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış “Dövlət qulluğu haqqında” qanuna təklif edilən dəyişiklikdə əksini tapıb."
+        ]
+      },
+      {
+        "name": "APA",
+        "org_type": "xəbər agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az-ın APA-ya istinadən xəbərinə görə, bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış “Dövlət qulluğu haqqında” qanuna təklif edilən dəyişiklikdə əksini tapıb."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "qanun layihəsinin müzakirəsi",
+      "description": "Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında “Dövlət qulluğu haqqında” qanuna, Vergi Məcəlləsinə və “Sosial sığorta haqqında” qanuna dəyişikliklər layihəsi müzakirə edilib.",
+      "date": "5 dekabr",
+      "location": "Milli Məclis",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milli Məclis",
+        "Milli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsi",
+        "Milli Məclisin Mədəniyyət komitəsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "1news.az-ınAPA-ya istinadən xəbərinə görə, bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış “Dövlət qulluğu haqqında” qanuna təklif edilən dəyişiklikdə əksini tapıb.",
+        "Vergi Məcəlləsi və “Sosial sığorta haqqında” haqqında qanuna da müvafiq dəyişikliklər təklif olunub."
+      ]
+    },
+    {
+      "event_type": "sosial təminat dəyişiklikləri",
+      "description": "Dövlət qulluğunda olmanın yaş həddinə çatdığı üçün dövlət qulluğuna xitam verilən şəxslərə, digər pensiya növünün təyin edilməsindən asılı olmayaraq, seçiminə uyğun olaraq son 24 ay və ya ardıcıl 60 ay üzrə orta aylıq məvacibinin 6 misli məbləğində vergilərdən və icbari ödənişlərdən azad olunmuş birdəfəlik haqqın verilməsi təklif olunur.",
+      "date": null,
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Layihəyə əsasən, dövlət qulluğunda olmanın yaş həddinə çatdığı üçün dövlət qulluğuna xitam verildikdə, digər pensiya növünün təyin edilməsindən asılı olmayaraq, ona öz seçimi ilə dövlət qulluğunun son 24 ayı və ya istənilən ardıcıl gələn 60 ayı ərzindəki dövlət məvacibinin orta aylıq məbləğinin 6 misli miqdarında birdəfəlik haqq veriləcək.",
+        "Bu məbləğdən vergi, məcburi dövlət sosial sığorta haqqı və digər icbari ödənişlər tutulmayacaq."
+      ]
+    }
+  ],
+  "risks": []
+}

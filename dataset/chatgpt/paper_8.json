@@ -1,0 +1,256 @@
+{
+  "article_id": 8,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/socar-gurcustanda-en-cox-xarici-investisiya-celb-eden-sirket-olub",
+  "title": "SOCAR Gürcüstana ən çox xarici investisiya cəlb edən şirkət olub",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Azərbaycan Dövlət Neft Şirkəti",
+        "org_type": "dövlət neft şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) Gürcüstandakı törəmə \"SOCAR Energy Georgia\" MMC şirkəti bu ölkədə ən çox birbaşa xarici investisiya cəlb edən10şirkət arasında birinci yerdə qərarlaşıb."
+        ]
+      },
+      {
+        "name": "SOCAR",
+        "org_type": "dövlət neft şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) Gürcüstandakı törəmə \"SOCAR Energy Georgia\" MMC şirkəti bu ölkədə ən çox birbaşa xarici investisiya cəlb edən10şirkət arasında birinci yerdə qərarlaşıb."
+        ]
+      },
+      {
+        "name": "SOCAR Energy Georgia MMC",
+        "org_type": "MMC",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) Gürcüstandakı törəmə \"SOCAR Energy Georgia\" MMC şirkəti bu ölkədə ən çox birbaşa xarici investisiya cəlb edən10şirkət arasında birinci yerdə qərarlaşıb."
+        ]
+      },
+      {
+        "name": "Geostat",
+        "org_type": "dövlət statistika xidməti",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "un Gürcüstan bürosu bu ölkənin Milli Statistika Xidmətinə (\"Geostat\") istinadən xəbər verir ki, ölkənin ən iri investorları sırasında yer alan digər şirkətlər arasında ikinci yerdə \"Selfie Mobile\" MMC, üçüncü yerdə \"IDEA Borjomi Georgia\" və \"IDEA Borjomi Beverages Company Georgia Branch\" şirkətləri yer alıb."
+        ]
+      },
+      {
+        "name": "Selfie Mobile MMC",
+        "org_type": "MMC",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "un Gürcüstan bürosu bu ölkənin Milli Statistika Xidmətinə (\"Geostat\") istinadən xəbər verir ki, ölkənin ən iri investorları sırasında yer alan digər şirkətlər arasında ikinci yerdə \"Selfie Mobile\" MMC, üçüncü yerdə \"IDEA Borjomi Georgia\" və \"IDEA Borjomi Beverages Company Georgia Branch\" şirkətləri yer alıb."
+        ]
+      },
+      {
+        "name": "IDEA Borjomi Georgia",
+        "org_type": "şirkət",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "un Gürcüstan bürosu bu ölkənin Milli Statistika Xidmətinə (\"Geostat\") istinadən xəbər verir ki, ölkənin ən iri investorları sırasında yer alan digər şirkətlər arasında ikinci yerdə \"Selfie Mobile\" MMC, üçüncü yerdə \"IDEA Borjomi Georgia\" və \"IDEA Borjomi Beverages Company Georgia Branch\" şirkətləri yer alıb."
+        ]
+      },
+      {
+        "name": "IDEA Borjomi Beverages Company Georgia Branch",
+        "org_type": "şirkət filialı",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "un Gürcüstan bürosu bu ölkənin Milli Statistika Xidmətinə (\"Geostat\") istinadən xəbər verir ki, ölkənin ən iri investorları sırasında yer alan digər şirkətlər arasında ikinci yerdə \"Selfie Mobile\" MMC, üçüncü yerdə \"IDEA Borjomi Georgia\" və \"IDEA Borjomi Beverages Company Georgia Branch\" şirkətləri yer alıb."
+        ]
+      },
+      {
+        "name": "Maqtikom MMC",
+        "org_type": "MMC",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Növbəti yerləri bu siyahıda \"Maqtikom\" MMC, \"TAV Urban Georgia\" MMC, Poti Dəniz Limanı Korporasiyası və \"Geosteel\" MMC tutublar."
+        ]
+      },
+      {
+        "name": "TAV Urban Georgia MMC",
+        "org_type": "MMC",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Növbəti yerləri bu siyahıda \"Maqtikom\" MMC, \"TAV Urban Georgia\" MMC, Poti Dəniz Limanı Korporasiyası və \"Geosteel\" MMC tutublar."
+        ]
+      },
+      {
+        "name": "Poti Dəniz Limanı Korporasiyası",
+        "org_type": "liman korporasiyası",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Növbəti yerləri bu siyahıda \"Maqtikom\" MMC, \"TAV Urban Georgia\" MMC, Poti Dəniz Limanı Korporasiyası və \"Geosteel\" MMC tutublar."
+        ]
+      },
+      {
+        "name": "Geosteel MMC",
+        "org_type": "MMC",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Növbəti yerləri bu siyahıda \"Maqtikom\" MMC, \"TAV Urban Georgia\" MMC, Poti Dəniz Limanı Korporasiyası və \"Geosteel\" MMC tutublar."
+        ]
+      },
+      {
+        "name": "Lomisi ASC",
+        "org_type": "ASC",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Onluğu \"Lomisi\" ASC, \"Gürcüstan Sement\" MMC və \"Mina\" ASC tamamlayırlar."
+        ]
+      },
+      {
+        "name": "Gürcüstan Sement MMC",
+        "org_type": "MMC",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Onluğu \"Lomisi\" ASC, \"Gürcüstan Sement\" MMC və \"Mina\" ASC tamamlayırlar."
+        ]
+      },
+      {
+        "name": "Mina ASC",
+        "org_type": "ASC",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Onluğu \"Lomisi\" ASC, \"Gürcüstan Sement\" MMC və \"Mina\" ASC tamamlayırlar."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Gürcüstan",
+        "country": "Gürcüstan",
+        "evidence_sentences": [
+          "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) Gürcüstandakı törəmə \"SOCAR Energy Georgia\" MMC şirkəti bu ölkədə ən çox birbaşa xarici investisiya cəlb edən10şirkət arasında birinci yerdə qərarlaşıb.",
+          "Həmçinin bildirilir ki, Gürcüstanda 2025-ci ilin III rübü üzrə birbaşa xarici investisiyalar ötən ilin eyni dövrü ilə müqayisədə iki dəfə artaraq533,2 milyonABŞ dollarına çatıb."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) Gürcüstandakı törəmə \"SOCAR Energy Georgia\" MMC şirkəti bu ölkədə ən çox birbaşa xarici investisiya cəlb edən10şirkət arasında birinci yerdə qərarlaşıb."
+        ]
+      },
+      {
+        "name": "ABŞ",
+        "country": "ABŞ",
+        "evidence_sentences": [
+          "Məlumata görə, bu ilin üçüncü rübü üzrə Gürcüstana ən çox sərmayə yatıran ölkə ABŞ olub -93,5 milyondollar."
+        ]
+      },
+      {
+        "name": "İspaniya",
+        "country": "İspaniya",
+        "evidence_sentences": [
+          "İkinci yeri İspaniya (72,1 milyondollar), üçüncü yeri isə Türkiyə (70 milyondollar) qərarlaşıb."
+        ]
+      },
+      {
+        "name": "Türkiyə",
+        "country": "Türkiyə",
+        "evidence_sentences": [
+          "İkinci yeri İspaniya (72,1 milyondollar), üçüncü yeri isə Türkiyə (70 milyondollar) qərarlaşıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "investment_ranking",
+      "description": "\"SOCAR Energy Georgia\" MMC-nin Gürcüstanda ən çox birbaşa xarici investisiya cəlb edən 10 şirkət arasında birinci yerdə qərarlaşması",
+      "date": "bu ilin üçüncü rübü",
+      "location": "Gürcüstan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "SOCAR Energy Georgia MMC",
+        "Azərbaycan Dövlət Neft Şirkəti",
+        "SOCAR",
+        "Geostat",
+        "Selfie Mobile MMC",
+        "IDEA Borjomi Georgia",
+        "IDEA Borjomi Beverages Company Georgia Branch",
+        "Maqtikom MMC",
+        "TAV Urban Georgia MMC",
+        "Poti Dəniz Limanı Korporasiyası",
+        "Geosteel MMC",
+        "Lomisi ASC",
+        "Gürcüstan Sement MMC",
+        "Mina ASC"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) Gürcüstandakı törəmə \"SOCAR Energy Georgia\" MMC şirkəti bu ölkədə ən çox birbaşa xarici investisiya cəlb edən10şirkət arasında birinci yerdə qərarlaşıb.",
+        "un Gürcüstan bürosu bu ölkənin Milli Statistika Xidmətinə (\"Geostat\") istinadən xəbər verir ki, ölkənin ən iri investorları sırasında yer alan digər şirkətlər arasında ikinci yerdə \"Selfie Mobile\" MMC, üçüncü yerdə \"IDEA Borjomi Georgia\" və \"IDEA Borjomi Beverages Company Georgia Branch\" şirkətləri yer alıb.",
+        "Növbəti yerləri bu siyahıda \"Maqtikom\" MMC, \"TAV Urban Georgia\" MMC, Poti Dəniz Limanı Korporasiyası və \"Geosteel\" MMC tutublar.",
+        "Onluğu \"Lomisi\" ASC, \"Gürcüstan Sement\" MMC və \"Mina\" ASC tamamlayırlar."
+      ]
+    },
+    {
+      "event_type": "investment_by_country",
+      "description": "Bu ilin üçüncü rübündə Gürcüstana ən çox sərmayə yatıran ölkələrin – ABŞ, İspaniya və Türkiyənin – sıralanması",
+      "date": "bu ilin üçüncü rübü",
+      "location": "Gürcüstan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Geostat"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Məlumata görə, bu ilin üçüncü rübü üzrə Gürcüstana ən çox sərmayə yatıran ölkə ABŞ olub -93,5 milyondollar.",
+        "İkinci yeri İspaniya (72,1 milyondollar), üçüncü yeri isə Türkiyə (70 milyondollar) qərarlaşıb."
+      ]
+    },
+    {
+      "event_type": "foreign_investment_growth",
+      "description": "Gürcüstanda 2025-ci ilin III rübü üzrə birbaşa xarici investisiyaların ötən ilin eyni dövrü ilə müqayisədə iki dəfə artması",
+      "date": "2025-ci ilin III rübü",
+      "location": "Gürcüstan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Geostat"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Həmçinin bildirilir ki, Gürcüstanda 2025-ci ilin III rübü üzrə birbaşa xarici investisiyalar ötən ilin eyni dövrü ilə müqayisədə iki dəfə artaraq533,2 milyonABŞ dollarına çatıb.",
+        "Hesabata əsasən, 2024-cü ilin üçüncü rübündə bu göstərici264,3 milyondollar təşkil edib."
+      ]
+    },
+    {
+      "event_type": "sectoral_investment_distribution",
+      "description": "Bu ilin üçüncü rübündə Gürcüstanda birbaşa xarici investisiyaların daşınmaz əmlak, nəqliyyat, su təchizatı və tullantıların idarə olunması, istehsal sənayesi və informasiya-kommunikasiya sektorları üzrə bölgüsü",
+      "date": "bu ilin üçüncü rübü",
+      "location": "Gürcüstan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Geostat"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bu ilin üçüncü rübündə ən çox investisiya qoyulan sahə daşınmaz əmlak sektoru olub -91,7 milyondollar (17,2%).",
+        "Nəqliyyat sektoru79,8 milyondollar (15%), su təchizatı və tullantıların idarə olunması isə71,5 milyondollar (13,4%) ilə ilk üçlükdə qərarlaşıb.",
+        "Ardınca istehsal sənayesi -68,3 milyondollar və informasiya-kommunikasiya sektoru -54,5 milyondollar gəlir."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,102 @@
+{
+  "article_id": 6,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/azerbaycanda-11-ayda-249-yeni-dovlet-standarti-qebul-edilib",
+  "title": "Azərbaycanda 11 ayda 249 yeni dövlət standartı qəbul edilib",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Prezident yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi",
+        "org_type": "dövlət agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu ilin yanvar-noyabr aylarında Prezident yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin tabeliyindəki Azərbaycan Sandartlaşdırma İnstitutu (AZSTAND) 249 yeni dövlət standartı qəbul edib."
+        ]
+      },
+      {
+        "name": "Azərbaycan Sandartlaşdırma İnstitutu",
+        "org_type": "dövlət institutu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu ilin yanvar-noyabr aylarında Prezident yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin tabeliyindəki Azərbaycan Sandartlaşdırma İnstitutu (AZSTAND) 249 yeni dövlət standartı qəbul edib.",
+          "AZSTAND-a istinadən xəbər verir ki, bu normativ sənədlər müxtəlif sahələr üzrə istehlak olunan məhsulların, məhsul istehsalı ilə bağlı proseslərin və istehsal metodlarının təhlükəsizliyinin və keyfiyyətinin yüksəldilməsinə, habelə məhsulların rəqabətqabiliyyətliliyinin artırılmasına və yeni texnologiyaların tətbiqinə şərait yaradır."
+        ]
+      },
+      {
+        "name": "AZSTAND",
+        "org_type": "dövlət institutu (qısaltma)",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu ilin yanvar-noyabr aylarında Prezident yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin tabeliyindəki Azərbaycan Sandartlaşdırma İnstitutu (AZSTAND) 249 yeni dövlət standartı qəbul edib.",
+          "AZSTAND-a istinadən xəbər verir ki, bu normativ sənədlər müxtəlif sahələr üzrə istehlak olunan məhsulların, məhsul istehsalı ilə bağlı proseslərin və istehsal metodlarının təhlükəsizliyinin və keyfiyyətinin yüksəldilməsinə, habelə məhsulların rəqabətqabiliyyətliliyinin artırılmasına və yeni texnologiyaların tətbiqinə şərait yaradır."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bu ilin yanvar-noyabr aylarında Prezident yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin tabeliyindəki Azərbaycan Sandartlaşdırma İnstitutu (AZSTAND) 249 yeni dövlət standartı qəbul edib.",
+          "Sahibkarların sifarişi əsasında 124 texniki şərt hazırlanıb və ekspertiza edilərək dövlət qeydiyyatına alınıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "standartların_qəbulu",
+      "description": "Bu ilin yanvar-noyabr aylarında Azərbaycan Standartlaşdırma İnstitutu tərəfindən müxtəlif sahələr üzrə 249 yeni dövlət standartı qəbul edilib.",
+      "date": "bu ilin yanvar-noyabr ayları",
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Sandartlaşdırma İnstitutu",
+        "AZSTAND",
+        "Prezident yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bu ilin yanvar-noyabr aylarında Prezident yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin tabeliyindəki Azərbaycan Sandartlaşdırma İnstitutu (AZSTAND) 249 yeni dövlət standartı qəbul edib.",
+        "O cümlədən, 11 ay ərzində qida texnologiyası və kənd təsərrüfatı üzrə 48, tikinti materialları üzrə 9, informasiya, telekommunikasiya və elektrotexnika sahələri üzrə 30, neft-qaz və əlaqəli texnologiyalar üzrə 17, ətraf mühit üzrə 21, nəqliyyat sahəsi üzrə 9, idarəetmə və keyfiyyət üzrə 20, rezin və plastik sənaye üzrə 2, zərgərlik sahəsi üzrə 4, tekstil və dəri texnologiyası üzrə 16, əməyin təhlükəsizliyi üzrə 60, metrologiya, ölçmə sistemləri və cihazlar üzrə 6, kimya texnologiyası sahəsi üzrə 3, qablaşdırma, kağız, karton sahəsi üzrə 3, səhiyyə və tibb sahəsində 1 dövlət standartı qəbul edilib."
+      ]
+    },
+    {
+      "event_type": "standartların_yoxlanılması_və_ləğvi",
+      "description": "Hesabat dövründə 84 dövlət standartının dövrü yoxlanılması aparılıb və ya dəyişikliklər edilib, 62 dövlət standartı isə ləğv edilib.",
+      "date": "hesabat dövrü",
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Sandartlaşdırma İnstitutu",
+        "AZSTAND"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bundan başqa, hesabat dövründə 84 dövlət standartının dövrü yoxlanılması aparılıb və ya dəyişikliklər edilib, 62 dövlət standartı ləğv edilib."
+      ]
+    },
+    {
+      "event_type": "texniki_şərtlərin_hazırlanması",
+      "description": "Sahibkarların sifarişi əsasında 124 texniki şərt hazırlanıb, ekspertiza edilib və dövlət qeydiyyatına alınıb.",
+      "date": "hesabat dövrü",
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Sandartlaşdırma İnstitutu",
+        "AZSTAND"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Sahibkarların sifarişi əsasında 124 texniki şərt hazırlanıb və ekspertiza edilərək dövlət qeydiyyatına alınıb."
+      ]
+    }
+  ],
+  "risks": []
+}

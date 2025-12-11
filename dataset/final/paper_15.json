@@ -1,0 +1,107 @@
+{
+  "article_id": 15,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/bakida-turkiye-azerbaycan-is-forumu-kecirilecek",
+  "title": "II Türkiyə-Azərbaycan İnvestisiya Forumunda 500-dən çox iştirakçı gözlənilir",
+  "entities": {
+    "persons": [
+      {
+        "name": "Salih Tüfekçi",
+        "position": "Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyinin (TÜİB) nümayəndəsi",
+        "role_in_story": "Forum haqqında məlumat verən şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyinin (TÜİB) nümayəndəsi Salih Tüfekçi Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      },
+      {
+        "name": "Cevdet Yılmaz",
+        "position": "Türkiyənin vitse-prezidenti",
+        "role_in_story": "Forum iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "O cümlədən, Türkiyənin vitse-prezidenti Cevdet Yılmaz, Azərbaycanın Baş naziri Əli Əsədov da forumda iştirak edəcək"
+        ]
+      },
+      {
+        "name": "Əli Əsədov",
+        "position": "Azərbaycanın Baş naziri",
+        "role_in_story": "Forum iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "O cümlədən, Türkiyənin vitse-prezidenti Cevdet Yılmaz, Azərbaycanın Baş naziri Əli Əsədov da forumda iştirak edəcək"
+        ]
+      },
+      {
+        "name": "Tural Hacılı",
+        "position": "İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini",
+        "role_in_story": "Forum haqqında məlumat verən rəsmi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Tədbirdə çıxış edən İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı isə deyib ki, I Azərbaycan-Türkiyə İnvestisiya Forumunda600-dən çox iştirakçı olub"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyi (TÜİB)",
+        "org_type": "ictimai birlik",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyinin (TÜİB) nümayəndəsi Salih Tüfekçi Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      },
+      {
+        "name": "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO)",
+        "org_type": "agentlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Tədbirdə çıxış edən İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı isə deyib"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dekabrın 23-də Bakıda - Heydər Əliyev Mərkəzində Türkiyə-Azərbaycan İş Forumu keçiriləcək."
+        ]
+      },
+      {
+        "name": "Heydər Əliyev Mərkəzi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dekabrın 23-də Bakıda - Heydər Əliyev Mərkəzində Türkiyə-Azərbaycan İş Forumu keçiriləcək."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "biznes_forumu",
+      "description": "II Türkiyə-Azərbaycan İş Forumu",
+      "date": "Dekabrın 23-də",
+      "location": "Heydər Əliyev Mərkəzi, Bakı",
+      "participants_persons": [
+        "Cevdet Yılmaz",
+        "Əli Əsədov"
+      ],
+      "participants_organizations": [
+        "Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyi (TÜİB)",
+        "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dekabrın 23-də Bakıda - Heydər Əliyev Mərkəzində Türkiyə-Azərbaycan İş Forumu keçiriləcək.",
+        "\"Bu il də biz yüksək səviyyəli hökumət və biznes nümayəndələri daxil olmaqla 500-dən çox iştirakçı gözləyirik.",
+        "Altı panel sessiyamız olacaq. Onlar müxtəlif sahələri - texnologiya, iqlim və şəhərsalmanı əhatə edəcək"
+      ]
+    }
+  ],
+  "risks": []
+}

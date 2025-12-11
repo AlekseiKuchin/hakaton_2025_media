@@ -1,0 +1,83 @@
+{
+  "article_id": 137,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251202022713682-Celilabadda-ovchuluq-teserrufatinda-yangin-sondurulub-YENILENIB",
+  "title": "Cəlilabadda ovçuluq təsərrüfatında yanğın söndürülüb - YENİLƏNİB",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "1news.az",
+        "org_type": "xəbər saytı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az-ın APA-ya istinadən verdiyi xəbərə görə, yanğın nəticəsində 5 hektar sahədə quru ot və qamışlıq sahə yanıb."
+        ]
+      },
+      {
+        "name": "APA",
+        "org_type": "xəbər agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az-ın APA-ya istinadən verdiyi xəbərə görə, yanğın nəticəsində 5 hektar sahədə quru ot və qamışlıq sahə yanıb."
+        ]
+      },
+      {
+        "name": "Cəlilabad Yanğından Mühafizə Hissəsi",
+        "org_type": "yanğından mühafizə hissəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Hadisə yerinə Cəlilabad Yanğından Mühafizə Hissəsinin texnikası və canlı qüvvəsi cəlb edilib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Cəlilabad rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Cəlilabad rayonunda bataqlıq ərazisində yerləşən ovçuluq təsərrüfatında baş verən yanğın söndürülüb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "yanğın və fövqəladə vəziyyət",
+      "description": "Cəlilabad rayonunda bataqlıq ərazidə yerləşən ovçuluq təsərrüfatında quru ot və qamışlıq sahəsində baş verən yanğın nəticəsində 5 hektar sahə yanıb, hadisə yerinə Cəlilabad Yanğından Mühafizə Hissəsinin texnikası və canlı qüvvəsi cəlb olunub və yanğın söndürülüb.",
+      "date": null,
+      "location": "Cəlilabad rayonu, bataqlıq ərazidə yerləşən ovçuluq təsərrüfatı",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Cəlilabad Yanğından Mühafizə Hissəsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Cəlilabad rayonunda bataqlıq ərazisində yerləşən ovçuluq təsərrüfatında baş verən yanğın söndürülüb.",
+        "1news.az-ın APA-ya istinadən verdiyi xəbərə görə, yanğın nəticəsində 5 hektar sahədə quru ot və qamışlıq sahə yanıb.",
+        "yanğın rayonda bataqlıq ərazisində yerləşən ovçuluq təsərrüfatında, quru ot və qamışlıq sahəsində qeydə alınıb.",
+        "Hadisə yerinə Cəlilabad Yanğından Mühafizə Hissəsinin texnikası və canlı qüvvəsi cəlb edilib.",
+        "Hazırda yanğının ətraf ərazilərə yayılmaması və lokallaşdırılması istiqamətində operativ tədbirlər görülür."
+      ]
+    },
+    {
+      "event_type": "araşdırma",
+      "description": "Cəlilabad rayonunda ovçuluq təsərrüfatında baş vermiş yanğınla bağlı səbəblərin müəyyən edilməsi üçün araşdırma aparılır.",
+      "date": null,
+      "location": "Cəlilabad rayonu",
+      "participants_persons": [],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Yanğının səbəbləri ilə bağlı araşdırma aparılır.",
+        "Yanğının səbəbləri araşdırılır."
+      ]
+    }
+  ],
+  "risks": []
+}

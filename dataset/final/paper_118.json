@@ -1,0 +1,66 @@
+{
+  "article_id": 118,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251205010849542-Bakida-Azerbaycan-ve-Belarus-herbi-mutexessisleri-gorushub",
+  "title": "Bakıda Azərbaycan və Belarus hərbi mütəxəssisləri görüşüb",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Azərbaycan Müdafiə Nazirliyi",
+        "org_type": "Government",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan və Belarus Müdafiə nazirlikləri arasında 2025-ci il üçün ikitərəfli hərbi əməkdaşlıq planına əsasən..."
+        ]
+      },
+      {
+        "name": "Belarus Müdafiə Nazirliyi",
+        "org_type": "Government",
+        "country": "Belarus",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan və Belarus Müdafiə nazirlikləri arasında 2025-ci il üçün ikitərəfli hərbi əməkdaşlıq planına əsasən..."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakıda Azərbaycan və Belarus hərbi mütəxəssisləri görüşüb"
+        ]
+      },
+      {
+        "name": "Belarus",
+        "country": "Belarus",
+        "evidence_sentences": [
+          "Azərbaycan və Belarus Müdafiə nazirlikləri arasında 2025-ci il üçün ikitərəfli hərbi əməkdaşlıq planına əsasən, Belarus nümayəndə heyəti ilə... görüş keçirilib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Working Meeting",
+      "description": "Bakıda Azərbaycan və Belarus Müdafiə nazirlikləri arasında pilotsuz aviakomplekslərin tətbiqi və operatorların hazırlanması sahəsində işçi görüş keçirilib.",
+      "date": "2025",
+      "location": "Bakı",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Müdafiə Nazirliyi",
+        "Belarus Müdafiə Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bakıda Azərbaycan və Belarus hərbi mütəxəssisləri görüşüb",
+        "Azərbaycan və Belarus Müdafiə nazirlikləri arasında 2025-ci il üçün ikitərəfli hərbi əməkdaşlıq planına əsasən, Belarus nümayəndə heyəti ilə “Pilotsuz aviakomplekslərin tətbiqi və pilotsuz uçuş aparatları operatorlarının hazırlanması sahəsində əməkdaşlığa dair işçi görüş” keçirilib."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,115 @@
+{
+  "article_id": 121,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251204045606536-Kelbecer-ve-Lachinda-yanginin-sondurulmesine-2-helikopter-celb-olunub-VIDEO-YENILENIB",
+  "title": "Kəlbəcər və Laçında yanğının söndürülməsinə 2 helikopter cəlb olunub - VİDEO - YENİLƏNİB",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Fövqəladə Hallar Nazirliyi (FHN)",
+        "org_type": "Government",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Fövqəladə Hallar Nazirliyi tərəfindən Kəlbəcər və Laçın rayonunlarının mürəkkəb relyefli dağlıq ərazilərində baş vermiş yanğınla mübarizə tədbirləri davam etdirilir."
+        ]
+      },
+      {
+        "name": "FHN-in Aviasiya dəstəsi",
+        "org_type": "Government Unit",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Yanğının daha geniş sahəyə yayılmasının qarşısını almaq və söndürülməsi işlərini sürətləndirmək məqsədilə əraziyə FHN-in Aviasiya dəstəsinin iki ədəd helikopteri də cəlb olunub."
+        ]
+      },
+      {
+        "name": "Dövlət Yanğından Mühafizə Xidməti",
+        "org_type": "Government Unit",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Həmçinin, yanğınlarla mübarizə tədbirlərində FHN-in Dövlət Yanğından Mühafizə və Xüsusi Riskli Xilasetmə xidmətləri... iştirak edir"
+        ]
+      },
+      {
+        "name": "Xüsusi Riskli Xilasetmə Xidməti",
+        "org_type": "Government Unit",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Həmçinin, yanğınlarla mübarizə tədbirlərində FHN-in Dövlət Yanğından Mühafizə və Xüsusi Riskli Xilasetmə xidmətləri... iştirak edir"
+        ]
+      },
+      {
+        "name": "Mülki müdafiə qoşunları",
+        "org_type": "Military/Government",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Həmçinin, yanğınlarla mübarizə tədbirlərində... Mülki müdafiə qoşunları və Qarabağ Regional Mərkəzinin qüvvələri iştirak edir"
+        ]
+      },
+      {
+        "name": "Qarabağ Regional Mərkəzi",
+        "org_type": "Government Unit",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Həmçinin, yanğınlarla mübarizə tədbirlərində... Mülki müdafiə qoşunları və Qarabağ Regional Mərkəzinin qüvvələri iştirak edir"
+        ]
+      },
+      {
+        "name": "APA",
+        "org_type": "Media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az APA-ya istinadən xəbər verir ki, bir neçə gündür ərazidə davam edən yanğının dağlıq ərazidəki meşə massivinə keçməsinin qarşısını almaq üçün əraziyə FHN-nin Aviasiya dəstəsinin 2 helikopteri... cəlb edilib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Kəlbəcər rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Fövqəladə Hallar Nazirliyi tərəfindən Kəlbəcər və Laçın rayonunlarının mürəkkəb relyefli dağlıq ərazilərində baş vermiş yanğınla mübarizə tədbirləri davam etdirilir."
+        ]
+      },
+      {
+        "name": "Laçın rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Fövqəladə Hallar Nazirliyi tərəfindən Kəlbəcər və Laçın rayonunlarının mürəkkəb relyefli dağlıq ərazilərində baş vermiş yanğınla mübarizə tədbirləri davam etdirilir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Yanğınsöndürmə əməliyyatı",
+      "description": "Kəlbəcər və Laçın rayonlarının dağlıq ərazilərində baş verən yanğının söndürülməsi üçün FHN-in müxtəlif qurumları və 2 helikopter cəlb olunub.",
+      "date": null,
+      "location": "Kəlbəcər və Laçın rayonları",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Fövqəladə Hallar Nazirliyi (FHN)",
+        "FHN-in Aviasiya dəstəsi",
+        "Dövlət Yanğından Mühafizə Xidməti",
+        "Xüsusi Riskli Xilasetmə Xidməti",
+        "Mülki müdafiə qoşunları",
+        "Qarabağ Regional Mərkəzi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Yanğının daha geniş sahəyə yayılmasının qarşısını almaq və söndürülməsi işlərini sürətləndirmək məqsədilə əraziyə FHN-in Aviasiya dəstəsinin iki ədəd helikopteri də cəlb olunub.",
+        "Həmçinin, yanğınlarla mübarizə tədbirlərində FHN-in Dövlət Yanğından Mühafizə və Xüsusi Riskli Xilasetmə xidmətləri, Mülki müdafiə qoşunları və Qarabağ Regional Mərkəzinin qüvvələri iştirak edir"
+      ]
+    }
+  ],
+  "risks": []
+}

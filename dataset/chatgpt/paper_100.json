@@ -1,0 +1,201 @@
+{
+  "article_id": 100,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208034010404-Turizm-shirketlerinin-Qarabag-ve-SHerqi-Zengezura-tanishliq-seferleri-teshkil-edilib",
+  "title": "Turizm şirkətlərinin Qarabağ və Şərqi Zəngəzura tanışlıq səfərləri təşkil edilib",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Dövlət Turizm Agentliyi",
+        "org_type": "dövlət agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azDövlət Turizm Agentliyinə istinadən xəbər verir ki, səfər Azərbaycan Turizm Bürosu (ATB), Xankəndi Hoteller Kompleksi, Azərbaycan Turizm Agentlikləri Assosiasiyası (ATAA), \"Azərbaycan Dəmir Yolları\" (ADY) və Şuşa Şəhər Dövlət Qoruğunun təşkilatçılığı ilə azad olunmuş ərazilərin turizm potensialını və mövcud infrastruktur imkanlarını tanıtmaq məqsədilə həyata keçirilib.",
+          "Həmçinin dekabrın 6-8-də Dövlət Turizm Agentliyinin Qarabağ Regional Turizm İdarəsi tərəfindən turizm şirkətləri və blogerlər üçün Şuşa, Xankəndi, Laçın və Zəngilan istiqamətlərinə infotur keçirilib."
+        ]
+      },
+      {
+        "name": "Azərbaycan Turizm Bürosu (ATB)",
+        "org_type": "turizm bürosu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azDövlət Turizm Agentliyinə istinadən xəbər verir ki, səfər Azərbaycan Turizm Bürosu (ATB), Xankəndi Hoteller Kompleksi, Azərbaycan Turizm Agentlikləri Assosiasiyası (ATAA), \"Azərbaycan Dəmir Yolları\" (ADY) və Şuşa Şəhər Dövlət Qoruğunun təşkilatçılığı ilə azad olunmuş ərazilərin turizm potensialını və mövcud infrastruktur imkanlarını tanıtmaq məqsədilə həyata keçirilib."
+        ]
+      },
+      {
+        "name": "Xankəndi Hoteller Kompleksi",
+        "org_type": "hoteller kompleksi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azDövlət Turizm Agentliyinə istinadən xəbər verir ki, səfər Azərbaycan Turizm Bürosu (ATB), Xankəndi Hoteller Kompleksi, Azərbaycan Turizm Agentlikləri Assosiasiyası (ATAA), \"Azərbaycan Dəmir Yolları\" (ADY) və Şuşa Şəhər Dövlət Qoruğunun təşkilatçılığı ilə azad olunmuş ərazilərin turizm potensialını və mövcud infrastruktur imkanlarını tanıtmaq məqsədilə həyata keçirilib."
+        ]
+      },
+      {
+        "name": "Azərbaycan Turizm Agentlikləri Assosiasiyası (ATAA)",
+        "org_type": "assosiasiya",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azDövlət Turizm Agentliyinə istinadən xəbər verir ki, səfər Azərbaycan Turizm Bürosu (ATB), Xankəndi Hoteller Kompleksi, Azərbaycan Turizm Agentlikləri Assosiasiyası (ATAA), \"Azərbaycan Dəmir Yolları\" (ADY) və Şuşa Şəhər Dövlət Qoruğunun təşkilatçılığı ilə azad olunmuş ərazilərin turizm potensialını və mövcud infrastruktur imkanlarını tanıtmaq məqsədilə həyata keçirilib."
+        ]
+      },
+      {
+        "name": "Azərbaycan Dəmir Yolları (ADY)",
+        "org_type": "dövlət dəmir yolu şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azDövlət Turizm Agentliyinə istinadən xəbər verir ki, səfər Azərbaycan Turizm Bürosu (ATB), Xankəndi Hoteller Kompleksi, Azərbaycan Turizm Agentlikləri Assosiasiyası (ATAA), \"Azərbaycan Dəmir Yolları\" (ADY) və Şuşa Şəhər Dövlət Qoruğunun təşkilatçılığı ilə azad olunmuş ərazilərin turizm potensialını və mövcud infrastruktur imkanlarını tanıtmaq məqsədilə həyata keçirilib.",
+          "İştirakçılar Qarabağ regionuna ADY-nin yeni açılmış Bakı–Ağdam–Bakı marşrutu üzrə sərnişin qatarı ilə yola düşüblər."
+        ]
+      },
+      {
+        "name": "Şuşa Şəhər Dövlət Qoruğu",
+        "org_type": "dövlət qoruğu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azDövlət Turizm Agentliyinə istinadən xəbər verir ki, səfər Azərbaycan Turizm Bürosu (ATB), Xankəndi Hoteller Kompleksi, Azərbaycan Turizm Agentlikləri Assosiasiyası (ATAA), \"Azərbaycan Dəmir Yolları\" (ADY) və Şuşa Şəhər Dövlət Qoruğunun təşkilatçılığı ilə azad olunmuş ərazilərin turizm potensialını və mövcud infrastruktur imkanlarını tanıtmaq məqsədilə həyata keçirilib."
+        ]
+      },
+      {
+        "name": "Dövlət Turizm Agentliyinin Qarabağ Regional Turizm İdarəsi",
+        "org_type": "regional turizm idarəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Həmçinin dekabrın 6-8-də Dövlət Turizm Agentliyinin Qarabağ Regional Turizm İdarəsi tərəfindən turizm şirkətləri və blogerlər üçün Şuşa, Xankəndi, Laçın və Zəngilan istiqamətlərinə infotur keçirilib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Qarabağ",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dekabrın 6-7-də Qarabağın turizm potensialını, eləcə də mövcud infrastruktur imkanlarını tanıtmaq məqsədilə 40 yerli turizm şirkətinin nümayəndələri üçün Xankəndi və Şuşa şəhərlərini əhatə edən tanışlıq səfəri təşkil olunub."
+        ]
+      },
+      {
+        "name": "Xankəndi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dekabrın 6-7-də Qarabağın turizm potensialını, eləcə də mövcud infrastruktur imkanlarını tanıtmaq məqsədilə 40 yerli turizm şirkətinin nümayəndələri üçün Xankəndi və Şuşa şəhərlərini əhatə edən tanışlıq səfəri təşkil olunub.",
+          "Səfər çərçivəsində turizm sənayesi nümayəndələri Xankəndi və Şuşada yerləşən mövcud hotellərlə, şəhərlərin təbii və mədəni irsi ilə yaxından tanış olublar.",
+          "Həmçinin dekabrın 6-8-də Dövlət Turizm Agentliyinin Qarabağ Regional Turizm İdarəsi tərəfindən turizm şirkətləri və blogerlər üçün Şuşa, Xankəndi, Laçın və Zəngilan istiqamətlərinə infotur keçirilib."
+        ]
+      },
+      {
+        "name": "Şuşa",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dekabrın 6-7-də Qarabağın turizm potensialını, eləcə də mövcud infrastruktur imkanlarını tanıtmaq məqsədilə 40 yerli turizm şirkətinin nümayəndələri üçün Xankəndi və Şuşa şəhərlərini əhatə edən tanışlıq səfəri təşkil olunub.",
+          "Səfər çərçivəsində turizm sənayesi nümayəndələri Xankəndi və Şuşada yerləşən mövcud hotellərlə, şəhərlərin təbii və mədəni irsi ilə yaxından tanış olublar.",
+          "Həmçinin dekabrın 6-8-də Dövlət Turizm Agentliyinin Qarabağ Regional Turizm İdarəsi tərəfindən turizm şirkətləri və blogerlər üçün Şuşa, Xankəndi, Laçın və Zəngilan istiqamətlərinə infotur keçirilib."
+        ]
+      },
+      {
+        "name": "Laçın",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Həmçinin dekabrın 6-8-də Dövlət Turizm Agentliyinin Qarabağ Regional Turizm İdarəsi tərəfindən turizm şirkətləri və blogerlər üçün Şuşa, Xankəndi, Laçın və Zəngilan istiqamətlərinə infotur keçirilib."
+        ]
+      },
+      {
+        "name": "Zəngilan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Həmçinin dekabrın 6-8-də Dövlət Turizm Agentliyinin Qarabağ Regional Turizm İdarəsi tərəfindən turizm şirkətləri və blogerlər üçün Şuşa, Xankəndi, Laçın və Zəngilan istiqamətlərinə infotur keçirilib."
+        ]
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "İştirakçılar Qarabağ regionuna ADY-nin yeni açılmış Bakı–Ağdam–Bakı marşrutu üzrə sərnişin qatarı ilə yola düşüblər."
+        ]
+      },
+      {
+        "name": "Ağdam",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "İştirakçılar Qarabağ regionuna ADY-nin yeni açılmış Bakı–Ağdam–Bakı marşrutu üzrə sərnişin qatarı ilə yola düşüblər."
+        ]
+      },
+      {
+        "name": "Qarabağ regionu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "İştirakçılar Qarabağ regionuna ADY-nin yeni açılmış Bakı–Ağdam–Bakı marşrutu üzrə sərnişin qatarı ilə yola düşüblər."
+        ]
+      },
+      {
+        "name": "azad olunmuş ərazilər",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "1news.azDövlət Turizm Agentliyinə istinadən xəbər verir ki, səfər Azərbaycan Turizm Bürosu (ATB), Xankəndi Hoteller Kompleksi, Azərbaycan Turizm Agentlikləri Assosiasiyası (ATAA), \"Azərbaycan Dəmir Yolları\" (ADY) və Şuşa Şəhər Dövlət Qoruğunun təşkilatçılığı ilə azad olunmuş ərazilərin turizm potensialını və mövcud infrastruktur imkanlarını tanıtmaq məqsədilə həyata keçirilib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "tanışlıq səfəri",
+      "description": "Dekabrın 6-7-də Qarabağın turizm potensialını və mövcud infrastruktur imkanlarını tanıtmaq məqsədilə 40 yerli turizm şirkətinin nümayəndələri üçün Xankəndi və Şuşa şəhərlərini əhatə edən tanışlıq səfəri təşkil olunub.",
+      "date": "dekabrın 6-7-də",
+      "location": "Qarabağ, Xankəndi, Şuşa",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Turizm Agentliyi",
+        "Azərbaycan Turizm Bürosu (ATB)",
+        "Xankəndi Hoteller Kompleksi",
+        "Azərbaycan Turizm Agentlikləri Assosiasiyası (ATAA)",
+        "Azərbaycan Dəmir Yolları (ADY)",
+        "Şuşa Şəhər Dövlət Qoruğu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dekabrın 6-7-də Qarabağın turizm potensialını, eləcə də mövcud infrastruktur imkanlarını tanıtmaq məqsədilə 40 yerli turizm şirkətinin nümayəndələri üçün Xankəndi və Şuşa şəhərlərini əhatə edən tanışlıq səfəri təşkil olunub.",
+        "1news.azDövlət Turizm Agentliyinə istinadən xəbər verir ki, səfər Azərbaycan Turizm Bürosu (ATB), Xankəndi Hoteller Kompleksi, Azərbaycan Turizm Agentlikləri Assosiasiyası (ATAA), \"Azərbaycan Dəmir Yolları\" (ADY) və Şuşa Şəhər Dövlət Qoruğunun təşkilatçılığı ilə azad olunmuş ərazilərin turizm potensialını və mövcud infrastruktur imkanlarını tanıtmaq məqsədilə həyata keçirilib.",
+        "Səfər çərçivəsində turizm sənayesi nümayəndələri Xankəndi və Şuşada yerləşən mövcud hotellərlə, şəhərlərin təbii və mədəni irsi ilə yaxından tanış olublar."
+      ]
+    },
+    {
+      "event_type": "nəqliyyat marşrutu istifadəsi",
+      "description": "İştirakçılar Qarabağ regionuna Azərbaycan Dəmir Yollarının yeni açılmış Bakı–Ağdam–Bakı marşrutu üzrə sərnişin qatarı ilə yola düşüblər.",
+      "date": null,
+      "location": "Bakı, Ağdam, Qarabağ regionu",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Dəmir Yolları (ADY)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "İştirakçılar Qarabağ regionuna ADY-nin yeni açılmış Bakı–Ağdam–Bakı marşrutu üzrə sərnişin qatarı ilə yola düşüblər."
+      ]
+    },
+    {
+      "event_type": "infotur",
+      "description": "Dekabrın 6-8-də Dövlət Turizm Agentliyinin Qarabağ Regional Turizm İdarəsi tərəfindən turizm şirkətləri və blogerlər üçün Şuşa, Xankəndi, Laçın və Zəngilan istiqamətlərinə infotur keçirilib və iştirakçılar bölgədəki mövcud turizm vəziyyəti, bərpa-quruculuq prosesləri və formalaşmaqda olan yeni turizm infrastrukturu ilə tanış olublar.",
+      "date": "dekabrın 6-8-də",
+      "location": "Şuşa, Xankəndi, Laçın, Zəngilan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Turizm Agentliyi",
+        "Dövlət Turizm Agentliyinin Qarabağ Regional Turizm İdarəsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Həmçinin dekabrın 6-8-də Dövlət Turizm Agentliyinin Qarabağ Regional Turizm İdarəsi tərəfindən turizm şirkətləri və blogerlər üçün Şuşa, Xankəndi, Laçın və Zəngilan istiqamətlərinə infotur keçirilib.",
+        "İnfotur zamanı iştirakçılar bölgədəki mövcud turizm vəziyyəti, bərpa-quruculuq prosesləri və regionun formalaşmaqda olan yeni turizm infrastrukturu ilə tanış olublar."
+      ]
+    }
+  ],
+  "risks": []
+}

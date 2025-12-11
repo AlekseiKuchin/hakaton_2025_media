@@ -1,0 +1,88 @@
+{
+  "article_id": 126,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251204091643506-Ceyhun-Bayramov-Hakan-Fidanla-gorushub",
+  "title": "Ceyhun Bayramov Hakan Fidanla görüşüb",
+  "entities": {
+    "persons": [
+      {
+        "name": "Ceyhun Bayramov",
+        "position": "Azərbaycanın xarici işlər naziri",
+        "role_in_story": "Görüş iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycanın xarici işlər naziri Ceyhun Bayramov 3 dekabr 2025-ci il tarixində ATƏT-in Nazirlər Şurasının 32-ci iclası çərçivəsində Türkiyənin xarici işlər naziri Hakan Fidan ilə görüşüb."
+        ]
+      },
+      {
+        "name": "Hakan Fidan",
+        "position": "Türkiyənin xarici işlər naziri",
+        "role_in_story": "Görüş iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycanın xarici işlər naziri Ceyhun Bayramov 3 dekabr 2025-ci il tarixində ATƏT-in Nazirlər Şurasının 32-ci iclası çərçivəsində Türkiyənin xarici işlər naziri Hakan Fidan ilə görüşüb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "ATƏT",
+        "org_type": "beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycanın xarici işlər naziri Ceyhun Bayramov 3 dekabr 2025-ci il tarixində ATƏT-in Nazirlər Şurasının 32-ci iclası çərçivəsində Türkiyənin xarici işlər naziri Hakan Fidan ilə görüşüb."
+        ]
+      },
+      {
+        "name": "Xarici İşlər Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Xarici İşlər Nazirliyindən1news.az-a bildirilib ki, görüşdə Azərbaycan-Türkiyə arasında möhkəm dostluq, qardaşlıq və strateji müttəfiqlik münasibətlərinin bütün istiqamətlər üzrə inkişafı məsələləri, habelə geniş bölgədə mövcud təhlükəsizlik vəziyyəti, regional sülh və sabitliyin təmin olunması istiqamətində görülən tədbirlər müzakirə olunub."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Nazirlər beynəlxalq təşkilatlar çərçivəsində sıx əməkdaşlığın davam etdirilməsinin əhəmiyyətini qeyd edərək, Azərbaycan və Türkiyənin bir-birini qarşılıqlı şəkildə dəstəkləməsinin regional əməkdaşlığa müsbət töhfə verdiyini vurğulayıblar."
+        ]
+      },
+      {
+        "name": "Türkiyə",
+        "country": "Türkiyə",
+        "evidence_sentences": [
+          "Nazirlər beynəlxalq təşkilatlar çərçivəsində sıx əməkdaşlığın davam etdirilməsinin əhəmiyyətini qeyd edərək, Azərbaycan və Türkiyənin bir-birini qarşılıqlı şəkildə dəstəkləməsinin regional əməkdaşlığa müsbət töhfə verdiyini vurğulayıblar."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "diplomatik görüş",
+      "description": "Azərbaycan və Türkiyə xarici işlər nazirləri ATƏT-in Nazirlər Şurasının iclası çərçivəsində ikitərəfli əməkdaşlıq və regional məsələləri müzakirə ediblər",
+      "date": "2025-12-03",
+      "location": null,
+      "participants_persons": [
+        "Ceyhun Bayramov",
+        "Hakan Fidan"
+      ],
+      "participants_organizations": [
+        "ATƏT",
+        "Xarici İşlər Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycanın xarici işlər naziri Ceyhun Bayramov 3 dekabr 2025-ci il tarixində ATƏT-in Nazirlər Şurasının 32-ci iclası çərçivəsində Türkiyənin xarici işlər naziri Hakan Fidan ilə görüşüb.",
+        "Tərəflər iqtisadiyyat və ticarət, energetika və nəqliyyat-kommunikasiya layihələri, o cümlədən regional bağlantı təşəbbüslərinin reallaşdırılması ilə bağlı perspektivləri nəzərdən keçiriblər."
+      ]
+    }
+  ],
+  "risks": []
+}

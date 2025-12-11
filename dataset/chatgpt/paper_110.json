@@ -1,0 +1,376 @@
+{
+  "article_id": 110,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251206110428472-Avanturist-cehdler-reallashmayan-xulyalar-ve-miskin-insanlar-Kamaleddin-Qafarov",
+  "title": "Avantürist cəhdlər, reallaşmayan xülyalar və miskin insanlar - Kamaləddin Qafarov",
+  "entities": {
+    "persons": [
+      {
+        "name": "Ramiz Mehdiyev",
+        "position": "bir vaxtlar hakimiyyət strukturlarında mühüm rol oynayan siyasətçi",
+        "role_in_story": "Əli Kərimli və Milli Şura ilə birlikdə ölkədə qeyri-sabitlik yaratmaq, hakimiyyətə təzyiq göstərmək və dövlət çevrilişi planlarında əsas fiqur kimi təqdim olunur, gizli görüşlər və proseslərin koordinasiyası ilə bağlı ittiham edilir",
+        "risk_types": [
+          "criminal_ties",
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Bir vaxtlar hakimiyyət strukturlarında mühüm rol oynayan, lakin sonradan siyasi meydanda öz təsir imkanlarını itirən Ramiz Mehdiyev üçün kənardan prosesləri manipulyasiya etmək əsas hədəfə çevrilmişdi.",
+          "Nəticədə bu iki fiqur və \"mifik struktur\" arasında yaranan siyasi simbioz ölkədə qeyri-sabitlik yaratmaq, hakimiyyətə təzyiq göstərmək və nəhayət, dövlət çevrilişi yolu ilə hakimiyyəti ələ keçirmək planlarının mərkəzinə çevrildi.",
+          "\"Boz kardinal\" obrazı ilə tanınan Ramiz Mehdiyevin gizli görüşləri, məxfi məlumatların ötürülməsi və proseslərin koordinasiyası barədə yayılan məlumatlar bu ittifaqın xəyanətkar mahiyyətini bir daha üzə çıxarır.",
+          "Ehtimal etmək olar ki, istintaq nəticəsində bu şəxslərin həmçinin 1991-1992-ci illərdə Azərbaycanın vətəndaş müharibəsi astanasına gətirilməsində də aparıcı rol oynadıqları aşkar edilə bilər."
+        ]
+      },
+      {
+        "name": "Əli Kərimli",
+        "position": "müxalifət siyasətçisi",
+        "role_in_story": "Mehdiyevlə birlikdə Milli Şura və AXCP xətti ilə mitinqlərə rəhbərlik edən, sosial gərginliyi artırmağa və \"Qafqaz baharı\" ssenarisi əsasında çevrilişə bənzər prosesləri stimullaşdırmağa çalışan əsas fiqur kimi təsvir olunur",
+        "risk_types": [
+          "criminal_ties",
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Əli Kərimli isə uzun illərdir reallıqlara uyğunlaşmayan, cəmiyyətdən dəstək görməyən müxalifət iddiasını yalnız belə ittifaqlarla davam etdirməyə çalışırdı.",
+          "Nəticədə bu iki fiqur və \"mifik struktur\" arasında yaranan siyasi simbioz ölkədə qeyri-sabitlik yaratmaq, hakimiyyətə təzyiq göstərmək və nəhayət, dövlət çevrilişi yolu ilə hakimiyyəti ələ keçirmək planlarının mərkəzinə çevrildi.",
+          "Milli Şura adına keçirilən mitinqlərin ardınca Ramiz Mehdiyevin kənardan diktə etdiyi digər tələblər və Əli Kərimlinin bu tələblərə kor-koranə əməl etməsi faktiki olaraq \"icraçı-sifarişçi\" modelini formalaşdırmışdı.",
+          "Mehdiyev mitinqlərin davamlı olmasını, kütlənin küçələrə çıxarılmasını, sosial gərginliyin artırılmasını tələb edir, Kərimli isə bu prosesin önündə gedən əsas fiqur kimi təqdim olunurdu.",
+          "Əli Kərimlinin \"Qafqaz baharı\" ssenarisi də bu kontekstdə diqqət çəkir.",
+          "O, regionda baş verən geosiyasi dəyişikliklərin Azərbaycanda da analoji proseslər doğura biləcəyini düşünərək kənar güclərin dəstəyi ilə çevrilişə bənzər prosesləri stimullaşdırmağa çalışırdı."
+        ]
+      },
+      {
+        "name": "Cəmi Həsənli",
+        "position": "Milli Şuranın rəhbəri",
+        "role_in_story": "Mehdiyev-Kərimli planının ön səhnəsi kimi təqdim olunan Milli Şura layihəsinə rəhbərlik edən şəxs kimi qeyd olunur",
+        "risk_types": [
+          "criminal_ties",
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Onun fikrincə, Cəmi Həsənlinin rəhbərlik etdiyi Milli Şura layihəsi həmin planın ön səhnəsi idi."
+        ]
+      },
+      {
+        "name": "Kamaləddin Qafarov",
+        "position": "Milli Məclisin deputatı",
+        "role_in_story": "Mehdiyev-Kərimli-Milli Şura xəttinin iflasını və antimilli qaragüruhun ifşasını şərh edən, bu cəhdləri dövlətçiliyə xəyanət kimi dəyərləndirən deputat",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, Milli Məclisin deputatı Kamaləddin Qafarov son dövrdə ölkədə ifşa edilən antimilli qaragüruhu belə dəyərləndirib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Milli Şura",
+        "org_type": "müxalifət koalisiyası",
+        "country": "Azərbaycan",
+        "risk_types": [
+          "criminal_ties",
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Onun fikrincə, Cəmi Həsənlinin rəhbərlik etdiyi Milli Şura layihəsi həmin planın ön səhnəsi idi.",
+          "Formal olaraq müxalifət koalisiyası kimi təqdim olunan bu qurum, əslində, daxildən iflasa məhkum idi.",
+          "Milli Şura adına keçirilən mitinqlərin ardınca Ramiz Mehdiyevin kənardan diktə etdiyi digər tələblər və Əli Kərimlinin bu tələblərə kor-koranə əməl etməsi faktiki olaraq \"icraçı-sifarişçi\" modelini formalaşdırmışdı.",
+          "AXCP və Milli Şura xəttinin Rusiyadakı bir qisim azərbaycanlılar tərəfindən maliyyələşdirilməsi, bəzi şübhəli kanallarla əlaqələrin mövcudluğu artıq uzun müddətdir ictimai müzakirələrdə yer alırdı."
+        ]
+      },
+      {
+        "name": "AXCP",
+        "org_type": "müxalifət partiyası",
+        "country": "Azərbaycan",
+        "risk_types": [
+          "criminal_ties",
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "AXCP və Milli Şura xəttinin Rusiyadakı bir qisim azərbaycanlılar tərəfindən maliyyələşdirilməsi, bəzi şübhəli kanallarla əlaqələrin mövcudluğu artıq uzun müddətdir ictimai müzakirələrdə yer alırdı.",
+          "Xüsusilə Rusiya-Ukrayna müharibəsindən sonra Moskvanın Cənubi Qafqazdakı təsirini bərpa etmək planları da bu kontekstdə təsadüfi deyil.",
+          "Çünki prosesin əsas daşıyıcılarından biri kimi AXCP-nin öndə getməsi, Mehdiyevin isə köhnə əlaqələrindən istifadə etməsi ehtimalı ciddi təhlükə yaradırdı."
+        ]
+      },
+      {
+        "name": "Milli Məclis",
+        "org_type": "parlament",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, Milli Məclisin deputatı Kamaləddin Qafarov son dövrdə ölkədə ifşa edilən antimilli qaragüruhu belə dəyərləndirib."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, Milli Məclisin deputatı Kamaləddin Qafarov son dövrdə ölkədə ifşa edilən antimilli qaragüruhu belə dəyərləndirib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Ramiz Mehdiyev-Əli Kərimli-Milli Şura antidövlətçilik xəttinin iflası və ifşası Azərbaycanın siyasi sisteminə qarşı planlaşdırılan təxribatların mahiyyətini açıq şəkildə göstərdi.",
+          "O, regionda baş verən geosiyasi dəyişikliklərin Azərbaycanda da analoji proseslər doğura biləcəyini düşünərək kənar güclərin dəstəyi ilə çevrilişə bənzər prosesləri stimullaşdırmağa çalışırdı.",
+          "Ehtimal etmək olar ki, istintaq nəticəsində bu şəxslərin həmçinin 1991-1992-ci illərdə Azərbaycanın vətəndaş müharibəsi astanasına gətirilməsində də aparıcı rol oynadıqları aşkar edilə bilər."
+        ]
+      },
+      {
+        "name": "Rusiya",
+        "country": "Rusiya",
+        "evidence_sentences": [
+          "Bu məqsədlə Rusiyadakı müəyyən qruplar, həmçinin diaspora vasitəsilə maliyyə və informasiya dəstəyi təmin olunurdu.",
+          "AXCP və Milli Şura xəttinin Rusiyadakı bir qisim azərbaycanlılar tərəfindən maliyyələşdirilməsi, bəzi şübhəli kanallarla əlaqələrin mövcudluğu artıq uzun müddətdir ictimai müzakirələrdə yer alırdı.",
+          "Xüsusilə Rusiya-Ukrayna müharibəsindən sonra Moskvanın Cənubi Qafqazdakı təsirini bərpa etmək planları da bu kontekstdə təsadüfi deyil."
+        ]
+      },
+      {
+        "name": "Moskva",
+        "country": "Rusiya",
+        "evidence_sentences": [
+          "Xüsusilə Rusiya-Ukrayna müharibəsindən sonra Moskvanın Cənubi Qafqazdakı təsirini bərpa etmək planları da bu kontekstdə təsadüfi deyil."
+        ]
+      },
+      {
+        "name": "Cənubi Qafqaz",
+        "country": null,
+        "evidence_sentences": [
+          "Xüsusilə Rusiya-Ukrayna müharibəsindən sonra Moskvanın Cənubi Qafqazdakı təsirini bərpa etmək planları da bu kontekstdə təsadüfi deyil."
+        ]
+      },
+      {
+        "name": "Ukrayna",
+        "country": "Ukrayna",
+        "evidence_sentences": [
+          "Xüsusilə Rusiya-Ukrayna müharibəsindən sonra Moskvanın Cənubi Qafqazdakı təsirini bərpa etmək planları da bu kontekstdə təsadüfi deyil."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Mehdiyev-Kərimli siyasi ittifaqı və dövlət çevrilişi planları",
+      "description": "Ramiz Mehdiyev və Əli Kərimli arasında formalaşan siyasi simbioz vasitəsilə ölkədə qeyri-sabitlik yaratmaq, hakimiyyətə təzyiq göstərmək və dövlət çevrilişi yolu ilə hakimiyyəti ələ keçirmək planları qurulduğu iddia edilir.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Ramiz Mehdiyev",
+        "Əli Kərimli"
+      ],
+      "participants_organizations": [
+        "Milli Şura",
+        "AXCP"
+      ],
+      "related_risk_types": [
+        "criminal_ties",
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Nəticədə bu iki fiqur və \"mifik struktur\" arasında yaranan siyasi simbioz ölkədə qeyri-sabitlik yaratmaq, hakimiyyətə təzyiq göstərmək və nəhayət, dövlət çevrilişi yolu ilə hakimiyyəti ələ keçirmək planlarının mərkəzinə çevrildi.",
+        "Əslində isə, icra edilən planın arxasında qara qüvvələrin ölkədə xaos yaratmaq və siyasi sistemi təzyiq altında saxlamaq niyyəti dururdu."
+      ]
+    },
+    {
+      "event_type": "Milli Şura mitinqləri və \"icraçı-sifarişçi\" modeli",
+      "description": "Milli Şura adı ilə keçirilən mitinqlərin Ramiz Mehdiyev tərəfindən kənardan diktə olunduğu, Əli Kərimlinin isə bu tələblərə kor-koranə əməl etməsi nəticəsində \"icraçı-sifarişçi\" modelinin formalaşdığı bildirilir.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Ramiz Mehdiyev",
+        "Əli Kərimli",
+        "Cəmi Həsənli"
+      ],
+      "participants_organizations": [
+        "Milli Şura"
+      ],
+      "related_risk_types": [
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "Milli Şura adına keçirilən mitinqlərin ardınca Ramiz Mehdiyevin kənardan diktə etdiyi digər tələblər və Əli Kərimlinin bu tələblərə kor-koranə əməl etməsi faktiki olaraq \"icraçı-sifarişçi\" modelini formalaşdırmışdı.",
+        "Mehdiyev mitinqlərin davamlı olmasını, kütlənin küçələrə çıxarılmasını, sosial gərginliyin artırılmasını tələb edir, Kərimli isə bu prosesin önündə gedən əsas fiqur kimi təqdim olunurdu."
+      ]
+    },
+    {
+      "event_type": "\"Qafqaz baharı\" ssenarisi və çevrilişə bənzər proseslərin stimullaşdırılması",
+      "description": "Əli Kərimlinin regiondakı geosiyasi dəyişikliklərdən faydalanaraq \"Qafqaz baharı\" ssenarisi əsasında Azərbaycanda çevrilişə bənzər prosesləri kənar güclərin dəstəyi ilə stimullaşdırmağa çalışdığı qeyd olunur.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Əli Kərimli"
+      ],
+      "participants_organizations": [
+        "AXCP",
+        "Milli Şura"
+      ],
+      "related_risk_types": [
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "Əli Kərimlinin \"Qafqaz baharı\" ssenarisi də bu kontekstdə diqqət çəkir.",
+        "O, regionda baş verən geosiyasi dəyişikliklərin Azərbaycanda da analoji proseslər doğura biləcəyini düşünərək kənar güclərin dəstəyi ilə çevrilişə bənzər prosesləri stimullaşdırmağa çalışırdı."
+      ]
+    },
+    {
+      "event_type": "AXCP və Milli Şura xəttinin Rusiyadan və diasporadan maliyyələşdirilməsi",
+      "description": "Məqalədə AXCP və Milli Şura xəttinin Rusiyadakı müəyyən qruplar və diaspora vasitəsilə maliyyə və informasiya dəstəyi aldığı, şübhəli kanallarla əlaqələrin mövcud olduğu iddia olunur.",
+      "date": null,
+      "location": "Rusiya",
+      "participants_persons": [
+        "Ramiz Mehdiyev",
+        "Əli Kərimli"
+      ],
+      "participants_organizations": [
+        "AXCP",
+        "Milli Şura"
+      ],
+      "related_risk_types": [
+        "criminal_ties",
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Bu məqsədlə Rusiyadakı müəyyən qruplar, həmçinin diaspora vasitəsilə maliyyə və informasiya dəstəyi təmin olunurdu.",
+        "AXCP və Milli Şura xəttinin Rusiyadakı bir qisim azərbaycanlılar tərəfindən maliyyələşdirilməsi, bəzi şübhəli kanallarla əlaqələrin mövcudluğu artıq uzun müddətdir ictimai müzakirələrdə yer alırdı.",
+        "Bu mexanizm həm siyasi, həm də media təsirinin xaricdən yönləndirildiyini aşkar şəkildə göstərirdi."
+      ]
+    },
+    {
+      "event_type": "Mehdiyevin gizli görüşləri və proseslərin koordinasiyası",
+      "description": "Ramiz Mehdiyevin \"boz kardinal\" kimi gizli görüşlər keçirməsi, məxfi məlumatlar ötürməsi və prosesləri koordinasiya etməsi barədə yayılan məlumatlar ittifaqın xəyanətkar mahiyyətini göstərən elementlər kimi qeyd olunur.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Ramiz Mehdiyev"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "\"Boz kardinal\" obrazı ilə tanınan Ramiz Mehdiyevin gizli görüşləri, məxfi məlumatların ötürülməsi və proseslərin koordinasiyası barədə yayılan məlumatlar bu ittifaqın xəyanətkar mahiyyətini bir daha üzə çıxarır."
+      ]
+    },
+    {
+      "event_type": "İstintaq ehtimalı və 1991-1992-ci illərdə vətəndaş müharibəsi astanasına gətirilməsinin araşdırılması",
+      "description": "Müəllif ehtimal edir ki, istintaq nəticəsində Mehdiyev və tərəfdarlarının 1991-1992-ci illərdə Azərbaycanın vətəndaş müharibəsi astanasına gətirilməsində aparıcı rol oynaması faktı da aşkar edilə bilər.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Ramiz Mehdiyev",
+        "Əli Kərimli"
+      ],
+      "participants_organizations": [
+        "Milli Şura",
+        "AXCP"
+      ],
+      "related_risk_types": [
+        "criminal_ties",
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Ehtimal etmək olar ki, istintaq nəticəsində bu şəxslərin həmçinin 1991-1992-ci illərdə Azərbaycanın vətəndaş müharibəsi astanasına gətirilməsində də aparıcı rol oynadıqları aşkar edilə bilər."
+      ]
+    },
+    {
+      "event_type": "Moskvanın Cənubi Qafqazda təsirini bərpa planları və AXCP-nin rolu",
+      "description": "Rusiya-Ukrayna müharibəsindən sonra Moskvanın Cənubi Qafqazda təsirini bərpa etmək planlarının əsas daşıyıcılarından biri kimi AXCP-nin önə çəkilməsi və Mehdiyevin köhnə əlaqələrindən istifadə etməsi ehtimalı təhlükə kimi göstərilir.",
+      "date": null,
+      "location": "Cənubi Qafqaz",
+      "participants_persons": [
+        "Ramiz Mehdiyev"
+      ],
+      "participants_organizations": [
+        "AXCP"
+      ],
+      "related_risk_types": [
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "Xüsusilə Rusiya-Ukrayna müharibəsindən sonra Moskvanın Cənubi Qafqazdakı təsirini bərpa etmək planları da bu kontekstdə təsadüfi deyil.",
+        "Çünki prosesin əsas daşıyıcılarından biri kimi AXCP-nin öndə getməsi, Mehdiyevin isə köhnə əlaqələrindən istifadə etməsi ehtimalı ciddi təhlükə yaradırdı."
+      ]
+    },
+    {
+      "event_type": "Antimilli qaragüruhun ifşası barədə Kamaləddin Qafarovun çıxışı",
+      "description": "Milli Məclisin deputatı Kamaləddin Qafarov son dövrdə ölkədə ifşa edilən antimilli qaragüruh və Mehdiyev-Kərimli-Milli Şura xəttinin iflası barədə fikirlərini ictimaiyyətə çatdırır.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Kamaləddin Qafarov"
+      ],
+      "participants_organizations": [
+        "Milli Məclis"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Ramiz Mehdiyev-Əli Kərimli-Milli Şura antidövlətçilik xəttinin iflası və ifşası Azərbaycanın siyasi sisteminə qarşı planlaşdırılan təxribatların mahiyyətini açıq şəkildə göstərdi.",
+        "1news.azxəbər verir ki, Milli Məclisin deputatı Kamaləddin Qafarov son dövrdə ölkədə ifşa edilən antimilli qaragüruhu belə dəyərləndirib."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "criminal_ties",
+      "description": "Məqalədə Ramiz Mehdiyev, Əli Kərimli və Cəmi Həsənlinin başında dayandığı Milli Şura və AXCP xəttinin xaricdən maliyyələşən, qara qüvvələrlə və Moskvanın Cənubi Qafqazda təsirini bərpa planları ilə əlaqəli şəkildə ölkədə xaos, dövlət çevrilişi və hətta vətəndaş müharibəsi təhlükəsi yaradan şəbəkələrlə bağlılığı iddia olunur.",
+      "persons_involved": [
+        "Ramiz Mehdiyev",
+        "Əli Kərimli",
+        "Cəmi Həsənli"
+      ],
+      "organizations_involved": [
+        "Milli Şura",
+        "AXCP"
+      ],
+      "events_related": [
+        "Mehdiyev-Kərimli siyasi ittifaqı və dövlət çevrilişi planları",
+        "Milli Şura mitinqləri və \"icraçı-sifarişçi\" modeli",
+        "\"Qafqaz baharı\" ssenarisi və çevrilişə bənzər proseslərin stimullaşdırılması",
+        "AXCP və Milli Şura xəttinin Rusiyadan və diasporadan maliyyələşdirilməsi",
+        "Mehdiyevin gizli görüşləri və proseslərin koordinasiyası",
+        "İstintaq ehtimalı və 1991-1992-ci illərdə vətəndaş müharibəsi astanasına gətirilməsinin araşdırılması",
+        "Moskvanın Cənubi Qafqazda təsirini bərpa planları və AXCP-nin rolu"
+      ],
+      "evidence_sentences": [
+        "Nəticədə bu iki fiqur və \"mifik struktur\" arasında yaranan siyasi simbioz ölkədə qeyri-sabitlik yaratmaq, hakimiyyətə təzyiq göstərmək və nəhayət, dövlət çevrilişi yolu ilə hakimiyyəti ələ keçirmək planlarının mərkəzinə çevrildi.",
+        "Əslində isə, icra edilən planın arxasında qara qüvvələrin ölkədə xaos yaratmaq və siyasi sistemi təzyiq altında saxlamaq niyyəti dururdu.",
+        "Bu məqsədlə Rusiyadakı müəyyən qruplar, həmçinin diaspora vasitəsilə maliyyə və informasiya dəstəyi təmin olunurdu.",
+        "AXCP və Milli Şura xəttinin Rusiyadakı bir qisim azərbaycanlılar tərəfindən maliyyələşdirilməsi, bəzi şübhəli kanallarla əlaqələrin mövcudluğu artıq uzun müddətdir ictimai müzakirələrdə yer alırdı.",
+        "\"Boz kardinal\" obrazı ilə tanınan Ramiz Mehdiyevin gizli görüşləri, məxfi məlumatların ötürülməsi və proseslərin koordinasiyası barədə yayılan məlumatlar bu ittifaqın xəyanətkar mahiyyətini bir daha üzə çıxarır.",
+        "Xüsusilə Rusiya-Ukrayna müharibəsindən sonra Moskvanın Cənubi Qafqazdakı təsirini bərpa etmək planları da bu kontekstdə təsadüfi deyil.",
+        "Çünki prosesin əsas daşıyıcılarından biri kimi AXCP-nin öndə getməsi, Mehdiyevin isə köhnə əlaqələrindən istifadə etməsi ehtimalı ciddi təhlükə yaradırdı."
+      ]
+    },
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Yazıda Mehdiyev-Kərimli-Milli Şura xəttinin antimilli fəaliyyətlərinin ifşa olunması, bu şəxslər barədə aparılan və ya aparıla biləcək istintaqın 1991-1992-ci illərdə ölkəni vətəndaş müharibəsi astanasına gətirməkdə rollarını da üzə çıxara biləcəyi ehtimalı qeyd edilir.",
+      "persons_involved": [
+        "Ramiz Mehdiyev",
+        "Əli Kərimli",
+        "Cəmi Həsənli"
+      ],
+      "organizations_involved": [
+        "Milli Şura",
+        "AXCP"
+      ],
+      "events_related": [
+        "Mehdiyev-Kərimli siyasi ittifaqı və dövlət çevrilişi planları",
+        "AXCP və Milli Şura xəttinin Rusiyadan və diasporadan maliyyələşdirilməsi",
+        "İstintaq ehtimalı və 1991-1992-ci illərdə vətəndaş müharibəsi astanasına gətirilməsinin araşdırılması",
+        "Antimilli qaragüruhun ifşası barədə Kamaləddin Qafarovun çıxışı"
+      ],
+      "evidence_sentences": [
+        "Ramiz Mehdiyev-Əli Kərimli-Milli Şura antidövlətçilik xəttinin iflası və ifşası Azərbaycanın siyasi sisteminə qarşı planlaşdırılan təxribatların mahiyyətini açıq şəkildə göstərdi.",
+        "1news.azxəbər verir ki, Milli Məclisin deputatı Kamaləddin Qafarov son dövrdə ölkədə ifşa edilən antimilli qaragüruhu belə dəyərləndirib.",
+        "Ehtimal etmək olar ki, istintaq nəticəsində bu şəxslərin həmçinin 1991-1992-ci illərdə Azərbaycanın vətəndaş müharibəsi astanasına gətirilməsində də aparıcı rol oynadıqları aşkar edilə bilər.",
+        "Bu cür cəhdlərin vaxtında aşkarlanması da dövlətçiliyin möhkəmlənməsi və ölkənin sükanının etibarlı əllərdə olması qənaəti baxımından mühüm əhəmiyyət daşıyır."
+      ]
+    }
+  ]
+}

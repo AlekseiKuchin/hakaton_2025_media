@@ -1,0 +1,105 @@
+{
+  "article_id": 29,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128456.html",
+  "title": "Hikmət Hacıyev Mixail Qaluzinlə regional və beynəlxalq məsələlər üzrə fikir mübadiləsi aparıb",
+  "entities": {
+    "persons": [
+      {
+        "name": "Hikmət Hacıyev",
+        "position": "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının xarici siyasət məsələləri şöbəsinin müdiri",
+        "role_in_story": "Rusiya xarici işlər nazirinin müavini Mixail Qaluzinlə Bakıda görüş keçirən Azərbaycan rəsmisi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Bakıda Rusiya xarici işlər nazirinin müavini Mixail Qaluzinlə görüşüb.",
+          "Trendxəbər verir ki, bununla bağlı Azərbaycan Prezidentinin köməkçisi \"X\" sosial şəbəkə səhifəsində paylaşım edib."
+        ]
+      },
+      {
+        "name": "Mixail Qaluzin",
+        "position": "Rusiya xarici işlər nazirinin müavini",
+        "role_in_story": "Bakıda Hikmət Hacıyevlə görüşən rusiyalı diplomat",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Bakıda Rusiya xarici işlər nazirinin müavini Mixail Qaluzinlə görüşüb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Prezident Administrasiyası",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Bakıda Rusiya xarici işlər nazirinin müavini Mixail Qaluzinlə görüşüb."
+        ]
+      },
+      {
+        "name": "Rusiya xarici işlər naziri",
+        "org_type": "dövlət qurumu",
+        "country": "Rusiya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Bakıda Rusiya xarici işlər nazirinin müavini Mixail Qaluzinlə görüşüb."
+        ]
+      },
+      {
+        "name": "Trend",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trendxəbər verir ki, bununla bağlı Azərbaycan Prezidentinin köməkçisi \"X\" sosial şəbəkə səhifəsində paylaşım edib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Bakıda Rusiya xarici işlər nazirinin müavini Mixail Qaluzinlə görüşüb."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Bakıda Rusiya xarici işlər nazirinin müavini Mixail Qaluzinlə görüşüb."
+        ]
+      },
+      {
+        "name": "Rusiya",
+        "country": "Rusiya",
+        "evidence_sentences": [
+          "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Bakıda Rusiya xarici işlər nazirinin müavini Mixail Qaluzinlə görüşüb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "diplomatik_görüş",
+      "description": "Hikmət Hacıyev Bakıda Rusiya xarici işlər nazirinin müavini Mixail Qaluzinlə ikitərəfli, regional və beynəlxalq məsələlər üzrə fikir mübadiləsi aparmaq məqsədilə görüş keçirib.",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [
+        "Hikmət Hacıyev",
+        "Mixail Qaluzin"
+      ],
+      "participants_organizations": [
+        "Prezident Administrasiyası",
+        "Rusiya xarici işlər naziri"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Bakıda Rusiya xarici işlər nazirinin müavini Mixail Qaluzinlə görüşüb.",
+        "Görüş zamanı ikitərəfli, regional və beynəlxalq məsələlər üzrə fikir mübadiləsi aparılıb."
+      ]
+    }
+  ],
+  "risks": []
+}

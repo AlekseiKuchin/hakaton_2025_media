@@ -1,0 +1,90 @@
+{
+  "article_id": 3,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/azerbaycan-biznesinin-inkisafi-fondu-sehmdar-cemiyyetine-cevrilib",
+  "title": "Azərbaycan Biznesinin İnkişafı Fondu səhmdar cəmiyyətinə çevrilib",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Prezident",
+        "role_in_story": "Azərbaycan Biznesinin İnkişafı Fondunun yenidən təşkil edilməsi haqqında fərman imzalayan dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyev Azərbaycan Biznesinin İnkişafı Fondunun yenidən təşkil edilməsi və bununla əlaqədar bəzi fərmanlarında dəyişiklik edilməsi haqqında fərman imzalayıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Biznesinin İnkişafı Fondu",
+        "org_type": "publik hüquqi şəxs",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC eyni adlı publik hüquqi şəxsin hüquqi varisidir, onun hüquq və öhdəlikləri, habelə əmlakı Cəmiyyətə keçir."
+        ]
+      },
+      {
+        "name": "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC",
+        "org_type": "dövlətə məxsus kommersiya hüquqi şəxs",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Cəmiyyət iqtisadiyyatın qeyri-neft/qaz sektorunun inkişafını dəstəkləyən, sahibkarlığın maliyyə təminatını gücləndirən, investisiyaların təşviqi və sahibkarlığa dəstək mexanizmlərinin inkişafını təmin edən və vəsaitini müəyyən olunmuş qaydada yerləşdirməklə dövlətin iqtisadi inkişaf prioritetlərinə xidmət edən dövlətə məxsus kommersiya hüquqi şəxsidir."
+        ]
+      },
+      {
+        "name": "İqtisadiyyat Nazirliyi",
+        "org_type": "nazirlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, fərmana əsasən, İqtisadiyyat Nazirliyinin tabeliyindəki Fond ASC-yə çevrilmə yolu ilə yenidən təşkil edilib, eləcə də onun Nizamnaməsi təsdiqlənib."
+        ]
+      },
+      {
+        "name": "Nazirlər Kabineti",
+        "org_type": "dövlət orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Nazirlər Kabineti fərmanı nəzərə almaqla, normativ hüquqi aktların təkmilləşdirilməsi ilə bağlı təkliflərini üç ay müddətində hazırlayıb dövlət başçısına təqdim etməli, ərmandan irəli gələn digər məsələləri həll etməlidir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Prezident İlham Əliyev Azərbaycan Biznesinin İnkişafı Fondunun yenidən təşkil edilməsi və bununla əlaqədar bəzi fərmanlarında dəyişiklik edilməsi haqqında fərman imzalayıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "yenidən_təşkilat",
+      "description": "Azərbaycan Biznesinin İnkişafı Fondu İqtisadiyyat Nazirliyinin tabeliyində ASC-yə çevrilmə yolu ilə yenidən təşkil edilib",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Biznesinin İnkişafı Fondu",
+        "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC",
+        "İqtisadiyyat Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "xəbər verir ki, fərmana əsasən, İqtisadiyyat Nazirliyinin tabeliyindəki Fond ASC-yə çevrilmə yolu ilə yenidən təşkil edilib, eləcə də onun Nizamnaməsi təsdiqlənib.",
+        "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC eyni adlı publik hüquqi şəxsin hüquqi varisidir, onun hüquq və öhdəlikləri, habelə əmlakı Cəmiyyətə keçir."
+      ]
+    }
+  ],
+  "risks": []
+}

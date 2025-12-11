@@ -1,0 +1,238 @@
+{
+  "article_id": 129,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251203113543391-Ramiz-Mehdiyev-barede-her-kese-belli-heqiqet-ve-ya-yashatdigini-yashamadan-olmezsen",
+  "title": "Ramiz Mehdiyev barədə hər kəsə bəlli həqiqət, və ya yaşatdığını yaşamadan ölməzsən",
+  "entities": {
+    "persons": [
+      {
+        "name": "Ramiz Mehdiyev",
+        "position": "Keçmiş yüksək vəzifəli məmur",
+        "role_in_story": "Məqalənin əsas tənqid obyekti, korrupsiya və siyasi manipulyasiyada ittiham olunan şəxs",
+        "risk_types": [
+          "corruption_bribery",
+          "conflict_of_interest"
+        ],
+        "evidence_sentences": [
+          "Bu günlərdə mediada yayımlanan xəbərdə sübut olundu ki, Mehdiyev ona Bakının mərkəzində 179 və 178 kvadrat metrlik 2 ev hədiyyə edib, eyni zamanda 2 dəfə də mandat sahibi olub.",
+          "Universitetdə adi müəllim olan Gültəkin Hacıbəylinin siyasətdə parlaması birbaşa Mehdiyevin hakimiyyətdə at oynatdığı dövrə təsadüf edir."
+        ]
+      },
+      {
+        "name": "Gültəkin Hacıbəyli",
+        "position": "Keçmiş deputat, Milli Şuranın üzvü",
+        "role_in_story": "Ramiz Mehdiyevdən hədiyyələr almaqda və onun dəstəyi ilə deputat olmaqda ittiham edilən siyasətçi",
+        "risk_types": [
+          "corruption_bribery",
+          "conflict_of_interest"
+        ],
+        "evidence_sentences": [
+          "Bu günlərdə mediada yayımlanan xəbərdə sübut olundu ki, Mehdiyev ona Bakının mərkəzində 179 və 178 kvadrat metrlik 2 ev hədiyyə edib, eyni zamanda 2 dəfə də mandat sahibi olub.",
+          "Mehdiyevin xeyir-duası ilə Milli Məclisin deputatı olduğu 2000-2010-cu illər"
+        ]
+      },
+      {
+        "name": "Əli Kərimli",
+        "position": "AXCP sədri",
+        "role_in_story": "Milli Şuranın simalarından biri, hakimiyyəti zorla ələ keçirməyə çalışmaqda ittiham olunur",
+        "risk_types": [
+          "conflict_of_interest"
+        ],
+        "evidence_sentences": [
+          "Hakimiyyətə gəlmək üçün rəngdən rəngə bürünən, şeytanla belə əməkdaşlığa hazır olan Əli Kərimli elə bu yolla hakimiyyəti zorla ələ keçirməyə çalışıb."
+        ]
+      },
+      {
+        "name": "Rüstəm İbrahimbəyov",
+        "position": "Milli Şuranın ilk sədri",
+        "role_in_story": "Milyarderlər İttifaqının üzvü və Milli Şuranın rəhbəri kimi qeyd olunur",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İlk sədri isə Milyarderlər İttifaqının parlayan ulduzu Rüstəm İbrahimbəyov oldu."
+        ]
+      },
+      {
+        "name": "Cəmil Həsənli",
+        "position": "Milli Şuranın sədri",
+        "role_in_story": "Rüstəm İbrahimbəyovdan sonra Milli Şuranın sədri seçilən şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Daha sonra o siyasətdən getdiyini açıqladı və Milli Şuranın sədri Cəmil Həsənli seçildi"
+        ]
+      },
+      {
+        "name": "Hacibey Heyderli",
+        "position": "Müəllif",
+        "role_in_story": "Məqalənin müəllifi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Müəllif: Hacibey Heyderli"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Milyarderlər İttifaqı",
+        "org_type": "Siyasi/Diaspor təşkilatı",
+        "country": "Rusiya",
+        "risk_types": [
+          "conflict_of_interest"
+        ],
+        "evidence_sentences": [
+          "Əsl məqsəd isə Rusiyada yaşayan varlı azərbaycanlıları (milyarderləri) bir çətir altında birləşdirərək Azərbaycanın daxili siyasətinə təsir etmək və hakimiyyəti zorla ələ keçirmək idi."
+        ]
+      },
+      {
+        "name": "Rusiya Azərbaycanlıları Təşkilatları İttifaqı (RATİ)",
+        "org_type": "Siyasi/Diaspor təşkilatı",
+        "country": "Rusiya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "2012-ci ilin sonlarında Azərbaycanda Milyarderlər İttifaqı - rəsmi adıyla Rusiya Azərbaycanlıları Təşkilatları İttifaqı (RATİ) yarandı."
+        ]
+      },
+      {
+        "name": "Demokratik Qüvvələrin Milli Şurası",
+        "org_type": "Siyasi koalisiya",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Milyarderlər İttifaqı”... özlərini Demokratik Qüvvələrin Milli Şurası adlandıraraq yeni libasa büründü"
+        ]
+      },
+      {
+        "name": "NİDA Gənclər Hərəkatı",
+        "org_type": "Gənclər təşkilatı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“facebook” söyüşçül gənclərin (xüsusən NİDA Gənclər Hərəkatı) tribunası çevrilmişdi"
+        ]
+      },
+      {
+        "name": "Azərbaycan Xalq Cəbhəsi Partiyası (AXCP)",
+        "org_type": "Siyasi partiya",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Şuranın tərkibində olan əsas siyasi partiyalar isə Azərbaycan Xalq Cəbhəsi Partiyası (AXCP) və Müsavat Partiyası idi."
+        ]
+      },
+      {
+        "name": "Müsavat Partiyası",
+        "org_type": "Siyasi partiya",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Şuranın tərkibində olan əsas siyasi partiyalar isə Azərbaycan Xalq Cəbhəsi Partiyası (AXCP) və Müsavat Partiyası idi."
+        ]
+      },
+      {
+        "name": "Qərb Universiteti",
+        "org_type": "Təhsil müəssisəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qərb Universitetində müəllim işləyən Hacıbəyli cəmi 27 yaşında ölkənin ən ali tribunasına - Milli Məclisə deputat seçilir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "2012-2013-cü ililər Azərbaycan üçün həm daxildə, həm də xaricdə siyasi aktivliyin pik həddə olduğu dövr idi."
+        ]
+      },
+      {
+        "name": "Rusiya",
+        "country": "Rusiya",
+        "evidence_sentences": [
+          "Təkcə Rusiyadan deyil, Qərbdən də ölkəmizə saysız-hesabsız hücumlar olurdu"
+        ]
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Mehdiyev ona Bakının mərkəzində 179 və 178 kvadrat metrlik 2 ev hədiyyə edib"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Political Organization Formation",
+      "description": "Rusiyada yaşayan varlı azərbaycanlılar tərəfindən 'Milyarderlər İttifaqı'nın (RATİ) yaradılması.",
+      "date": "2012-ci ilin sonları",
+      "location": "Rusiya",
+      "participants_persons": [
+        "Rüstəm İbrahimbəyov"
+      ],
+      "participants_organizations": [
+        "Milyarderlər İttifaqı",
+        "Rusiya Azərbaycanlıları Təşkilatları İttifaqı (RATİ)"
+      ],
+      "related_risk_types": [
+        "conflict_of_interest"
+      ],
+      "evidence_sentences": [
+        "Bütün bunların fonunda 2012-ci ilin sonlarında Azərbaycanda Milyarderlər İttifaqı - rəsmi adıyla Rusiya Azərbaycanlıları Təşkilatları İttifaqı (RATİ) yarandı."
+      ]
+    },
+    {
+      "event_type": "Asset Transfer / Corruption",
+      "description": "Ramiz Mehdiyevin Gültəkin Hacıbəyliyə Bakının mərkəzində iki mənzil hədiyyə etməsi.",
+      "date": "Naməlum (keçmiş)",
+      "location": "Bakı",
+      "participants_persons": [
+        "Ramiz Mehdiyev",
+        "Gültəkin Hacıbəyli"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [
+        "corruption_bribery"
+      ],
+      "evidence_sentences": [
+        "Bu günlərdə mediada yayımlanan xəbərdə sübut olundu ki, Mehdiyev ona Bakının mərkəzində 179 və 178 kvadrat metrlik 2 ev hədiyyə edib"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "corruption_bribery",
+      "description": "Yüksək vəzifəli məmurun (Ramiz Mehdiyev) siyasi loyallıq qarşılığında deputata (Gültəkin Hacıbəyli) bahalı mənzillər hədiyyə etməsi və mandat verilməsini təmin etməsi.",
+      "persons_involved": [
+        "Ramiz Mehdiyev",
+        "Gültəkin Hacıbəyli"
+      ],
+      "organizations_involved": [],
+      "events_related": [
+        "Asset Transfer / Corruption"
+      ],
+      "evidence_sentences": [
+        "Bu günlərdə mediada yayımlanan xəbərdə sübut olundu ki, Mehdiyev ona Bakının mərkəzində 179 və 178 kvadrat metrlik 2 ev hədiyyə edib, eyni zamanda 2 dəfə də mandat sahibi olub."
+      ]
+    },
+    {
+      "risk_type": "conflict_of_interest",
+      "description": "Xarici ölkədə (Rusiya) yaradılmış təşkilatın maliyyə resurslarından istifadə edərək Azərbaycanın daxili siyasətinə təsir etmək və hakimiyyəti ələ keçirmək cəhdi.",
+      "persons_involved": [
+        "Rüstəm İbrahimbəyov"
+      ],
+      "organizations_involved": [
+        "Milyarderlər İttifaqı",
+        "Rusiya Azərbaycanlıları Təşkilatları İttifaqı (RATİ)"
+      ],
+      "events_related": [
+        "Political Organization Formation"
+      ],
+      "evidence_sentences": [
+        "Əsl məqsəd isə Rusiyada yaşayan varlı azərbaycanlıları (milyarderləri) bir çətir altında birləşdirərək Azərbaycanın daxili siyasətinə təsir etmək və hakimiyyəti zorla ələ keçirmək idi."
+      ]
+    }
+  ]
+}

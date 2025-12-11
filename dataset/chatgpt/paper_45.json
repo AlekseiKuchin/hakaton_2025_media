@@ -1,0 +1,341 @@
+{
+  "article_id": 45,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251210055236474-Edliyye-Akademiyasinin-rektoru-teyin-edilen-Rovshen-Ismayilov-kimdir-DOSYE",
+  "title": "Ədliyyə Akademiyasının rektoru təyin edilən Rövşən İsmayılov kimdir? - DOSYE",
+  "entities": {
+    "persons": [
+      {
+        "name": "Rövşən Rəhim oğlu İsmayılov",
+        "position": "Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru, hüquq elmləri namizədi, Azərbaycan Respublikası Konstitusiya Məhkəməsinin hakimi",
+        "role_in_story": "Ədliyyə Akademiyasının yeni rektoru kimi təyin olunan və haqqında dosye məlumat verilən əsas şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin sərəncamı ilə Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilib.",
+          "Rövşən İsmayılov 1971-ci il mayın 8-də Bakı şəhərində anadan olub.",
+          "1994-cü ildə Bakı Dövlət Universitetinin hüquq fakültəsini bitirib və həmin ildən BDU-nun Konstitusiya hüququ kafedrasında müəllim vəzifəsində çalışıb.",
+          "2000-ci ildə Odessa Milli Hüquq Akademiyasında hüquq elmləri namizədi alimlik dərəcəsi alıb, elmi işi “Azərbaycan Vətəndaşlıq İnstitutu” mövzusuna həsr olunub.",
+          "2006-cı ilin fevral ayında Azərbaycan Respublikası Milli Məclisinin qərarı ilə Mərkəzi Seçki Komissiyasının üzvü təyin olunub.",
+          "2008-2017-ci illərdə Avropa Şurasının İrqçilik və Dözümsüzlüyə qarşı Komissiyasının (ECRI) üzvü olub, 22 iyun 2010-cu ildə Prezidentin təqdimatı əsasında Milli Məclisin qərarı ilə Azərbaycan Respublikası Konstitusiya Məhkəməsinin hakimi vəzifəsinə təyin olunub.",
+          "2017-ci ildən Avropa Şurası Venesiya Komissiyasının üzvüdür."
+        ]
+      },
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Respublikasının Prezidenti",
+        "role_in_story": "Prezident sərəncamı ilə Rövşən İsmayılovu Ədliyyə Akademiyasının rektoru təyin edən dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Xəbər verdiyimiz kimi Prezident İlham Əliyevin sərəncamı ilə Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilib.",
+          "2008-2017-ci illərdə Avropa Şurasının İrqçilik və Dözümsüzlüyə qarşı Komissiyasının (ECRI) üzvü olub, 22 iyun 2010-cu ildə Prezidentin təqdimatı əsasında Milli Məclisin qərarı ilə Azərbaycan Respublikası Konstitusiya Məhkəməsinin hakimi vəzifəsinə təyin olunub."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Respublikası Ədliyyə Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin sərəncamı ilə Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilib."
+        ]
+      },
+      {
+        "name": "Ədliyyə Akademiyası",
+        "org_type": "tədris və elmi müəssisə",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin sərəncamı ilə Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilib."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "xəbər portalı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azRövşən İsmayılov haqqında məlumatı təqdim edir:"
+        ]
+      },
+      {
+        "name": "Bakı Dövlət Universiteti",
+        "org_type": "universitet",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1994-cü ildə Bakı Dövlət Universitetinin hüquq fakültəsini bitirib və həmin ildən BDU-nun Konstitusiya hüququ kafedrasında müəllim vəzifəsində çalışıb."
+        ]
+      },
+      {
+        "name": "BDU-nun Konstitusiya hüququ kafedrası",
+        "org_type": "universitet kafedrası",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1994-cü ildə Bakı Dövlət Universitetinin hüquq fakültəsini bitirib və həmin ildən BDU-nun Konstitusiya hüququ kafedrasında müəllim vəzifəsində çalışıb."
+        ]
+      },
+      {
+        "name": "Azərbaycan Konstitusiyasının Hazırlanması Komissiyası",
+        "org_type": "komissiya",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1995-ci ildə qəbul olunmuş Azərbaycan Konstitusiyasının Hazırlanması Komissiyasının işçi qrupunun üzvü olub."
+        ]
+      },
+      {
+        "name": "Odessa Milli Hüquq Akademiyası",
+        "org_type": "universitet",
+        "country": "Ukrayna",
+        "risk_types": [],
+        "evidence_sentences": [
+          "2000-ci ildə Odessa Milli Hüquq Akademiyasında hüquq elmləri namizədi alimlik dərəcəsi alıb, elmi işi “Azərbaycan Vətəndaşlıq İnstitutu” mövzusuna həsr olunub."
+        ]
+      },
+      {
+        "name": "Avropa İnsan Hüquqları Mərkəzi (Bakı) Şurası",
+        "org_type": "beynəlxalq hüquq üzrə mərkəzin şurası",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1996-2001-ci illərdə Avropa İnsan Hüquqları Mərkəzi (Bakı) Şurasının üzvü olub, 1997-ci ilin fevralından 2003-cü ilə kimi isə Xəzər Universitetində müəllim işləyib."
+        ]
+      },
+      {
+        "name": "Xəzər Universiteti",
+        "org_type": "universitet",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1996-2001-ci illərdə Avropa İnsan Hüquqları Mərkəzi (Bakı) Şurasının üzvü olub, 1997-ci ilin fevralından 2003-cü ilə kimi isə Xəzər Universitetində müəllim işləyib."
+        ]
+      },
+      {
+        "name": "ABŞ-nin İndiana Universiteti",
+        "org_type": "universitet",
+        "country": "ABŞ",
+        "risk_types": [],
+        "evidence_sentences": [
+          "2002-ci ildə (fevral-iyun) və 2005-ci ildə (yanvar-avqust) ABŞ-nin İndiana Universitetində elmi məzuniyyət və Fulbrayt proqramı çərçivəsində elmi tədqiqat aparıb."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikası Milli Məclisi",
+        "org_type": "parlament",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "2006-cı ilin fevral ayında Azərbaycan Respublikası Milli Məclisinin qərarı ilə Mərkəzi Seçki Komissiyasının üzvü təyin olunub.",
+          "2008-2017-ci illərdə Avropa Şurasının İrqçilik və Dözümsüzlüyə qarşı Komissiyasının (ECRI) üzvü olub, 22 iyun 2010-cu ildə Prezidentin təqdimatı əsasında Milli Məclisin qərarı ilə Azərbaycan Respublikası Konstitusiya Məhkəməsinin hakimi vəzifəsinə təyin olunub."
+        ]
+      },
+      {
+        "name": "Mərkəzi Seçki Komissiyası",
+        "org_type": "seçki komissiyası",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "2006-cı ilin fevral ayında Azərbaycan Respublikası Milli Məclisinin qərarı ilə Mərkəzi Seçki Komissiyasının üzvü təyin olunub."
+        ]
+      },
+      {
+        "name": "Avropa Şurasının İrqçilik və Dözümsüzlüyə qarşı Komissiyası (ECRI)",
+        "org_type": "beynəlxalq komissiya",
+        "country": "Avropa Şurası",
+        "risk_types": [],
+        "evidence_sentences": [
+          "2008-2017-ci illərdə Avropa Şurasının İrqçilik və Dözümsüzlüyə qarşı Komissiyasının (ECRI) üzvü olub, 22 iyun 2010-cu ildə Prezidentin təqdimatı əsasında Milli Məclisin qərarı ilə Azərbaycan Respublikası Konstitusiya Məhkəməsinin hakimi vəzifəsinə təyin olunub."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikası Konstitusiya Məhkəməsi",
+        "org_type": "konstitusiya məhkəməsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "2008-2017-ci illərdə Avropa Şurasının İrqçilik və Dözümsüzlüyə qarşı Komissiyasının (ECRI) üzvü olub, 22 iyun 2010-cu ildə Prezidentin təqdimatı əsasında Milli Məclisin qərarı ilə Azərbaycan Respublikası Konstitusiya Məhkəməsinin hakimi vəzifəsinə təyin olunub."
+        ]
+      },
+      {
+        "name": "Avropa Şurası Venesiya Komissiyası",
+        "org_type": "beynəlxalq hüquq üzrə məsləhətçi komissiya",
+        "country": "Avropa Şurası",
+        "risk_types": [],
+        "evidence_sentences": [
+          "2017-ci ildən Avropa Şurası Venesiya Komissiyasının üzvüdür."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı şəhəri",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Rövşən İsmayılov 1971-ci il mayın 8-də Bakı şəhərində anadan olub."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin sərəncamı ilə Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilib."
+        ]
+      },
+      {
+        "name": "ABŞ",
+        "country": "ABŞ",
+        "evidence_sentences": [
+          "2002-ci ildə (fevral-iyun) və 2005-ci ildə (yanvar-avqust) ABŞ-nin İndiana Universitetində elmi məzuniyyət və Fulbrayt proqramı çərçivəsində elmi tədqiqat aparıb."
+        ]
+      },
+      {
+        "name": "Odessa",
+        "country": "Ukrayna",
+        "evidence_sentences": [
+          "2000-ci ildə Odessa Milli Hüquq Akademiyasında hüquq elmləri namizədi alimlik dərəcəsi alıb, elmi işi “Azərbaycan Vətəndaşlıq İnstitutu” mövzusuna həsr olunub."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "təyinat",
+      "description": "Rövşən İsmayılov Prezident İlham Əliyevin sərəncamı ilə Ədliyyə Akademiyasının rektoru təyin edilib.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Rövşən Rəhim oğlu İsmayılov",
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikası Ədliyyə Nazirliyi",
+        "Ədliyyə Akademiyası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Prezident İlham Əliyevin sərəncamı ilə Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilib."
+      ]
+    },
+    {
+      "event_type": "doğum",
+      "description": "Rövşən İsmayılov 1971-ci il mayın 8-də Bakı şəhərində anadan olub.",
+      "date": "1971-ci il mayın 8-i",
+      "location": "Bakı şəhəri",
+      "participants_persons": [
+        "Rövşən Rəhim oğlu İsmayılov"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Rövşən İsmayılov 1971-ci il mayın 8-də Bakı şəhərində anadan olub."
+      ]
+    },
+    {
+      "event_type": "təhsil",
+      "description": "Rövşən İsmayılov 1994-cü ildə Bakı Dövlət Universitetinin hüquq fakültəsini bitirib və BDU-nun Konstitusiya hüququ kafedrasında müəllim kimi fəaliyyətə başlayıb.",
+      "date": "1994-cü il",
+      "location": "Bakı şəhəri",
+      "participants_persons": [
+        "Rövşən Rəhim oğlu İsmayılov"
+      ],
+      "participants_organizations": [
+        "Bakı Dövlət Universiteti",
+        "BDU-nun Konstitusiya hüququ kafedrası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "1994-cü ildə Bakı Dövlət Universitetinin hüquq fakültəsini bitirib və həmin ildən BDU-nun Konstitusiya hüququ kafedrasında müəllim vəzifəsində çalışıb."
+      ]
+    },
+    {
+      "event_type": "elmi_derece",
+      "description": "Rövşən İsmayılov 2000-ci ildə Odessa Milli Hüquq Akademiyasında hüquq elmləri namizədi alimlik dərəcəsi alıb.",
+      "date": "2000-ci il",
+      "location": "Odessa",
+      "participants_persons": [
+        "Rövşən Rəhim oğlu İsmayılov"
+      ],
+      "participants_organizations": [
+        "Odessa Milli Hüquq Akademiyası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "2000-ci ildə Odessa Milli Hüquq Akademiyasında hüquq elmləri namizədi alimlik dərəcəsi alıb, elmi işi “Azərbaycan Vətəndaşlıq İnstitutu” mövzusuna həsr olunub."
+      ]
+    },
+    {
+      "event_type": "seçki_komissiyasına_təyinat",
+      "description": "Rövşən İsmayılov 2006-cı ilin fevral ayında Milli Məclisin qərarı ilə Mərkəzi Seçki Komissiyasının üzvü təyin edilib.",
+      "date": "2006-cı ilin fevral ayı",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Rövşən Rəhim oğlu İsmayılov"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikası Milli Məclisi",
+        "Mərkəzi Seçki Komissiyası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "2006-cı ilin fevral ayında Azərbaycan Respublikası Milli Məclisinin qərarı ilə Mərkəzi Seçki Komissiyasının üzvü təyin olunub."
+      ]
+    },
+    {
+      "event_type": "konstitusiya_məhkəməsinə_təyinat",
+      "description": "Rövşən İsmayılov 22 iyun 2010-cu ildə Prezidentin təqdimatı əsasında Milli Məclisin qərarı ilə Azərbaycan Respublikası Konstitusiya Məhkəməsinin hakimi təyin edilib.",
+      "date": "22 iyun 2010-cu il",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Rövşən Rəhim oğlu İsmayılov"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikası Milli Məclisi",
+        "Azərbaycan Respublikası Konstitusiya Məhkəməsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "2008-2017-ci illərdə Avropa Şurasının İrqçilik və Dözümsüzlüyə qarşı Komissiyasının (ECRI) üzvü olub, 22 iyun 2010-cu ildə Prezidentin təqdimatı əsasında Milli Məclisin qərarı ilə Azərbaycan Respublikası Konstitusiya Məhkəməsinin hakimi vəzifəsinə təyin olunub."
+      ]
+    },
+    {
+      "event_type": "beynəlxalq_üzvlük",
+      "description": "Rövşən İsmayılov 2008-2017-ci illərdə Avropa Şurasının İrqçilik və Dözümsüzlüyə qarşı Komissiyasının (ECRI) və 2017-ci ildən Avropa Şurası Venesiya Komissiyasının üzvü olub.",
+      "date": "2008-2017-ci illər və 2017-ci ildən",
+      "location": null,
+      "participants_persons": [
+        "Rövşən Rəhim oğlu İsmayılov"
+      ],
+      "participants_organizations": [
+        "Avropa Şurasının İrqçilik və Dözümsüzlüyə qarşı Komissiyası (ECRI)",
+        "Avropa Şurası Venesiya Komissiyası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "2008-2017-ci illərdə Avropa Şurasının İrqçilik və Dözümsüzlüyə qarşı Komissiyasının (ECRI) üzvü olub, 22 iyun 2010-cu ildə Prezidentin təqdimatı əsasında Milli Məclisin qərarı ilə Azərbaycan Respublikası Konstitusiya Məhkəməsinin hakimi vəzifəsinə təyin olunub.",
+        "2017-ci ildən Avropa Şurası Venesiya Komissiyasının üzvüdür."
+      ]
+    },
+    {
+      "event_type": "elmi_tədqiqat_səfəri",
+      "description": "Rövşən İsmayılov 2002-ci ildə (fevral-iyun) və 2005-ci ildə (yanvar-avqust) ABŞ-nin İndiana Universitetində elmi məzuniyyət və Fulbrayt proqramı çərçivəsində elmi tədqiqat aparıb.",
+      "date": "2002-ci il (fevral-iyun) və 2005-ci il (yanvar-avqust)",
+      "location": "ABŞ",
+      "participants_persons": [
+        "Rövşən Rəhim oğlu İsmayılov"
+      ],
+      "participants_organizations": [
+        "ABŞ-nin İndiana Universiteti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "2002-ci ildə (fevral-iyun) və 2005-ci ildə (yanvar-avqust) ABŞ-nin İndiana Universitetində elmi məzuniyyət və Fulbrayt proqramı çərçivəsində elmi tədqiqat aparıb."
+      ]
+    }
+  ],
+  "risks": []
+}

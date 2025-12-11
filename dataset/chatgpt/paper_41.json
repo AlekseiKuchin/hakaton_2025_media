@@ -1,0 +1,54 @@
+{
+  "article_id": 41,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251211100142803-BDYPI-Elverishsiz-hava-sheraiti-yollarda-qeza-riskini-artirir",
+  "title": "BDYPİ: Əlverişsiz hava şəraiti yollarda qəza riskini artırır",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Baş Dövlət Yol Polisi İdarəsi (BDYPİ)",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu barədə1news.az-a Baş Dövlət Yol Polisi İdarəsinin (BDYPİ) mətbuat xidmətindən məlumat verilib.",
+          "Odur ki, bir daha sürücülərə müraciət edir və onları əlverişsiz hava şəraitində daha məsuliyyətli davranmağa, sürət həddini yol və hava vəziyyətinə uyğun seçməyə, normadan artıq ara məsafəsi saxlamağa, nəqliyyat vasitəsinin texniki sazlığına, xüsusilə şinlərin, işıq cihazlarının və şüşəsilənlərin işlək vəziyyətdə olmasına ciddi nəzarət etməyə, həmçinin digər yol hərəkəti iştirakçılarına, xüsusilə piyadalara qarşı daha ehtiyatlı və humanist münasibət göstərməyə çağırırıq."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu barədə1news.az-a Baş Dövlət Yol Polisi İdarəsinin (BDYPİ) mətbuat xidmətindən məlumat verilib."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "rəsmi xəbərdarlıq və müraciət",
+      "description": "Baş Dövlət Yol Polisi İdarəsi (BDYPİ) əlverişsiz hava şəraitində yollarda qəza riskinin artdığını bildirərək sürücülərə təhlükəsizlik qaydalarına ciddi riayət etmələri ilə bağlı müraciət edib.",
+      "date": null,
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Baş Dövlət Yol Polisi İdarəsi (BDYPİ)",
+        "1news.az"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "“Son günlər qeydə alınan ağır yol-nəqliyyat hadisələrinin təhlili göstərir ki, mövsümlə əlaqədar havaların yağıntılı keçməsi, xüsusilə səhər və axşam saatlarında müşahidə edilən məhdud görmə şəraiti yollarda qəza riskini əhəmiyyətli dərəcədə artırır”.Bu barədə1news.az-a Baş Dövlət Yol Polisi İdarəsinin (BDYPİ) mətbuat xidmətindən məlumat verilib.",
+        "“Sürücülər tərəfindən əlverişsiz hava şəraitinin, yolların sürüşkənliyinin nəzərə alınmaması, sürət həddinin düzgün seçilməməsi, enişli-yoxuşlu yollarda və sərt döngələrdə lazımi ehtiyat tədbirlərinin görülməməsi, kəskin manevr və ya tormozlama, eləcə də digər qəbuledilməz davranışlar baş verən qəzaların həm sayına, həm də ağırlıq dərəcəsinə birbaşa təsir göstərir.",
+        "Odur ki, bir daha sürücülərə müraciət edir və onları əlverişsiz hava şəraitində daha məsuliyyətli davranmağa, sürət həddini yol və hava vəziyyətinə uyğun seçməyə, normadan artıq ara məsafəsi saxlamağa, nəqliyyat vasitəsinin texniki sazlığına, xüsusilə şinlərin, işıq cihazlarının və şüşəsilənlərin işlək vəziyyətdə olmasına ciddi nəzarət etməyə, həmçinin digər yol hərəkəti iştirakçılarına, xüsusilə piyadalara qarşı daha ehtiyatlı və humanist münasibət göstərməyə çağırırıq.",
+        "Unutmayaq ki, sükan arxasında verilən hər bir qərar təkcə öz həyatımıza deyil, başqalarının da taleyinə birbaşa təsir edir”, - məlumatda vurğulanıb."
+      ]
+    }
+  ],
+  "risks": []
+}

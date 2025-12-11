@@ -1,0 +1,82 @@
+{
+  "article_id": 7,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/azerbaycan-boyuk-britaniya-ile-iqtisadi-emekdasligi-muzakire-edib",
+  "title": "Azərbaycan Böyük Britaniya ilə iqtisadi əməkdaşlığı müzakirə edib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Mikayıl Cabbarov",
+        "position": "İqtisadiyyat naziri",
+        "role_in_story": "Böyük Britaniya rəsmisi ilə iqtisadi əməkdaşlığı müzakirə edib",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bunu iqtisadiyyat naziri Mikayıl Cabbarov \"X\" sosial şəbəkəsindəki hesabında bildirib."
+        ]
+      },
+      {
+        "name": "Lord Con Alderdays",
+        "position": "Böyük Britaniyanın Baş nazirinin Azərbaycan və Mərkəzi Asiya ölkələri üzrə ticarət elçisi",
+        "role_in_story": "Azərbaycana səfər edib və iqtisadi əməkdaşlıq müzakirələrində iştirak edib",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Böyük Britaniyanın Baş nazirinin Azərbaycan və Mərkəzi Asiya ölkələri üzrə ticarət elçisi cənab Lord Con Alderdaysı ölkəmizdə qarşılamaqdan məmnun olduq."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "X",
+        "org_type": "Sosial şəbəkə",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "bunu iqtisadiyyat naziri Mikayıl Cabbarov \"X\" sosial şəbəkəsindəki hesabında bildirib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycan və Böyük Britaniya arasında iqtisadi əməkdaşlıq müzakirə edilib."
+        ]
+      },
+      {
+        "name": "Böyük Britaniya",
+        "country": "Böyük Britaniya",
+        "evidence_sentences": [
+          "Azərbaycan və Böyük Britaniya arasında iqtisadi əməkdaşlıq müzakirə edilib."
+        ]
+      },
+      {
+        "name": "Mərkəzi Asiya",
+        "country": null,
+        "evidence_sentences": [
+          "Böyük Britaniyanın Baş nazirinin Azərbaycan və Mərkəzi Asiya ölkələri üzrə ticarət elçisi cənab Lord Con Alderdaysı ölkəmizdə qarşılamaqdan məmnun olduq."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Rəsmi görüş",
+      "description": "Azərbaycan və Böyük Britaniya rəsmiləri arasında iqtisadi əməkdaşlıq, biznes, investisiya və ticarət tərəfdaşlığının gücləndirilməsi mövzusunda müzakirələr aparılıb.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Mikayıl Cabbarov",
+        "Lord Con Alderdays"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Birləşmiş Krallıqla iqtisadi əməkdaşlığın gündəmində olan prioritet fəaliyyət istiqamətləri, biznes, investisiya və ticarət tərəfdaşlığının gücləndirilməsi... barədə fikirlərimizi bölüşdük"
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,82 @@
+{
+  "article_id": 91,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251209025307271-Baki-metrosu-sabah-uzadilmish-ish-yerimde-chalishacaq",
+  "title": "Bakı metrosu sabah uzadılmış iş yerimdə çalışacaq",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "\"Bakı Metropoliteni\" QSC",
+        "org_type": "Dövlət şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu barədə1news.az-a \"Bakı Metropoliteni\" QSC-dən bildirilib."
+        ]
+      },
+      {
+        "name": "\"Qarabağ\" FK",
+        "org_type": "Futbol klubu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bakı metrosu “Qarabağ” FK-nın UEFA Çempionlar Liqası oyunu ilə əlaqədar uzadılmış iş rejimində çalışacaq."
+        ]
+      },
+      {
+        "name": "UEFA",
+        "org_type": "İdman təşkilatı",
+        "country": "Beynəlxalq",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bakı metrosu “Qarabağ” FK-nın UEFA Çempionlar Liqası oyunu ilə əlaqədar uzadılmış iş rejimində çalışacaq."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Gənclik",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "“Gənclik”, “Nərimanov” və “28 May” stansiyalarında nəzarət mexanizmləri və işçi qüvvəsi artırılacaq."
+        ]
+      },
+      {
+        "name": "Nərimanov",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "“Gənclik”, “Nərimanov” və “28 May” stansiyalarında nəzarət mexanizmləri və işçi qüvvəsi artırılacaq."
+        ]
+      },
+      {
+        "name": "28 May",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "“Gənclik”, “Nərimanov” və “28 May” stansiyalarında nəzarət mexanizmləri və işçi qüvvəsi artırılacaq."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "İş rejiminin dəyişdirilməsi",
+      "description": "Bakı metrosu “Qarabağ” FK-nın oyunu ilə əlaqədar uzadılmış iş rejimində çalışacaq, stansiyalar saat 01:00-a qədər açıq olacaq.",
+      "date": "10-11 dekabr",
+      "location": "Bakı",
+      "participants_persons": [],
+      "participants_organizations": [
+        "\"Bakı Metropoliteni\" QSC",
+        "\"Qarabağ\" FK"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bakı metrosu “Qarabağ” FK-nın UEFA Çempionlar Liqası oyunu ilə əlaqədar uzadılmış iş rejimində çalışacaq.",
+        "Qeyd edilib ki, dekabrın 10-dan 11-nə keçən gecə bütün stansiyalar saat 01:00-a qədər sərnişinlərin girişinə açıq olacaq."
+      ]
+    }
+  ],
+  "risks": []
+}

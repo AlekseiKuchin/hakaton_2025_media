@@ -1,0 +1,117 @@
+{
+  "article_id": 38,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128400.html",
+  "title": "Prezident İlham Əliyev Rövşən İsmayılovu Ədliyyə Akademiyasına rektor təyin edib - SƏRƏNCAM",
+  "entities": {
+    "persons": [
+      {
+        "name": "Rövşən Rəhim oğlu İsmayılov",
+        "position": "Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru",
+        "role_in_story": "Yeni təyin olunmuş rektor",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Rövşən İsmayılov Ədliyyə Akademiyasına rektor təyin edilib.",
+          "Sərəncama əsasən, Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilsin"
+        ]
+      },
+      {
+        "name": "İlham Əliyev",
+        "position": "Prezident",
+        "role_in_story": "Sərəncamları imzalayan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trendxəbər verir ki, bununla bağlı Prezident İlham Əliyev Sərəncam imzalayıb."
+        ]
+      },
+      {
+        "name": "Şahin Məhərrəm oğlu Əliyev",
+        "position": "Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının sabiq rektoru",
+        "role_in_story": "Vəzifəsindən azad edilən şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Digər Sərəncamla, Şahin Məhərrəm oğlu Əliyev Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru vəzifəsindən azad edilib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyası",
+        "org_type": "təhsil müəssisəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Rövşən İsmayılov Ədliyyə Akademiyasına rektor təyin edilib.",
+          "Sərəncama əsasən, Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilsin"
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikası Ədliyyə Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Sərəncama əsasən, Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilsin"
+        ]
+      },
+      {
+        "name": "Trendxəbər",
+        "org_type": "xəbər agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trendxəbər verir ki, bununla bağlı Prezident İlham Əliyev Sərəncam imzalayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan Respublikası",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Sərəncama əsasən, Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilsin"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "təyinat",
+      "description": "Rövşən İsmayılovun Ədliyyə Akademiyasına rektor təyin edilməsi",
+      "date": null,
+      "location": "Azərbaycan Respublikası",
+      "participants_persons": [
+        "Rövşən Rəhim oğlu İsmayılov",
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Rövşən İsmayılov Ədliyyə Akademiyasına rektor təyin edilib.",
+        "Sərəncama əsasən, Rövşən Rəhim oğlu İsmayılov Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru təyin edilsin"
+      ]
+    },
+    {
+      "event_type": "vəzifədən azadetmə",
+      "description": "Şahin Əliyevin Ədliyyə Akademiyasının rektoru vəzifəsindən azad edilməsi",
+      "date": null,
+      "location": "Azərbaycan Respublikası",
+      "participants_persons": [
+        "Şahin Məhərrəm oğlu Əliyev",
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Digər Sərəncamla, Şahin Məhərrəm oğlu Əliyev Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə Akademiyasının rektoru vəzifəsindən azad edilib."
+      ]
+    }
+  ],
+  "risks": []
+}

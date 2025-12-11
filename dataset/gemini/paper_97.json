@@ -1,0 +1,87 @@
+{
+  "article_id": 97,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208041659361-Bakida-shadliq-evinin-fealiyyeti-dayandirilib",
+  "title": "Bakıda şadlıq evinin fəaliyyəti dayandırılıb",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "“Qızıl qaya” şadlıq evi",
+        "org_type": "Şadlıq evi",
+        "country": "Azərbaycan",
+        "risk_types": [
+          "sanctions_fines"
+        ],
+        "evidence_sentences": [
+          "“Qızıl qaya” şadlıq evinin fəaliyyətinin dayandırılması barədə Qərar qəbul olunub",
+          "Dövlət Yanğın Nəzarəti Xidməti tərəfindən Bakı şəhəri... ünvanında yerləşən “Qızıl qaya” şadlıq evində keçirilən yoxlama zamanı yanğın təhlükəsizliyi sahəsində çoxsaylı nöqsanların mövcud olduğu... müəyyən edilib."
+        ]
+      },
+      {
+        "name": "Dövlət Yanğın Nəzarəti Xidməti",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dövlət Yanğın Nəzarəti Xidməti tərəfindən... yoxlama zamanı yanğın təhlükəsizliyi sahəsində çoxsaylı nöqsanların mövcud olduğu... müəyyən edilib."
+        ]
+      },
+      {
+        "name": "FHN",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu barədə FHN məlumat yayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı şəhəri, Nizami rayonu, Mikayıl Əliyev küçəsi, 33",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakı şəhəri, Nizami rayonu, Mikayıl Əliyev küçəsi, 33 ünvanında yerləşən “Qızıl qaya” şadlıq evində..."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Fəaliyyətin dayandırılması",
+      "description": "Yanğın təhlükəsizliyi norma və qaydalarının kobud şəkildə pozulması səbəbindən şadlıq evinin fəaliyyətinin dayandırılması barədə qərar qəbul edilib.",
+      "date": null,
+      "location": "Bakı şəhəri, Nizami rayonu",
+      "participants_persons": [],
+      "participants_organizations": [
+        "“Qızıl qaya” şadlıq evi",
+        "Dövlət Yanğın Nəzarəti Xidməti"
+      ],
+      "related_risk_types": [
+        "sanctions_fines"
+      ],
+      "evidence_sentences": [
+        "Qeyd olunanları nəzərə alaraq, yanğın təhlükəsizliyi norma və qaydalarının tələblərinin kobud pozulması faktları aşkar edilmiş... “Qızıl qaya” şadlıq evinin fəaliyyətinin dayandırılması barədə Qərar qəbul olunub."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "sanctions_fines",
+      "description": "Obyektdə aşkar edilmiş çoxsaylı yanğın təhlükəsizliyi nöqsanlarına görə dövlət qurumu tərəfindən fəaliyyətin dayandırılması barədə qərar qəbul edilib.",
+      "persons_involved": [],
+      "organizations_involved": [
+        "“Qızıl qaya” şadlıq evi"
+      ],
+      "events_related": [
+        "Fəaliyyətin dayandırılması"
+      ],
+      "evidence_sentences": [
+        "“Qızıl qaya” şadlıq evinin fəaliyyətinin dayandırılması barədə Qərar qəbul olunub"
+      ]
+    }
+  ]
+}

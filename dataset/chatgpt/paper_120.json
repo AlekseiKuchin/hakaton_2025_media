@@ -1,0 +1,208 @@
+{
+  "article_id": 120,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251204055515728-Berdede-15-yashli-qizla-evlenen-genc-hebs-edildi",
+  "title": "Bərdədə 15 yaşlı qızla evlənən gənc həbs edildi",
+  "entities": {
+    "persons": [
+      {
+        "name": "Nihad Məmmədli",
+        "position": null,
+        "role_in_story": "15 yaşlı Züleyxa ilə ailə quran, barəsində Cinayət Məcəlləsinin 152-ci maddəsi ilə cinayət işi açılan və 1 il həbs cəzası alan 23 yaşlı şəxs",
+        "risk_types": [
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Bərdədə 15 yaşlı qızla evlənən şəxs həbs edilib.",
+          "1news.az-ın APA-ya istinadən əldə etdiyi məlumata görə, rayondakı 588 saylı qəsəbədə yaşayan Ağdam rayonundan məcburi köçkün olan 23 yaşlı Nihad Məmmədli (şərti) barəsindəki cinayət işinə Bərdə Rayon Məhkəməsində baxılıb.",
+          "Bildirilib ki, Nihad 2024-cü ildə 2009-cu il təvəllüdlü Züleyxa (şərti) ilə ailə qurub.",
+          "Həmin tarixdə onların Bərdədəki \"Qızıl Tac\" şadlıq evində toyu keçirilib və yetkinlik yaşına çatmayan qız oğlanın evinə köçərək birgə ər-arvad kimi yaşamağa başlayıblar.",
+          "Polis tərəfindən faktın üstü açılandan sonra Nihada Cinayət Məcəlləsinin 152-ci (16 yaşına çatmayan şəxslə cinsi əlaqədə olma) maddəsi ilə iş açılıb.",
+          "Bərdə Rayon Məhkəməsinin bir neçə gün əvvəl çıxardığı hökmlə 23 yaşlı Nihada 1 il həbs cəzası verilib.",
+          "O, məhkəmə zalındaca qandallanıb."
+        ]
+      },
+      {
+        "name": "Züleyxa",
+        "position": null,
+        "role_in_story": "2009-cu il təvəllüdlü, 15 yaşında ikən Nihad Məmmədli ilə ailə quran yeniyetmə qız",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bildirilib ki, Nihad 2024-cü ildə 2009-cu il təvəllüdlü Züleyxa (şərti) ilə ailə qurub.",
+          "Həmin tarixdə onların Bərdədəki \"Qızıl Tac\" şadlıq evində toyu keçirilib və yetkinlik yaşına çatmayan qız oğlanın evinə köçərək birgə ər-arvad kimi yaşamağa başlayıblar.",
+          "Yeniyetmə qız da Nihadı sevdiyini və ailəsinin dağılmasını istəmədiyini bildirib.",
+          "Barəsində cinayət işi açılan oğlan həmçinin qeyd edib ki, Züleyxanın valideyni onu əvvəllər qeyri-qanuni əməyə cəlb edib və hazırda da ondan ayıraraq kafedə yanında işlətmək istəyir."
+        ]
+      },
+      {
+        "name": "Züleyxanın valideyni",
+        "position": null,
+        "role_in_story": "Nihadın iddiasına görə Züleyxanı əvvəllər qeyri-qanuni əməyə cəlb edən və onu kafedə yanında işlətmək istəyən şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Barəsində cinayət işi açılan oğlan həmçinin qeyd edib ki, Züleyxanın valideyni onu əvvəllər qeyri-qanuni əməyə cəlb edib və hazırda da ondan ayıraraq kafedə yanında işlətmək istəyir."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Bərdə Rayon Məhkəməsi",
+        "org_type": "məhkəmə",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az-ın APA-ya istinadən əldə etdiyi məlumata görə, rayondakı 588 saylı qəsəbədə yaşayan Ağdam rayonundan məcburi köçkün olan 23 yaşlı Nihad Məmmədli (şərti) barəsindəki cinayət işinə Bərdə Rayon Məhkəməsində baxılıb.",
+          "Bərdə Rayon Məhkəməsinin bir neçə gün əvvəl çıxardığı hökmlə 23 yaşlı Nihada 1 il həbs cəzası verilib."
+        ]
+      },
+      {
+        "name": "Polis",
+        "org_type": "hüquq-mühafizə orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Polis tərəfindən faktın üstü açılandan sonra Nihada Cinayət Məcəlləsinin 152-ci (16 yaşına çatmayan şəxslə cinsi əlaqədə olma) maddəsi ilə iş açılıb."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az-ın APA-ya istinadən əldə etdiyi məlumata görə, rayondakı 588 saylı qəsəbədə yaşayan Ağdam rayonundan məcburi köçkün olan 23 yaşlı Nihad Məmmədli (şərti) barəsindəki cinayət işinə Bərdə Rayon Məhkəməsində baxılıb."
+        ]
+      },
+      {
+        "name": "APA",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az-ın APA-ya istinadən əldə etdiyi məlumata görə, rayondakı 588 saylı qəsəbədə yaşayan Ağdam rayonundan məcburi köçkün olan 23 yaşlı Nihad Məmmədli (şərti) barəsindəki cinayət işinə Bərdə Rayon Məhkəməsində baxılıb."
+        ]
+      },
+      {
+        "name": "\"Qızıl Tac\" şadlıq evi",
+        "org_type": "şadlıq evi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Həmin tarixdə onların Bərdədəki \"Qızıl Tac\" şadlıq evində toyu keçirilib və yetkinlik yaşına çatmayan qız oğlanın evinə köçərək birgə ər-arvad kimi yaşamağa başlayıblar."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bərdə",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bərdədə 15 yaşlı qızla evlənən şəxs həbs edilib.",
+          "Həmin tarixdə onların Bərdədəki \"Qızıl Tac\" şadlıq evində toyu keçirilib və yetkinlik yaşına çatmayan qız oğlanın evinə köçərək birgə ər-arvad kimi yaşamağa başlayıblar.",
+          "Bərdə Rayon Məhkəməsinin bir neçə gün əvvəl çıxardığı hökmlə 23 yaşlı Nihada 1 il həbs cəzası verilib."
+        ]
+      },
+      {
+        "name": "Ağdam rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "1news.az-ın APA-ya istinadən əldə etdiyi məlumata görə, rayondakı 588 saylı qəsəbədə yaşayan Ağdam rayonundan məcburi köçkün olan 23 yaşlı Nihad Məmmədli (şərti) barəsindəki cinayət işinə Bərdə Rayon Məhkəməsində baxılıb."
+        ]
+      },
+      {
+        "name": "588 saylı qəsəbə",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "1news.az-ın APA-ya istinadən əldə etdiyi məlumata görə, rayondakı 588 saylı qəsəbədə yaşayan Ağdam rayonundan məcburi köçkün olan 23 yaşlı Nihad Məmmədli (şərti) barəsindəki cinayət işinə Bərdə Rayon Məhkəməsində baxılıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "nikah və toy mərasimi",
+      "description": "Nihad Məmmədli 2024-cü ildə 2009-cu il təvəllüdlü Züleyxa ilə ailə qurub və onların toyu Bərdədəki \"Qızıl Tac\" şadlıq evində keçirilib.",
+      "date": "2024",
+      "location": "Bərdə",
+      "participants_persons": [
+        "Nihad Məmmədli",
+        "Züleyxa"
+      ],
+      "participants_organizations": [
+        "\"Qızıl Tac\" şadlıq evi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bildirilib ki, Nihad 2024-cü ildə 2009-cu il təvəllüdlü Züleyxa (şərti) ilə ailə qurub.",
+        "Həmin tarixdə onların Bərdədəki \"Qızıl Tac\" şadlıq evində toyu keçirilib və yetkinlik yaşına çatmayan qız oğlanın evinə köçərək birgə ər-arvad kimi yaşamağa başlayıblar."
+      ]
+    },
+    {
+      "event_type": "cinayət işinin açılması",
+      "description": "Polis faktı aşkar etdikdən sonra Nihad Məmmədliyə qarşı Cinayət Məcəlləsinin 152-ci maddəsi ilə cinayət işi açılıb.",
+      "date": null,
+      "location": "Bərdə",
+      "participants_persons": [
+        "Nihad Məmmədli"
+      ],
+      "participants_organizations": [
+        "Polis"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Polis tərəfindən faktın üstü açılandan sonra Nihada Cinayət Məcəlləsinin 152-ci (16 yaşına çatmayan şəxslə cinsi əlaqədə olma) maddəsi ilə iş açılıb."
+      ]
+    },
+    {
+      "event_type": "məhkəmə iclası və hökm",
+      "description": "Bərdə Rayon Məhkəməsində Nihad Məmmədli barəsindəki cinayət işinə baxılıb və ona 1 il həbs cəzası verilib, o, məhkəmə zalında qandallanıb.",
+      "date": null,
+      "location": "Bərdə Rayon Məhkəməsi",
+      "participants_persons": [
+        "Nihad Məmmədli"
+      ],
+      "participants_organizations": [
+        "Bərdə Rayon Məhkəməsi"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "1news.az-ın APA-ya istinadən əldə etdiyi məlumata görə, rayondakı 588 saylı qəsəbədə yaşayan Ağdam rayonundan məcburi köçkün olan 23 yaşlı Nihad Məmmədli (şərti) barəsindəki cinayət işinə Bərdə Rayon Məhkəməsində baxılıb.",
+        "Bərdə Rayon Məhkəməsinin bir neçə gün əvvəl çıxardığı hökmlə 23 yaşlı Nihada 1 il həbs cəzası verilib.",
+        "O, məhkəmə zalındaca qandallanıb."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "legal_proceedings",
+      "description": "23 yaşlı Nihad Məmmədlinin 15 yaşlı Züleyxa ilə ailə qurmasına görə ona qarşı Cinayət Məcəlləsinin 152-ci maddəsi ilə cinayət işi açılması və 1 il müddətinə azadlıqdan məhrum edilməsi.",
+      "persons_involved": [
+        "Nihad Məmmədli",
+        "Züleyxa"
+      ],
+      "organizations_involved": [
+        "Bərdə Rayon Məhkəməsi",
+        "Polis"
+      ],
+      "events_related": [
+        "cinayət işinin açılması",
+        "məhkəmə iclası və hökm"
+      ],
+      "evidence_sentences": [
+        "Bərdədə 15 yaşlı qızla evlənən şəxs həbs edilib.",
+        "Bildirilib ki, Nihad 2024-cü ildə 2009-cu il təvəllüdlü Züleyxa (şərti) ilə ailə qurub.",
+        "Həmin tarixdə onların Bərdədəki \"Qızıl Tac\" şadlıq evində toyu keçirilib və yetkinlik yaşına çatmayan qız oğlanın evinə köçərək birgə ər-arvad kimi yaşamağa başlayıblar.",
+        "Polis tərəfindən faktın üstü açılandan sonra Nihada Cinayət Məcəlləsinin 152-ci (16 yaşına çatmayan şəxslə cinsi əlaqədə olma) maddəsi ilə iş açılıb.",
+        "1news.az-ın APA-ya istinadən əldə etdiyi məlumata görə, rayondakı 588 saylı qəsəbədə yaşayan Ağdam rayonundan məcburi köçkün olan 23 yaşlı Nihad Məmmədli (şərti) barəsindəki cinayət işinə Bərdə Rayon Məhkəməsində baxılıb.",
+        "Bərdə Rayon Məhkəməsinin bir neçə gün əvvəl çıxardığı hökmlə 23 yaşlı Nihada 1 il həbs cəzası verilib.",
+        "O, məhkəmə zalındaca qandallanıb."
+      ]
+    }
+  ]
+}

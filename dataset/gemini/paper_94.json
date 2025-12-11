@@ -1,0 +1,49 @@
+{
+  "article_id": 94,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251209012902610-Media-subyektlerine-daha-3-il-vergi-guzeshti-olacaq",
+  "title": "Media subyektlərinə daha 3 il vergi güzəşti olacaq",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Milli Məclis",
+        "org_type": "Dövlət orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu, Milli Məclisin bu gün keçirilən iclasında müzakirəyə çıxarılan Vergi Məcəlləsinə təklif edilən dəyişiklikdə əksini tapıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanda media subyektləri üçün vergi güzəştinin müddəti daha 3 il uzadılır."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Qanunvericilik dəyişikliyi",
+      "description": "Milli Məclisin iclasında Vergi Məcəlləsinə edilən dəyişikliklə media subyektləri üçün vergi güzəştinin müddəti daha 3 il uzadıldı.",
+      "date": null,
+      "location": "Milli Məclis",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milli Məclis"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Müzakirələrdən sonra qanun layihəsi səsverməyə çıxarılaraq üçüncü oxunuşda qəbul edilib.",
+        "bu, Milli Məclisin bu gün keçirilən iclasında müzakirəyə çıxarılan Vergi Məcəlləsinə təklif edilən dəyişiklikdə əksini tapıb."
+      ]
+    }
+  ],
+  "risks": []
+}

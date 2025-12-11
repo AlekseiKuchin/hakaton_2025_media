@@ -1,0 +1,63 @@
+{
+  "article_id": 108,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251206125119267-Sabah-hava-nece-olacaq-PROQNOZ",
+  "title": "Sabah hava necə olacaq? - PROQNOZ",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Milli Hidrometeorologiya Xidməti",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu barədə Milli Hidrometeorologiya Xidməti məlumat yayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakıda və Abşeron yarımadasında dekabrın 7-də hava şəraitinin dəyişkən buludlu olacağı, arabir tutulacağı, əsasən yağmursuz keçəcəyi, lakin gündüz bəzi yerlərdə az çiskinli olacağı, axşam isə arabir yağış yağacağı gözlənilir."
+        ]
+      },
+      {
+        "name": "Abşeron yarımadası",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakıda və Abşeron yarımadasında dekabrın 7-də hava şəraitinin dəyişkən buludlu olacağı, arabir tutulacağı, əsasən yağmursuz keçəcəyi, lakin gündüz bəzi yerlərdə az çiskinli olacağı, axşam isə arabir yağış yağacağı gözlənilir."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanın rayonlarında havanın əsasən yağmursuz keçəcəyi, lakin səhər qərb rayonlarından başlayaraq bəzi yerlərdə arabir yağıntılı olacağı gözlənilir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "hava proqnozu",
+      "description": "Milli Hidrometeorologiya Xidməti dekabrın 7-si üçün Bakıda, Abşeron yarımadasında və Azərbaycanın rayonlarında hava proqnozunu açıqlayıb",
+      "date": "dekabrın 7-də",
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milli Hidrometeorologiya Xidməti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bakıda və Abşeron yarımadasında dekabrın 7-də hava şəraitinin dəyişkən buludlu olacağı, arabir tutulacağı, əsasən yağmursuz keçəcəyi, lakin gündüz bəzi yerlərdə az çiskinli olacağı, axşam isə arabir yağış yağacağı gözlənilir.",
+        "1news.azxəbər verir ki, bu barədə Milli Hidrometeorologiya Xidməti məlumat yayıb."
+      ]
+    }
+  ],
+  "risks": []
+}

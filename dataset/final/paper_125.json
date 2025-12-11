@@ -1,0 +1,64 @@
+{
+  "article_id": 125,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251204094429723-Bakinin-bu-erazilerinde-qaz-olmayacaq",
+  "title": "Bakının bu ərazilərində qaz olmayacaq",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Azəriqaz İB",
+        "org_type": "İstehsalat Birliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu barədə \"Azəriqaz\"İB məlumat yayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Sabunçu rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Sabunçu rayonu, Maştağa qəsəbəsində yerüstü qaz xətlərinin yerinin dəyişdirilməsi ilə əlaqədar 04.12.2025-ci il saat 10:00-dan etibarən qaz təchizatı dayandırılacaq."
+        ]
+      },
+      {
+        "name": "Maştağa qəsəbəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Sabunçu rayonu, Maştağa qəsəbəsində yerüstü qaz xətlərinin yerinin dəyişdirilməsi ilə əlaqədar 04.12.2025-ci il saat 10:00-dan etibarən qaz təchizatı dayandırılacaq.",
+          "Bildirilib ki, təmir işləri aparılan müddətdə Maştağa qəsəbəsi, Ləhiş bağlarının qaz təchizatında müvəqqəti fasilə yaranacaq."
+        ]
+      },
+      {
+        "name": "Ləhiş bağları",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bildirilib ki, təmir işləri aparılan müddətdə Maştağa qəsəbəsi, Ləhiş bağlarının qaz təchizatında müvəqqəti fasilə yaranacaq."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "qaz təchizatının dayandırılması",
+      "description": "Yerüstü qaz xətlərinin yerinin dəyişdirilməsi və təmir işləri ilə əlaqədar qaz təchizatının müvəqqəti dayandırılması",
+      "date": "04.12.2025",
+      "location": "Maştağa qəsəbəsi, Ləhiş bağları",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azəriqaz İB"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Sabunçu rayonu, Maştağa qəsəbəsində yerüstü qaz xətlərinin yerinin dəyişdirilməsi ilə əlaqədar 04.12.2025-ci il saat 10:00-dan etibarən qaz təchizatı dayandırılacaq.",
+        "Bildirilib ki, təmir işləri aparılan müddətdə Maştağa qəsəbəsi, Ləhiş bağlarının qaz təchizatında müvəqqəti fasilə yaranacaq."
+      ]
+    }
+  ],
+  "risks": []
+}

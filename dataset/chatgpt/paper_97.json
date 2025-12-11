@@ -1,0 +1,117 @@
+{
+  "article_id": 97,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208041659361-Bakida-shadliq-evinin-fealiyyeti-dayandirilib",
+  "title": "Bakıda şadlıq evinin fəaliyyəti dayandırılıb",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Dövlət Yanğın Nəzarəti Xidməti",
+        "org_type": "dövlət xidməti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dövlət Yanğın Nəzarəti Xidməti tərəfindən Bakı şəhəri, Nizami rayonu, Mikayıl Əliyev küçəsi, 33 ünvanında yerləşən “Qızıl qaya” şadlıq evində keçirilən yoxlama zamanı yanğın təhlükəsizliyi sahəsində çoxsaylı nöqsanların mövcud olduğu, həmin nöqsanların insan həyatı və ya sağlamlığına, ətraf mühitə və dövlətin əmlak maraqlarına birbaşa təhlükə yaratdığı müəyyən edilib."
+        ]
+      },
+      {
+        "name": "FHN",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu barədə FHN məlumat yayıb."
+        ]
+      },
+      {
+        "name": "“Qızıl qaya” şadlıq evi",
+        "org_type": "şadlıq evi (obyekt)",
+        "country": "Azərbaycan",
+        "risk_types": [
+          "sanctions_fines"
+        ],
+        "evidence_sentences": [
+          "Qeyd olunanları nəzərə alaraq, yanğın təhlükəsizliyi norma və qaydalarının tələblərinin kobud pozulması faktları aşkar edilmiş Bakı şəhəri, Nizami rayonu, Mikayıl Əliyev küçəsi, 33 ünvanında yerləşən “Qızıl qaya” şadlıq evinin fəaliyyətinin dayandırılması barədə Qərar qəbul olunub və Qərarın bir nüsxəsi obyektin nümayəndəsinə təqdim edilib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı şəhəri",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dövlət Yanğın Nəzarəti Xidməti tərəfindən Bakı şəhəri, Nizami rayonu, Mikayıl Əliyev küçəsi, 33 ünvanında yerləşən “Qızıl qaya” şadlıq evində keçirilən yoxlama zamanı yanğın təhlükəsizliyi sahəsində çoxsaylı nöqsanların mövcud olduğu, həmin nöqsanların insan həyatı və ya sağlamlığına, ətraf mühitə və dövlətin əmlak maraqlarına birbaşa təhlükə yaratdığı müəyyən edilib."
+        ]
+      },
+      {
+        "name": "Nizami rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dövlət Yanğın Nəzarəti Xidməti tərəfindən Bakı şəhəri, Nizami rayonu, Mikayıl Əliyev küçəsi, 33 ünvanında yerləşən “Qızıl qaya” şadlıq evində keçirilən yoxlama zamanı yanğın təhlükəsizliyi sahəsində çoxsaylı nöqsanların mövcud olduğu, həmin nöqsanların insan həyatı və ya sağlamlığına, ətraf mühitə və dövlətin əmlak maraqlarına birbaşa təhlükə yaratdığı müəyyən edilib."
+        ]
+      },
+      {
+        "name": "Mikayıl Əliyev küçəsi, 33",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dövlət Yanğın Nəzarəti Xidməti tərəfindən Bakı şəhəri, Nizami rayonu, Mikayıl Əliyev küçəsi, 33 ünvanında yerləşən “Qızıl qaya” şadlıq evində keçirilən yoxlama zamanı yanğın təhlükəsizliyi sahəsində çoxsaylı nöqsanların mövcud olduğu, həmin nöqsanların insan həyatı və ya sağlamlığına, ətraf mühitə və dövlətin əmlak maraqlarına birbaşa təhlükə yaratdığı müəyyən edilib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "yoxlama",
+      "description": "Dövlət Yanğın Nəzarəti Xidməti tərəfindən “Qızıl qaya” şadlıq evində yanğın təhlükəsizliyi qaydalarına əməl olunmasına dair yoxlama keçirilib və çoxsaylı pozuntular aşkar edilib.",
+      "date": null,
+      "location": "Bakı şəhəri, Nizami rayonu, Mikayıl Əliyev küçəsi, 33",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Yanğın Nəzarəti Xidməti",
+        "“Qızıl qaya” şadlıq evi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dövlət Yanğın Nəzarəti Xidməti tərəfindən Bakı şəhəri, Nizami rayonu, Mikayıl Əliyev küçəsi, 33 ünvanında yerləşən “Qızıl qaya” şadlıq evində keçirilən yoxlama zamanı yanğın təhlükəsizliyi sahəsində çoxsaylı nöqsanların mövcud olduğu, həmin nöqsanların insan həyatı və ya sağlamlığına, ətraf mühitə və dövlətin əmlak maraqlarına birbaşa təhlükə yaratdığı müəyyən edilib."
+      ]
+    },
+    {
+      "event_type": "fəaliyyətin dayandırılması",
+      "description": "Yanğın təhlükəsizliyi norma və qaydalarının tələblərinin kobud pozulmasına görə “Qızıl qaya” şadlıq evinin fəaliyyətinin dayandırılması barədə qərar qəbul edilib.",
+      "date": null,
+      "location": "Bakı şəhəri, Nizami rayonu, Mikayıl Əliyev küçəsi, 33",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Yanğın Nəzarəti Xidməti",
+        "“Qızıl qaya” şadlıq evi"
+      ],
+      "related_risk_types": [
+        "sanctions_fines"
+      ],
+      "evidence_sentences": [
+        "Qeyd olunanları nəzərə alaraq, yanğın təhlükəsizliyi norma və qaydalarının tələblərinin kobud pozulması faktları aşkar edilmiş Bakı şəhəri, Nizami rayonu, Mikayıl Əliyev küçəsi, 33 ünvanında yerləşən “Qızıl qaya” şadlıq evinin fəaliyyətinin dayandırılması barədə Qərar qəbul olunub və Qərarın bir nüsxəsi obyektin nümayəndəsinə təqdim edilib."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "sanctions_fines",
+      "description": "Yanğın təhlükəsizliyi norma və qaydalarının tələblərinin kobud pozulmasına görə “Qızıl qaya” şadlıq evinə qarşı inzibati tədbir görülərək obyektin fəaliyyəti dayandırılıb.",
+      "persons_involved": [],
+      "organizations_involved": [
+        "“Qızıl qaya” şadlıq evi",
+        "Dövlət Yanğın Nəzarəti Xidməti"
+      ],
+      "events_related": [
+        "“Qızıl qaya” şadlıq evində yanğın təhlükəsizliyi ilə bağlı yoxlama",
+        "“Qızıl qaya” şadlıq evinin fəaliyyətinin dayandırılması barədə qərar"
+      ],
+      "evidence_sentences": [
+        "Qeyd olunanları nəzərə alaraq, yanğın təhlükəsizliyi norma və qaydalarının tələblərinin kobud pozulması faktları aşkar edilmiş Bakı şəhəri, Nizami rayonu, Mikayıl Əliyev küçəsi, 33 ünvanında yerləşən “Qızıl qaya” şadlıq evinin fəaliyyətinin dayandırılması barədə Qərar qəbul olunub və Qərarın bir nüsxəsi obyektin nümayəndəsinə təqdim edilib."
+      ]
+    }
+  ]
+}

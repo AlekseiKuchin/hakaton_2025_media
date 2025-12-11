@@ -1,0 +1,107 @@
+{
+  "article_id": 106,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208105839902-Absheron-Rayon-Merkezi-Xestexanasinda-Hekimden-hekime-yonlendirme-xidmeti-istifadeye-verilib",
+  "title": "“Abşeron Rayon Mərkəzi Xəstəxanasında ​​​​​​​“Həkimdən həkimə yönləndirmə” xidməti istifadəyə verilib”",
+  "entities": {
+    "persons": [
+      {
+        "name": "Zamirə Ədilova",
+        "position": "TƏBİB-in İctimaiyyətlə əlaqələr və kommunikasiya departamentinin rəhbəri",
+        "role_in_story": "Yeni “Həkimdən həkimə yönləndirmə” xidmətinin mahiyyəti və məqsədi barədə məlumat verən rəsmi şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Abşeron Rayon Mərkəzi Xəstəxanasında pasiyentlərin müraciət prosesini daha rahat və operativ etmək məqsədilə Qeydiyyat bölməsində yeni “Həkimdən həkimə yönləndirmə” xidməti istifadəyə verilib”.1news.azxəbər verir ki, bu sözləri TƏBİB-in İctimaiyyətlə əlaqələr və kommunikasiya departamentinin rəhbəri Zamirə Ədilova “Sağlam dialoq: media və səhiyyə kommunikasiyasında yeni paradiqmalar” mövzusundakı təlimdə çıxışı zamanı deyib.",
+          "Z.Ədilova bildirib ki, yeni sistem vətəndaşların elektron növbə götürmədən bir həkimin qəbulundan digər ixtisaslı həkimin qəbuluna birbaşa keçidini təmin edir:"
+        ]
+      },
+      {
+        "name": "Qafar Ağayev",
+        "position": null,
+        "role_in_story": "Məqalənin müəllifi kimi qeyd olunan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Departament rəhbəri əlavə edib ki, bu yenilik xəstəxanada müraciət prosesinin optimallaşdırılmasına, vətəndaşların vaxt itkisini minimuma endirməyə və tibbi xidmətin daha səmərəli təşkilinə xidmət edəcək.Qafar Ağayev"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Abşeron Rayon Mərkəzi Xəstəxanası",
+        "org_type": "xəstəxana",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Abşeron Rayon Mərkəzi Xəstəxanasında pasiyentlərin müraciət prosesini daha rahat və operativ etmək məqsədilə Qeydiyyat bölməsində yeni “Həkimdən həkimə yönləndirmə” xidməti istifadəyə verilib”.",
+          "Departament rəhbəri əlavə edib ki, bu yenilik xəstəxanada müraciət prosesinin optimallaşdırılmasına, vətəndaşların vaxt itkisini minimuma endirməyə və tibbi xidmətin daha səmərəli təşkilinə xidmət edəcək."
+        ]
+      },
+      {
+        "name": "TƏBİB",
+        "org_type": "dövlət tibb idarəetmə qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu sözləri TƏBİB-in İctimaiyyətlə əlaqələr və kommunikasiya departamentinin rəhbəri Zamirə Ədilova “Sağlam dialoq: media və səhiyyə kommunikasiyasında yeni paradiqmalar” mövzusundakı təlimdə çıxışı zamanı deyib."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Abşeron Rayon Mərkəzi Xəstəxanasında pasiyentlərin müraciət prosesini daha rahat və operativ etmək məqsədilə Qeydiyyat bölməsində yeni “Həkimdən həkimə yönləndirmə” xidməti istifadəyə verilib”.1news.azxəbər verir ki, bu sözləri TƏBİB-in İctimaiyyətlə əlaqələr və kommunikasiya departamentinin rəhbəri Zamirə Ədilova “Sağlam dialoq: media və səhiyyə kommunikasiyasında yeni paradiqmalar” mövzusundakı təlimdə çıxışı zamanı deyib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Abşeron Rayon",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "“Abşeron Rayon Mərkəzi Xəstəxanasında pasiyentlərin müraciət prosesini daha rahat və operativ etmək məqsədilə Qeydiyyat bölməsində yeni “Həkimdən həkimə yönləndirmə” xidməti istifadəyə verilib”."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "xidmətin istifadəyə verilməsi",
+      "description": "Abşeron Rayon Mərkəzi Xəstəxanasının Qeydiyyat bölməsində pasiyentlərin bir həkimdən digər ixtisaslı həkimə elektron növbə götürmədən keçidini təmin edən “Həkimdən həkimə yönləndirmə” xidməti istifadəyə verilib.",
+      "date": null,
+      "location": "Abşeron Rayon Mərkəzi Xəstəxanası",
+      "participants_persons": [
+        "Zamirə Ədilova"
+      ],
+      "participants_organizations": [
+        "Abşeron Rayon Mərkəzi Xəstəxanası",
+        "TƏBİB"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "“Abşeron Rayon Mərkəzi Xəstəxanasında pasiyentlərin müraciət prosesini daha rahat və operativ etmək məqsədilə Qeydiyyat bölməsində yeni “Həkimdən həkimə yönləndirmə” xidməti istifadəyə verilib”.",
+        "Z.Ədilova bildirib ki, yeni sistem vətəndaşların elektron növbə götürmədən bir həkimin qəbulundan digər ixtisaslı həkimin qəbuluna birbaşa keçidini təmin edir:"
+      ]
+    },
+    {
+      "event_type": "təlim",
+      "description": "“Sağlam dialoq: media və səhiyyə kommunikasiyasında yeni paradiqmalar” mövzusunda təlim keçirilib və Zamirə Ədilova bu təlimdə çıxış edərək yeni xidmətdən danışıb.",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "Zamirə Ədilova"
+      ],
+      "participants_organizations": [
+        "TƏBİB"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "1news.azxəbər verir ki, bu sözləri TƏBİB-in İctimaiyyətlə əlaqələr və kommunikasiya departamentinin rəhbəri Zamirə Ədilova “Sağlam dialoq: media və səhiyyə kommunikasiyasında yeni paradiqmalar” mövzusundakı təlimdə çıxışı zamanı deyib."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,144 @@
+{
+  "article_id": 35,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128434.html",
+  "title": "Rəqəmsal iqtisadiyyatın inkişafına dair 2026–2029-cu illər üçün Strategiya təsdiq edilib - SƏRƏNCAM",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Respublikasının Prezidenti",
+        "role_in_story": "Rəqəmsal iqtisadiyyatın inkişafına dair 2026–2029-cu illər üçün Strategiyanı təsdiq edən Sərəncamı imzalayan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trend xəbər verir ki, bununla bağlı Prezident İlham Əliyev Sərəncam imzalayıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Respublikasının Nazirlər Kabineti",
+        "org_type": "hökumət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Sərəncama əsasən, Azərbaycan Respublikasının Nazirlər Kabineti Strategiyada nəzərdə tutulmuş tədbirlərin əlaqələndirilməsini və icrasına nəzarəti həyata keçirməli, Strategiyada nəzərdə tutulmuş tədbirlərin icrası barədə ildə bir dəfə Azərbaycan Respublikasının Prezidentinə məlumat verməli, icrası davam etməkdə olan konsepsiya, strategiya, dövlət proqramı, milli fəaliyyət planı və bu kimi digər sənədlərin Strategiya ilə əlaqələndirilməsi istiqamətində zəruri tədbirlər görməli, bu Sərəncamdan irəli gələn digər məsələləri həll etməlidir.",
+          "Bundan başqa, Strategiyada nəzərdə tutulmuş tədbirlərin icrasının monitorinqi və qiymətləndirilməsi Azərbaycan Respublikası Nazirlər Kabinetinin sifarişi əsasında İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi tərəfindən həyata keçirilməli..."
+        ]
+      },
+      {
+        "name": "İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi",
+        "org_type": "dövlət tədqiqat və kommunikasiya mərkəzi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bundan başqa, Strategiyada nəzərdə tutulmuş tədbirlərin icrasının monitorinqi və qiymətləndirilməsi Azərbaycan Respublikası Nazirlər Kabinetinin sifarişi əsasında İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi tərəfindən həyata keçirilməli..."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikasının Maliyyə Nazirliyi",
+        "org_type": "nazirlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "..., Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının İqtisadiyyat Nazirliyi Strategiyada nəzərdə tutulmuş tədbirlərin maliyyələşdirilməsi məqsədilə hər il Azərbaycan Respublikasının dövlət büdcəsi layihəsinin tərtibi prosesində zəruri maliyyə vəsaitinin nəzərdə tutulması üçün müvafiq tədbirlər görməlidir."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikasının İqtisadiyyat Nazirliyi",
+        "org_type": "nazirlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "..., Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının İqtisadiyyat Nazirliyi Strategiyada nəzərdə tutulmuş tədbirlərin maliyyələşdirilməsi məqsədilə hər il Azərbaycan Respublikasının dövlət büdcəsi layihəsinin tərtibi prosesində zəruri maliyyə vəsaitinin nəzərdə tutulması üçün müvafiq tədbirlər görməlidir."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikasının Prezidenti",
+        "org_type": "dövlət başçısı institutu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Sərəncama əsasən, Azərbaycan Respublikasının Nazirlər Kabineti ... Strategiyada nəzərdə tutulmuş tədbirlərin icrası barədə ildə bir dəfə Azərbaycan Respublikasının Prezidentinə məlumat verməli..."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Sərəncama əsasən, Azərbaycan Respublikasının Nazirlər Kabineti Strategiyada nəzərdə tutulmuş tədbirlərin əlaqələndirilməsini və icrasına nəzarəti həyata keçirməli...",
+          "Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının İqtisadiyyat Nazirliyi Strategiyada nəzərdə tutulmuş tədbirlərin maliyyələşdirilməsi məqsədilə hər il Azərbaycan Respublikasının dövlət büdcəsi layihəsinin tərtibi prosesində zəruri maliyyə vəsaitinin nəzərdə tutulması üçün müvafiq tədbirlər görməlidir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "sərəncamın imzalanması",
+      "description": "Prezident İlham Əliyev rəqəmsal iqtisadiyyatın inkişafına dair 2026–2029-cu illər üçün Strategiyanı təsdiq edən Sərəncam imzalayıb.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikasının Prezidenti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Rəqəmsal iqtisadiyyatın inkişafına dair 2026–2029-cu illər üçün Strategiya təsdiq edilib.",
+        "Trend xəbər verir ki, bununla bağlı Prezident İlham Əliyev Sərəncam imzalayıb."
+      ]
+    },
+    {
+      "event_type": "tapşırıqların verilməsi",
+      "description": "Sərəncama əsasən, Azərbaycan Respublikasının Nazirlər Kabinetinə Strategiyada nəzərdə tutulmuş tədbirlərin əlaqələndirilməsi, icrasına nəzarət, Prezidentə illik məruzə və digər zəruri tədbirlərin görülməsi tapşırılıb.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Respublikasının Nazirlər Kabineti",
+        "Azərbaycan Respublikasının Prezidenti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Sərəncama əsasən, Azərbaycan Respublikasının Nazirlər Kabineti Strategiyada nəzərdə tutulmuş tədbirlərin əlaqələndirilməsini və icrasına nəzarəti həyata keçirməli, Strategiyada nəzərdə tutulmuş tədbirlərin icrası barədə ildə bir dəfə Azərbaycan Respublikasının Prezidentinə məlumat verməli, icrası davam etməkdə olan konsepsiya, strategiya, dövlət proqramı, milli fəaliyyət planı və bu kimi digər sənədlərin Strategiya ilə əlaqələndirilməsi istiqamətində zəruri tədbirlər görməli, bu Sərəncamdan irəli gələn digər məsələləri həll etməlidir."
+      ]
+    },
+    {
+      "event_type": "monitorinq və qiymətləndirmə",
+      "description": "Strategiyada nəzərdə tutulmuş tədbirlərin icrasının monitorinqi və qiymətləndirilməsi Nazirlər Kabinetinin sifarişi ilə İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi tərəfindən həyata keçirilməlidir.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Respublikasının Nazirlər Kabineti",
+        "İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bundan başqa, Strategiyada nəzərdə tutulmuş tədbirlərin icrasının monitorinqi və qiymətləndirilməsi Azərbaycan Respublikası Nazirlər Kabinetinin sifarişi əsasında İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi tərəfindən həyata keçirilməli..."
+      ]
+    },
+    {
+      "event_type": "maliyyələşdirmənin planlaşdırılması",
+      "description": "Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının İqtisadiyyat Nazirliyi hər il dövlət büdcəsi layihəsinin tərtibi prosesində Strategiyada nəzərdə tutulan tədbirlərin maliyyələşdirilməsi üçün zəruri maliyyə vəsaitini nəzərdə tutmalıdır.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Respublikasının Maliyyə Nazirliyi",
+        "Azərbaycan Respublikasının İqtisadiyyat Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının İqtisadiyyat Nazirliyi Strategiyada nəzərdə tutulmuş tədbirlərin maliyyələşdirilməsi məqsədilə hər il Azərbaycan Respublikasının dövlət büdcəsi layihəsinin tərtibi prosesində zəruri maliyyə vəsaitinin nəzərdə tutulması üçün müvafiq tədbirlər görməlidir."
+      ]
+    }
+  ],
+  "risks": []
+}

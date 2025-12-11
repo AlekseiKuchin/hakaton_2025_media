@@ -1,0 +1,81 @@
+{
+  "article_id": 104,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208110606416-2025-ci-ilin-yanvar-noyabr-aylarinda-icmal-ve-dovlet-budcelerinin-gelirleri-proqnozu-usteleyib",
+  "title": "2025-ci ilin yanvar-noyabr aylarında icmal və dövlət büdcələrinin gəlirləri proqnozu üstələyib",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Maliyyə Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az Maliyyə Nazirliyinə istinadən xəbər verir ki, bu dövrdə xəzinədarlıq orqanları tərəfindən 1 milyon 436 mindən çox ödəniş tapşırığı icra edilib"
+        ]
+      },
+      {
+        "name": "İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dövlət büdcəsinin gəlirlərində İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin xətti ilə daxilolmalar 15 310,5 milyon manat təşkil edərək proqnozdan 745,5 milyon manat və ya 5,1 faiz"
+        ]
+      },
+      {
+        "name": "İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti üzrə daxilolmalar 41,6 milyon manat təşkil edərək proqnozdan 10,2 milyon manat və ya 32,5 faiz çox"
+        ]
+      },
+      {
+        "name": "Dövlət Neft Fondu",
+        "org_type": "dövlət fondu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dövlət Neft Fondundan transfert isə 13 274,3 milyon manat təşkil edərək proqnoza qarşı 100 faiz icra edilib"
+        ]
+      },
+      {
+        "name": "Dövlət Gömrük Komitəsi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dövlət Gömrük Komitəsi üzrə daxilolmalar 5 752,2 milyon manat təşkil edərək proqnoza qarşı 96,6 faiz"
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "büdcə icrası",
+      "description": "2025-ci ilin yanvar-noyabr aylarında icmal və dövlət büdcələrinin gəlirləri proqnozu üstələyib",
+      "date": "2025-ci ilin yanvar-noyabr ayları",
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Maliyyə Nazirliyi",
+        "İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti",
+        "İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti",
+        "Dövlət Neft Fondu",
+        "Dövlət Gömrük Komitəsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "2025-ci ilin 11 ayında dövlət büdcəsinin icrasında müsbət dinamika müşahidə olunub",
+        "Cari ilin yanvar-noyabr ayları ərzində icmal büdcənin gəlirləri 43 855,2 milyon manat təşkil edib ki, bu da 11 aylıq proqnozu 2 526,0 milyon manat və ya 6,1 faiz üstələyib"
+      ]
+    }
+  ],
+  "risks": []
+}

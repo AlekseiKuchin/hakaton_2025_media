@@ -1,0 +1,245 @@
+{
+  "article_id": 112,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251206113124407-Azerbaycan-ve-Latviya-arasinda-sehiyye-sahesinde-emekdashliq-imkanlari-muzakire-olunub",
+  "title": "Azərbaycan və Latviya arasında səhiyyə sahəsində əməkdaşlıq imkanları müzakirə olunub",
+  "entities": {
+    "persons": [
+      {
+        "name": "Teymur Musayev",
+        "position": "səhiyyə naziri",
+        "role_in_story": "Azərbaycan nümayəndə heyətinə rəhbərlik edən rəsmi şəxs, Latviya səfərində səhiyyə sahəsində əməkdaşlıq danışıqlarını aparıb",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bununla bağlı danışıqlar səhiyyə naziri Teymur Musayevin rəhbərlik etdiyi nümayəndə heyətinin Latviyaya səfəri çərçvəsində baş tutub."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Riqa Beynəlxalq İqtisadiyyat və Biznes İdarəçiliyi Məktəbi (RISEBA)",
+        "org_type": "ali təhsil ocağı",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan nümayəndə heyəti Riqa Beynəlxalq İqtisadiyyat və Biznes İdarəçiliyi Məktəbinin (RISEBA) rəhbərliyi ilə görüşüb."
+        ]
+      },
+      {
+        "name": "Riqa Şərq Universiteti Xəstəxanası",
+        "org_type": "xəstəxana",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Riqa Şərq Universitetii Xəstəxanasının Təcili yardım və pasiyent qəbulu klinikası, eləcə də Travmatologiya və Ortopediya Xəstəxanasına da baş çəkilib."
+        ]
+      },
+      {
+        "name": "Travmatologiya və Ortopediya Xəstəxanası",
+        "org_type": "xəstəxana",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Riqa Şərq Universitetii Xəstəxanasının Təcili yardım və pasiyent qəbulu klinikası, eləcə də Travmatologiya və Ortopediya Xəstəxanasına da baş çəkilib."
+        ]
+      },
+      {
+        "name": "Grindeks",
+        "org_type": "əczaçılıq şirkəti",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Həmçinin Latviyanın \"Grindeks\" aparıcı əczaçılıq şirkətinin fəaliyyəti ilə tanışlıq baş tutub."
+        ]
+      },
+      {
+        "name": "Riqa Stradinş Universitetinin Tibb Təhsil Texnologiyaları Mərkəzi",
+        "org_type": "tibbi təhsil mərkəzi",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Riqa Stradinş Universitetinin Tibb Təhsil Texnologiyaları Mərkəzi, Latviya Universitetinin Tibb və Həyat Elmləri fakültəsi, eləcə də Uşaq Klinik Universitet Xəstəxanasında görüşlər keçirilib."
+        ]
+      },
+      {
+        "name": "Latviya Universitetinin Tibb və Həyat Elmləri fakültəsi",
+        "org_type": "universitet fakültəsi",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Riqa Stradinş Universitetinin Tibb Təhsil Texnologiyaları Mərkəzi, Latviya Universitetinin Tibb və Həyat Elmləri fakültəsi, eləcə də Uşaq Klinik Universitet Xəstəxanasında görüşlər keçirilib."
+        ]
+      },
+      {
+        "name": "Uşaq Klinik Universitet Xəstəxanası",
+        "org_type": "xəstəxana",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Riqa Stradinş Universitetinin Tibb Təhsil Texnologiyaları Mərkəzi, Latviya Universitetinin Tibb və Həyat Elmləri fakültəsi, eləcə də Uşaq Klinik Universitet Xəstəxanasında görüşlər keçirilib."
+        ]
+      },
+      {
+        "name": "Latviya Tibb İşəgötürənləri Assosiasiyası (VADDA)",
+        "org_type": "assosiasiya",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Nümayəndə heyəti E. Qulbis laboratoriyasında Latviya Tibb İşəgötürənləri Assosiasiyasının (VADDA) rəhbərliyi ilə görüşüb."
+        ]
+      },
+      {
+        "name": "E. Qulbis laboratoriyası",
+        "org_type": "laboratoriya",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Nümayəndə heyəti E. Qulbis laboratoriyasında Latviya Tibb İşəgötürənləri Assosiasiyasının (VADDA) rəhbərliyi ilə görüşüb."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bununla bağlı danışıqlar səhiyyə naziri Teymur Musayevin rəhbərlik etdiyi nümayəndə heyətinin Latviyaya səfəri çərçvəsində baş tutub."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Səfərin Azərbaycan və Latviya arasında tibb elmi, klinik təcrübə və səhiyyə xidmətləri sahəsində əməkdaşlığın genişləndirilməsi baxımından mühüm rol oynayacağı vurğulanıb."
+        ]
+      },
+      {
+        "name": "Latviya",
+        "country": "Latviya",
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bununla bağlı danışıqlar səhiyyə naziri Teymur Musayevin rəhbərlik etdiyi nümayəndə heyətinin Latviyaya səfəri çərçvəsində baş tutub."
+        ]
+      },
+      {
+        "name": "Riqa",
+        "country": "Latviya",
+        "evidence_sentences": [
+          "Azərbaycan nümayəndə heyəti Riqa Beynəlxalq İqtisadiyyat və Biznes İdarəçiliyi Məktəbinin (RISEBA) rəhbərliyi ilə görüşüb.",
+          "Riqa Stradinş Universitetinin Tibb Təhsil Texnologiyaları Mərkəzi, Latviya Universitetinin Tibb və Həyat Elmləri fakültəsi, eləcə də Uşaq Klinik Universitet Xəstəxanasında görüşlər keçirilib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "rəsmi_səfər",
+      "description": "Səhiyyə naziri Teymur Musayevin rəhbərlik etdiyi Azərbaycan nümayəndə heyətinin Latviyaya səfəri və səhiyyə sahəsində əməkdaşlıq imkanlarının müzakirəsi",
+      "date": null,
+      "location": "Latviya",
+      "participants_persons": [
+        "Teymur Musayev"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan və Latviya arasında tibbi təhsilin modernləşdirilməsi, simulyasiya mərkəzlərində birgə təlimlər, pediatriya sahəsində elmi və klinik əməkdaşlıq imkanları müzakirə olunub.",
+        "1news.azxəbər verir ki, bununla bağlı danışıqlar səhiyyə naziri Teymur Musayevin rəhbərlik etdiyi nümayəndə heyətinin Latviyaya səfəri çərçvəsində baş tutub."
+      ]
+    },
+    {
+      "event_type": "görüş",
+      "description": "Azərbaycan nümayəndə heyətinin Riqa Beynəlxalq İqtisadiyyat və Biznes İdarəçiliyi Məktəbinin (RISEBA) rəhbərliyi ilə görüşü",
+      "date": null,
+      "location": "Riqa",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Riqa Beynəlxalq İqtisadiyyat və Biznes İdarəçiliyi Məktəbi (RISEBA)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan nümayəndə heyəti Riqa Beynəlxalq İqtisadiyyat və Biznes İdarəçiliyi Məktəbinin (RISEBA) rəhbərliyi ilə görüşüb."
+      ]
+    },
+    {
+      "event_type": "rəsmi_səfər",
+      "description": "Azərbaycan nümayəndə heyətinin Riqa Şərq Universiteti Xəstəxanasının Təcili yardım və pasiyent qəbulu klinikasına və Travmatologiya və Ortopediya Xəstəxanasına baş çəkməsi və təcrübə mübadiləsi imkanlarının müzakirəsi",
+      "date": null,
+      "location": "Riqa",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Riqa Şərq Universiteti Xəstəxanası",
+        "Travmatologiya və Ortopediya Xəstəxanası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Riqa Şərq Universitetii Xəstəxanasının Təcili yardım və pasiyent qəbulu klinikası, eləcə də Travmatologiya və Ortopediya Xəstəxanasına da baş çəkilib.",
+        "Xəstəxanaların infrastrukturu, innovativ tibbi texnologiyaların tətbiqi və travmatologiya, ortopediya, təcili yardım xidmətləri üzrə təcrübə mübadiləsi imkanları müzakirə edilib."
+      ]
+    },
+    {
+      "event_type": "tanışlıq_səfəri",
+      "description": "Azərbaycan nümayəndə heyətinin Latviyanın \"Grindeks\" əczaçılıq şirkətinin fəaliyyəti ilə tanış olması və farmasevtik sahədə əməkdaşlıq perspektivlərinin qiymətləndirilməsi",
+      "date": null,
+      "location": "Latviya",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Grindeks"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Həmçinin Latviyanın \"Grindeks\" aparıcı əczaçılıq şirkətinin fəaliyyəti ilə tanışlıq baş tutub.",
+        "Farmasevtik istehsal prosesi, keyfiyyətə nəzarət, dərman təhlükəsizliyi və yeni preparatların hazırlanması sahəsində əməkdaşlıq perspektivləri qiymətləndirilib."
+      ]
+    },
+    {
+      "event_type": "görüş",
+      "description": "Riqa Stradinş Universitetinin Tibb Təhsil Texnologiyaları Mərkəzi, Latviya Universitetinin Tibb və Həyat Elmləri fakültəsi və Uşaq Klinik Universitet Xəstəxanasında tibbi təhsilin modernləşdirilməsi və pediatriya üzrə əməkdaşlıq mövzusunda görüşlər",
+      "date": null,
+      "location": "Riqa",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Riqa Stradinş Universitetinin Tibb Təhsil Texnologiyaları Mərkəzi",
+        "Latviya Universitetinin Tibb və Həyat Elmləri fakültəsi",
+        "Uşaq Klinik Universitet Xəstəxanası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Riqa Stradinş Universitetinin Tibb Təhsil Texnologiyaları Mərkəzi, Latviya Universitetinin Tibb və Həyat Elmləri fakültəsi, eləcə də Uşaq Klinik Universitet Xəstəxanasında görüşlər keçirilib.",
+        "Tibbi təhsilin modernləşdirilməsi, simulyasiya mərkəzlərində birgə təlimlər, pediatriya sahəsində elmi və klinik əməkdaşlıq barədə fikir mübadiləsi aparılıb."
+      ]
+    },
+    {
+      "event_type": "görüş",
+      "description": "Azərbaycan nümayəndə heyətinin E. Qulbis laboratoriyasında Latviya Tibb İşəgötürənləri Assosiasiyasının (VADDA) rəhbərliyi ilə laborator xidmətlər və diaqnostika üzrə əməkdaşlıq mövzusunda görüşü",
+      "date": null,
+      "location": "Latviya",
+      "participants_persons": [],
+      "participants_organizations": [
+        "E. Qulbis laboratoriyası",
+        "Latviya Tibb İşəgötürənləri Assosiasiyası (VADDA)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Nümayəndə heyəti E. Qulbis laboratoriyasında Latviya Tibb İşəgötürənləri Assosiasiyasının (VADDA) rəhbərliyi ilə görüşüb.",
+        "Görüşdə laborator xidmətlərin təşkili, diaqnostik imkanların genişləndirilməsi və müasir laborator standartların tətbiqi üzrə əməkdaşlıq məsələləri müzakirə olunub."
+      ]
+    },
+    {
+      "event_type": "əməkdaşlıq",
+      "description": "Azərbaycan və Latviya arasında tibb elmi, klinik təcrübə və səhiyyə xidmətləri sahəsində əməkdaşlığın genişləndirilməsi perspektivlərinin vurğulanması",
+      "date": null,
+      "location": "Azərbaycan və Latviya",
+      "participants_persons": [],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Səfərin Azərbaycan və Latviya arasında tibb elmi, klinik təcrübə və səhiyyə xidmətləri sahəsində əməkdaşlığın genişləndirilməsi baxımından mühüm rol oynayacağı vurğulanıb."
+      ]
+    }
+  ],
+  "risks": []
+}

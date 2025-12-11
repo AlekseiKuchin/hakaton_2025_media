@@ -1,0 +1,64 @@
+{
+  "article_id": 95,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251209010949406-Sabah-hava-nece-olacaq-PROQNOZ",
+  "title": "Sabah hava necə olacaq? - PROQNOZ",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Milli Hidrometeorologiya Xidməti",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Hidrometeorologiya Xidmətindən1news.az-a verilən məlumata görə, mülayim şimal-şərq küləyi əsəcək."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakıda və Abşeron yarımadasında dekabrın 10-da arabir leysan xarakterli yağış yağacağı, bəzi yerlərdə intensivləşəcəyi gözlənilir."
+        ]
+      },
+      {
+        "name": "Abşeron yarımadası",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakıda və Abşeron yarımadasında dekabrın 10-da arabir leysan xarakterli yağış yağacağı, bəzi yerlərdə intensivləşəcəyi gözlənilir."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanın rayonlarında bəzi yerlərdə arabir yağıntılı olacağı, dağlıq ərazilərdə qar yağacağı gözlənilir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "hava proqnozu",
+      "description": "Dekabrın 10-da Bakıda, Abşeron yarımadasında və Azərbaycanın rayonlarında yağış, dağlıq ərazilərdə qar yağacağı, külək əsəcəyi gözlənilir.",
+      "date": "10 dekabr",
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milli Hidrometeorologiya Xidməti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bakıda və Abşeron yarımadasında dekabrın 10-da arabir leysan xarakterli yağış yağacağı, bəzi yerlərdə intensivləşəcəyi gözlənilir.",
+        "Azərbaycanın rayonlarında bəzi yerlərdə arabir yağıntılı olacağı, dağlıq ərazilərdə qar yağacağı gözlənilir.",
+        "Milli Hidrometeorologiya Xidmətindən1news.az-a verilən məlumata görə, mülayim şimal-şərq küləyi əsəcək."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,168 @@
+{
+  "article_id": 111,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251206115005325-Qax-sakini-silahdan-achilan-ateshden-xesaret-alib",
+  "title": "Qax sakini silahdan açılan atəşdən xəsarət alıb",
+  "entities": {
+    "persons": [
+      {
+        "name": "Rasim Məmmədov",
+        "position": null,
+        "role_in_story": "Qax rayon sakini, ov tüfəngi ilə ehtiyatsız davranması nəticəsində xəsarət alan şəxs",
+        "risk_types": [
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "DİN-in Mətbuat Xidmətinin regional qrupundan 1news.az-a bildirilib ki, 46 yaşlı Rasim Məmmədov Baydarlı kəndi ərazisində qoyun otararkən ov tüfəngi ilə ehtiyatsız davranması nəticəsində açılmış atəşdən xəsarət alıb.",
+          "R.Məmmədovdan müvafiq sənədləri olan ov tüfəngi götürülüb.",
+          "Faktla bağlı ərazi üzrə polis orqanında istintaq araşdırmaları aparılır."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "DİN",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "DİN-in Mətbuat Xidmətinin regional qrupundan 1news.az-a bildirilib ki, 46 yaşlı Rasim Məmmədov Baydarlı kəndi ərazisində qoyun otararkən ov tüfəngi ilə ehtiyatsız davranması nəticəsində açılmış atəşdən xəsarət alıb."
+        ]
+      },
+      {
+        "name": "DİN-in Mətbuat Xidmətinin regional qrupu",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "DİN-in Mətbuat Xidmətinin regional qrupundan 1news.az-a bildirilib ki, 46 yaşlı Rasim Məmmədov Baydarlı kəndi ərazisində qoyun otararkən ov tüfəngi ilə ehtiyatsız davranması nəticəsində açılmış atəşdən xəsarət alıb."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "DİN-in Mətbuat Xidmətinin regional qrupundan 1news.az-a bildirilib ki, 46 yaşlı Rasim Məmmədov Baydarlı kəndi ərazisində qoyun otararkən ov tüfəngi ilə ehtiyatsız davranması nəticəsində açılmış atəşdən xəsarət alıb."
+        ]
+      },
+      {
+        "name": "polis orqanı",
+        "org_type": "hüquq-mühafizə orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Faktla bağlı ərazi üzrə polis orqanında istintaq araşdırmaları aparılır."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Qax rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Qax rayon sakini silahdan açılmış atəşdən xəsarət alıb."
+        ]
+      },
+      {
+        "name": "Baydarlı kəndi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "46 yaşlı Rasim Məmmədov Baydarlı kəndi ərazisində qoyun otararkən ov tüfəngi ilə ehtiyatsız davranması nəticəsində açılmış atəşdən xəsarət alıb."
+        ]
+      },
+      {
+        "name": "xəstəxana",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "O, xəstəxanaya yerləşdirilib, vəziyyəti qənaətbəxşdir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "hadisə",
+      "description": "Qax rayon sakini Rasim Məmmədov Baydarlı kəndi ərazisində qoyun otararkən ov tüfəngi ilə ehtiyatsız davranması nəticəsində silahdan açılan atəşdən xəsarət alıb.",
+      "date": null,
+      "location": "Baydarlı kəndi, Qax rayonu",
+      "participants_persons": [
+        "Rasim Məmmədov"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Qax rayon sakini silahdan açılmış atəşdən xəsarət alıb.",
+        "DİN-in Mətbuat Xidmətinin regional qrupundan 1news.az-a bildirilib ki, 46 yaşlı Rasim Məmmədov Baydarlı kəndi ərazisində qoyun otararkən ov tüfəngi ilə ehtiyatsız davranması nəticəsində açılmış atəşdən xəsarət alıb."
+      ]
+    },
+    {
+      "event_type": "hospitalizasiya",
+      "description": "Xəsarət alan Rasim Məmmədov xəstəxanaya yerləşdirilib və vəziyyəti qənaətbəxş qiymətləndirilib.",
+      "date": null,
+      "location": "xəstəxana",
+      "participants_persons": [
+        "Rasim Məmmədov"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "O, xəstəxanaya yerləşdirilib, vəziyyəti qənaətbəxşdir."
+      ]
+    },
+    {
+      "event_type": "silahın götürülməsi",
+      "description": "Rasim Məmmədovdan müvafiq sənədləri olan ov tüfəngi hüquq-mühafizə orqanları tərəfindən götürülüb.",
+      "date": null,
+      "location": "Qax rayonu",
+      "participants_persons": [
+        "Rasim Məmmədov"
+      ],
+      "participants_organizations": [
+        "polis orqanı"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "R.Məmmədovdan müvafiq sənədləri olan ov tüfəngi götürülüb."
+      ]
+    },
+    {
+      "event_type": "istintaq araşdırması",
+      "description": "Silahdan açılan atəş nəticəsində xəsarət alma faktı üzrə ərazi üzrə polis orqanında istintaq araşdırmaları aparılır.",
+      "date": null,
+      "location": "Qax rayonu",
+      "participants_persons": [],
+      "participants_organizations": [
+        "polis orqanı"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Faktla bağlı ərazi üzrə polis orqanında istintaq araşdırmaları aparılır."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Silahdan açılan atəş nəticəsində xəsarət alma faktı ilə bağlı ərazi üzrə polis orqanında istintaq araşdırmaları aparılır.",
+      "persons_involved": [
+        "Rasim Məmmədov"
+      ],
+      "organizations_involved": [
+        "polis orqanı",
+        "DİN"
+      ],
+      "events_related": [
+        "Silahdan açılan atəş nəticəsində xəsarət alma faktı üzrə ərazi üzrə polis orqanında istintaq araşdırmaları aparılır."
+      ],
+      "evidence_sentences": [
+        "Faktla bağlı ərazi üzrə polis orqanında istintaq araşdırmaları aparılır."
+      ]
+    }
+  ]
+}

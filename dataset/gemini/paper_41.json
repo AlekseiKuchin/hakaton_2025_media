@@ -1,0 +1,49 @@
+{
+  "article_id": 41,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251211100142803-BDYPI-Elverishsiz-hava-sheraiti-yollarda-qeza-riskini-artirir",
+  "title": "BDYPİ: Əlverişsiz hava şəraiti yollarda qəza riskini artırır",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Baş Dövlət Yol Polisi İdarəsi (BDYPİ)",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu barədə 1news.az-a Baş Dövlət Yol Polisi İdarəsinin (BDYPİ) mətbuat xidmətindən məlumat verilib."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "KİV",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu barədə 1news.az-a Baş Dövlət Yol Polisi İdarəsinin (BDYPİ) mətbuat xidmətindən məlumat verilib."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "Xəbərdarlıq",
+      "description": "BDYPİ əlverişsiz hava şəraiti ilə əlaqədar sürücülərə müraciət edərək onları yollarda daha ehtiyatlı olmağa çağırıb.",
+      "date": null,
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Baş Dövlət Yol Polisi İdarəsi (BDYPİ)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Odur ki, bir daha sürücülərə müraciət edir və onları əlverişsiz hava şəraitində daha məsuliyyətli davranmağa... çağırırıq."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,80 @@
+{
+  "article_id": 115,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251205020458393-Cloudflare-istifade-eden-bir-chox-veb-resurslarinda-muveqqeti-dayanma-bash-verib",
+  "title": "“Cloudflare” istifadə edən bir çox veb resurslarında müvəqqəti dayanma baş verib",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Cloudflare",
+        "org_type": "Texnologiya şirkəti",
+        "country": "Qlobal",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu gün \"Cloudflare\"in qlobal infrastrukturunda müşahidə olunan fasilələr nəticəsində ölkəmizdə \"Cloudflare\"xidmətindən istifadə edən bir çox veb resurslarında müvəqqəti dayanma baş verib.",
+          "Şirkət hücumları neytrallaşdırsa da, qlobal trafikdə yaranan dalğalanmalar bəzi lokal resursların əlçatanlığında qısamüddətli problemlərə səbəb olub."
+        ]
+      },
+      {
+        "name": "Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Elektron Təhlükəsizlik Xidməti (ETX)",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu barədə Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Elektron Təhlükəsizlik Xidməti (ETX) məlumat yayıb."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "Media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu barədə Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Elektron Təhlükəsizlik Xidməti (ETX) məlumat yayıb."
+        ]
+      },
+      {
+        "name": "Aisuru botnet",
+        "org_type": "Kiber cinayətkar qrup / Botnet",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bildirilir ki, dayanmalara səbəb kimi \"Cloudflar\"in son günlərdə \"Aisuru botnet\" tərəfindən həyata keçirilən rekord həcmli DDoS hücumlarını dəf etməsi ilə əlaqəli yük artımı göstərilir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bu gün \"Cloudflare\"in qlobal infrastrukturunda müşahidə olunan fasilələr nəticəsində ölkəmizdə \"Cloudflare\"xidmətindən istifadə edən bir çox veb resurslarında müvəqqəti dayanma baş verib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Xidmət dayanması və DDoS hücumu",
+      "description": "\"Aisuru botnet\" tərəfindən \"Cloudflare\"ə qarşı rekord həcmli DDoS hücumları səbəbindən qlobal infrastrukturda yaranan yüklənmə nəticəsində Azərbaycanda \"Cloudflare\" xidmətindən istifadə edən bir çox veb resurslarında müvəqqəti dayanma baş verib. Xidmətlər sonradan tam bərpa edilib.",
+      "date": "Bu gün",
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Cloudflare",
+        "Aisuru botnet",
+        "Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Elektron Təhlükəsizlik Xidməti (ETX)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bu gün \"Cloudflare\"in qlobal infrastrukturunda müşahidə olunan fasilələr nəticəsində ölkəmizdə \"Cloudflare\"xidmətindən istifadə edən bir çox veb resurslarında müvəqqəti dayanma baş verib.",
+        "Bildirilir ki, dayanmalara səbəb kimi \"Cloudflar\"in son günlərdə \"Aisuru botnet\" tərəfindən həyata keçirilən rekord həcmli DDoS hücumlarını dəf etməsi ilə əlaqəli yük artımı göstərilir.",
+        "Hazırda xidmətlər tam bərpa edilib və sabit fəaliyyət göstərir."
+      ]
+    }
+  ],
+  "risks": []
+}

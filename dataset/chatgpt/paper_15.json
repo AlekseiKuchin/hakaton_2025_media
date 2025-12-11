@@ -1,0 +1,182 @@
+{
+  "article_id": 15,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/bakida-turkiye-azerbaycan-is-forumu-kecirilecek",
+  "title": "II Türkiyə-Azərbaycan İnvestisiya Forumunda 500-dən çox iştirakçı gözlənilir",
+  "entities": {
+    "persons": [
+      {
+        "name": "Salih Tüfekçi",
+        "position": "Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyinin (TÜİB) nümayəndəsi",
+        "role_in_story": "II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfransında Türkiyə-Azərbaycan İş Forumunun keçiriləcəyi barədə məlumat verən nümayəndə",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyinin (TÜİB) nümayəndəsi Salih Tüfekçi Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib.",
+          "\"Bu forum Türkiyə-Azərbaycan iş əlaqələrində mühüm mərhələlərdən biri, iş dünyasına dəyərli töhfələrdəndir."
+        ]
+      },
+      {
+        "name": "Tural Hacılı",
+        "position": "İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini",
+        "role_in_story": "II Azərbaycan-Türkiyə İnvestisiya Forumunda gözlənilən iştirakçılar və panel sessiyalar barədə məlumat verən rəsmi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Tədbirdə çıxış edən İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı isə deyib ki, I Azərbaycan-Türkiyə İnvestisiya Forumunda600-dən çox iştirakçı olub, çox faydalı müzakirələr aparılıb.",
+          "\"Bu il də biz yüksək səviyyəli hökumət və biznes nümayəndələri daxil olmaqla 500-dən çox iştirakçı gözləyirik."
+        ]
+      },
+      {
+        "name": "Cevdet Yılmaz",
+        "position": "Türkiyənin vitse-prezidenti",
+        "role_in_story": "Türkiyə-Azərbaycan İş Forumunda iştirak edəcəyi gözlənilən yüksək vəzifəli şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "O cümlədən, Türkiyənin vitse-prezidenti Cevdet Yılmaz, Azərbaycanın Baş naziri Əli Əsədov da forumda iştirak edəcək\", - deyə o qeyd edib."
+        ]
+      },
+      {
+        "name": "Əli Əsədov",
+        "position": "Azərbaycanın Baş naziri",
+        "role_in_story": "Türkiyə-Azərbaycan İş Forumunda iştirak edəcəyi gözlənilən yüksək vəzifəli şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "O cümlədən, Türkiyənin vitse-prezidenti Cevdet Yılmaz, Azərbaycanın Baş naziri Əli Əsədov da forumda iştirak edəcək\", - deyə o qeyd edib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyi (TÜİB)",
+        "org_type": "ictimai birlik",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyinin (TÜİB) nümayəndəsi Salih Tüfekçi Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      },
+      {
+        "name": "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO)",
+        "org_type": "agentlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Tədbirdə çıxış edən İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı isə deyib ki, I Azərbaycan-Türkiyə İnvestisiya Forumunda600-dən çox iştirakçı olub, çox faydalı müzakirələr aparılıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dekabrın 23-də Bakıda - Heydər Əliyev Mərkəzində Türkiyə-Azərbaycan İş Forumu keçiriləcək.",
+          "xəbər verir ki, bunu Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyinin (TÜİB) nümayəndəsi Salih Tüfekçi Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      },
+      {
+        "name": "Heydər Əliyev Mərkəzi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dekabrın 23-də Bakıda - Heydər Əliyev Mərkəzində Türkiyə-Azərbaycan İş Forumu keçiriləcək.",
+          "Heydər Əliyev Mərkəzində yenə iki dövlətin yüksək səviyyəli rəhbərlərinin, nazirlərinin və böyük iş adamlarının qatılacağı bir forum təşkil olunacaq."
+        ]
+      },
+      {
+        "name": "Türkiyə",
+        "country": null,
+        "evidence_sentences": [
+          "Dekabrın 23-də Bakıda - Heydər Əliyev Mərkəzində Türkiyə-Azərbaycan İş Forumu keçiriləcək.",
+          "\"Bu forum Türkiyə-Azərbaycan iş əlaqələrində mühüm mərhələlərdən biri, iş dünyasına dəyərli töhfələrdəndir.",
+          "O cümlədən, Türkiyənin vitse-prezidenti Cevdet Yılmaz, Azərbaycanın Baş naziri Əli Əsədov da forumda iştirak edəcək\", - deyə o qeyd edib."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": null,
+        "evidence_sentences": [
+          "Dekabrın 23-də Bakıda - Heydər Əliyev Mərkəzində Türkiyə-Azərbaycan İş Forumu keçiriləcək.",
+          "O cümlədən, Türkiyənin vitse-prezidenti Cevdet Yılmaz, Azərbaycanın Baş naziri Əli Əsədov da forumda iştirak edəcək\", - deyə o qeyd edib.",
+          "Tədbirdə çıxış edən İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı isə deyib ki, I Azərbaycan-Türkiyə İnvestisiya Forumunda600-dən çox iştirakçı olub, çox faydalı müzakirələr aparılıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "biznes_forumu",
+      "description": "Dekabrın 23-də Bakıda Heydər Əliyev Mərkəzində Türkiyə-Azərbaycan İş Forumunun keçirilməsi planlaşdırılır.",
+      "date": "Dekabrın 23-də",
+      "location": "Heydər Əliyev Mərkəzi, Bakı",
+      "participants_persons": [
+        "Cevdet Yılmaz",
+        "Əli Əsədov"
+      ],
+      "participants_organizations": [
+        "Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyi (TÜİB)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dekabrın 23-də Bakıda - Heydər Əliyev Mərkəzində Türkiyə-Azərbaycan İş Forumu keçiriləcək.",
+        "\"Bu forum Türkiyə-Azərbaycan iş əlaqələrində mühüm mərhələlərdən biri, iş dünyasına dəyərli töhfələrdəndir.",
+        "Heydər Əliyev Mərkəzində yenə iki dövlətin yüksək səviyyəli rəhbərlərinin, nazirlərinin və böyük iş adamlarının qatılacağı bir forum təşkil olunacaq.",
+        "O cümlədən, Türkiyənin vitse-prezidenti Cevdet Yılmaz, Azərbaycanın Baş naziri Əli Əsədov da forumda iştirak edəcək\", - deyə o qeyd edib."
+      ]
+    },
+    {
+      "event_type": "mətbuat_konfransı",
+      "description": "Bakıda II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfransı keçirilib və burada TÜİB nümayəndəsi Salih Tüfekçi və AZPROMO rəsmisi Tural Hacılı çıxış ediblər.",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [
+        "Salih Tüfekçi",
+        "Tural Hacılı"
+      ],
+      "participants_organizations": [
+        "Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyi (TÜİB)",
+        "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "xəbər verir ki, bunu Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyinin (TÜİB) nümayəndəsi Salih Tüfekçi Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib.",
+        "Tədbirdə çıxış edən İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı isə deyib ki, I Azərbaycan-Türkiyə İnvestisiya Forumunda600-dən çox iştirakçı olub, çox faydalı müzakirələr aparılıb."
+      ]
+    },
+    {
+      "event_type": "investisiya_forumu",
+      "description": "Bu il keçiriləcək II Azərbaycan-Türkiyə İnvestisiya Forumunda 500-dən çox iştirakçının və altı panel sessiyasının olması gözlənilir.",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "Tural Hacılı"
+      ],
+      "participants_organizations": [
+        "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "\"Bu il də biz yüksək səviyyəli hökumət və biznes nümayəndələri daxil olmaqla 500-dən çox iştirakçı gözləyirik.",
+        "Altı panel sessiyamız olacaq.",
+        "Onlar müxtəlif sahələri - texnologiya, iqlim və şəhərsalmanı əhatə edəcək, həmin sahələrə investisiya cəlb olunması istiqamətində müzakirələrlə yadda qalacaq\", - deyə o qeyd edib."
+      ]
+    },
+    {
+      "event_type": "investisiya_forumu",
+      "description": "Keçmişdə keçirilən I Azərbaycan-Türkiyə İnvestisiya Forumunda 600-dən çox iştirakçı olub və çox faydalı müzakirələr aparılıb.",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "Tural Hacılı"
+      ],
+      "participants_organizations": [
+        "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Tədbirdə çıxış edən İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı isə deyib ki, I Azərbaycan-Türkiyə İnvestisiya Forumunda600-dən çox iştirakçı olub, çox faydalı müzakirələr aparılıb."
+      ]
+    }
+  ],
+  "risks": []
+}

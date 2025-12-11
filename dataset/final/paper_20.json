@@ -1,0 +1,100 @@
+{
+  "article_id": 20,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128559.html",
+  "title": "Prezident İlham Əliyev Keniya Prezidenti Uillyam Samoei Rutonu təbrik edib",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Prezidenti",
+        "role_in_story": "Keniya Prezidentinə təbrik məktubu ünvanlayan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyev Keniya Prezidenti Uillyam Samoei Rutoya təbrik məktubu ünvanlayıb."
+        ]
+      },
+      {
+        "name": "Uillyam Samoei Ruto",
+        "position": "Keniya Prezidenti",
+        "role_in_story": "Təbrik məktubunun ünvanlandığı şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyev Keniya Prezidenti Uillyam Samoei Rutoya təbrik məktubu ünvanlayıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Keniya Respublikası",
+        "org_type": "dövlət",
+        "country": "Keniya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Keniya Respublikasının milli bayramı – Müstəqillik Günü münasibətilə Sizi və Sizin simanızda bütün xalqınızı öz adımdan və Azərbaycan xalqı adından ürəkdən təbrik edir"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Keniya",
+        "country": "Keniya",
+        "evidence_sentences": [
+          "Azərbaycan-Keniya münasibətlərinin hazırkı inkişaf səviyyəsi məmnunluq doğurur."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycan-Keniya münasibətlərinin hazırkı inkişaf səviyyəsi məmnunluq doğurur."
+        ]
+      },
+      {
+        "name": "Nyu-York",
+        "country": "ABŞ",
+        "evidence_sentences": [
+          "Sentyabr ayında Nyu-Yorkda Sizinlə səmimiyyət və qarşılıqlı etimad şəraitində keçən görüşümüzü ən xoş təəssüratlarla xatırlayıram."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "təbrik məktubu",
+      "description": "Azərbaycan Prezidenti İlham Əliyev Keniya Prezidenti Uillyam Samoei Rutoya Keniya Respublikasının Müstəqillik Günü münasibətilə təbrik məktubu ünvanlayıb",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "İlham Əliyev",
+        "Uillyam Samoei Ruto"
+      ],
+      "participants_organizations": [
+        "Keniya Respublikası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Prezident İlham Əliyev Keniya Prezidenti Uillyam Samoei Rutoya təbrik məktubu ünvanlayıb.",
+        "Keniya Respublikasının milli bayramı – Müstəqillik Günü münasibətilə Sizi və Sizin simanızda bütün xalqınızı öz adımdan və Azərbaycan xalqı adından ürəkdən təbrik edir"
+      ]
+    },
+    {
+      "event_type": "rəsmi görüş",
+      "description": "İlham Əliyev və Uillyam Samoei Ruto arasında Nyu-Yorkda görüş",
+      "date": "sentyabr",
+      "location": "Nyu-York",
+      "participants_persons": [
+        "İlham Əliyev",
+        "Uillyam Samoei Ruto"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Sentyabr ayında Nyu-Yorkda Sizinlə səmimiyyət və qarşılıqlı etimad şəraitində keçən görüşümüzü ən xoş təəssüratlarla xatırlayıram."
+      ]
+    }
+  ],
+  "risks": []
+}

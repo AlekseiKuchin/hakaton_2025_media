@@ -1,0 +1,143 @@
+{
+  "article_id": 107,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208105121169-Icbari-tibbi-sigorta-cherchivesinde-en-chox-icra-olunan-emeliyyatlar-achiqlanib",
+  "title": "İcbari tibbi sığorta çərçivəsində ən çox icra olunan əməliyyatlar açıqlanıb",
+  "entities": {
+    "persons": [
+      {
+        "name": "Aynurə Əhmədova",
+        "position": "İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin Marketinq və ictimaiyyətlə əlaqələr departamentinin rəhbəri",
+        "role_in_story": "İcbari tibbi sığorta hesabına 2025-ci ilin ilk 11 ayında dövlət tibb müəssisələrində icra olunan əməliyyatların statistikasını təlimdə ictimaiyyətə açıqlayan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bunuİcbari Tibbi Sığorta üzrə Dövlət Agentliyinin Marketinq və ictimaiyyətlə əlaqələr departamentinin rəhbəri Aynurə Əhmədova bu gün TƏBİB və Agentlik tərəfindən keçirilən “İctimaiyyətlə əlaqələr və media nümayəndələri üçün təlim”də icbari tibbi sığorta hesabına icra olunan əməliyyatlardan danışıb.",
+          "“Əməliyyatların aparıldığı aparıcı tibb müəssisələri arasında Sabunçu Tibb Mərkəzi, Sumqayıt Tibb Mərkəzi, Yeni Klinika, Mərkəzi Neftçilər Xəstəxanası və Gəncə Şəhər Birləşmiş Xəstəxanası yer alır” – deyə A.Əhmədova əlavə edib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "İcbari Tibbi Sığorta üzrə Dövlət Agentliyi",
+        "org_type": "dövlət agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bunuİcbari Tibbi Sığorta üzrə Dövlət Agentliyinin Marketinq və ictimaiyyətlə əlaqələr departamentinin rəhbəri Aynurə Əhmədova bu gün TƏBİB və Agentlik tərəfindən keçirilən “İctimaiyyətlə əlaqələr və media nümayəndələri üçün təlim”də icbari tibbi sığorta hesabına icra olunan əməliyyatlardan danışıb."
+        ]
+      },
+      {
+        "name": "TƏBİB",
+        "org_type": "dövlət tibb idarəetmə qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bunuİcbari Tibbi Sığorta üzrə Dövlət Agentliyinin Marketinq və ictimaiyyətlə əlaqələr departamentinin rəhbəri Aynurə Əhmədova bu gün TƏBİB və Agentlik tərəfindən keçirilən “İctimaiyyətlə əlaqələr və media nümayəndələri üçün təlim”də icbari tibbi sığorta hesabına icra olunan əməliyyatlardan danışıb."
+        ]
+      },
+      {
+        "name": "Sabunçu Tibb Mərkəzi",
+        "org_type": "tibb mərkəzi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Əməliyyatların aparıldığı aparıcı tibb müəssisələri arasında Sabunçu Tibb Mərkəzi, Sumqayıt Tibb Mərkəzi, Yeni Klinika, Mərkəzi Neftçilər Xəstəxanası və Gəncə Şəhər Birləşmiş Xəstəxanası yer alır” – deyə A.Əhmədova əlavə edib."
+        ]
+      },
+      {
+        "name": "Sumqayıt Tibb Mərkəzi",
+        "org_type": "tibb mərkəzi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Əməliyyatların aparıldığı aparıcı tibb müəssisələri arasında Sabunçu Tibb Mərkəzi, Sumqayıt Tibb Mərkəzi, Yeni Klinika, Mərkəzi Neftçilər Xəstəxanası və Gəncə Şəhər Birləşmiş Xəstəxanası yer alır” – deyə A.Əhmədova əlavə edib."
+        ]
+      },
+      {
+        "name": "Yeni Klinika",
+        "org_type": "klinika",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Əməliyyatların aparıldığı aparıcı tibb müəssisələri arasında Sabunçu Tibb Mərkəzi, Sumqayıt Tibb Mərkəzi, Yeni Klinika, Mərkəzi Neftçilər Xəstəxanası və Gəncə Şəhər Birləşmiş Xəstəxanası yer alır” – deyə A.Əhmədova əlavə edib."
+        ]
+      },
+      {
+        "name": "Mərkəzi Neftçilər Xəstəxanası",
+        "org_type": "xəstəxana",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Əməliyyatların aparıldığı aparıcı tibb müəssisələri arasında Sabunçu Tibb Mərkəzi, Sumqayıt Tibb Mərkəzi, Yeni Klinika, Mərkəzi Neftçilər Xəstəxanası və Gəncə Şəhər Birləşmiş Xəstəxanası yer alır” – deyə A.Əhmədova əlavə edib."
+        ]
+      },
+      {
+        "name": "Gəncə Şəhər Birləşmiş Xəstəxanası",
+        "org_type": "xəstəxana",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Əməliyyatların aparıldığı aparıcı tibb müəssisələri arasında Sabunçu Tibb Mərkəzi, Sumqayıt Tibb Mərkəzi, Yeni Klinika, Mərkəzi Neftçilər Xəstəxanası və Gəncə Şəhər Birləşmiş Xəstəxanası yer alır” – deyə A.Əhmədova əlavə edib."
+        ]
+      },
+      {
+        "name": "Dövlət tibb müəssisələri",
+        "org_type": "dövlət tibb müəssisələri qrupu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“2025-ci ilin ilk 11 ayında dövlət tibb müəssisələrində 347 mindən çox əməliyyat və prosedur icra olunub”.",
+          "Onun sözlərinə görə, Dövlət tibb müəssisələrində ən çox icra olunan əməliyyatlar əsasən uroloji, təbii doğuş və qeysəriyyə kəsiyi əməliyyatları olub."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Sabunçu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "“Əməliyyatların aparıldığı aparıcı tibb müəssisələri arasında Sabunçu Tibb Mərkəzi, Sumqayıt Tibb Mərkəzi, Yeni Klinika, Mərkəzi Neftçilər Xəstəxanası və Gəncə Şəhər Birləşmiş Xəstəxanası yer alır” – deyə A.Əhmədova əlavə edib."
+        ]
+      },
+      {
+        "name": "Sumqayıt",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "“Əməliyyatların aparıldığı aparıcı tibb müəssisələri arasında Sabunçu Tibb Mərkəzi, Sumqayıt Tibb Mərkəzi, Yeni Klinika, Mərkəzi Neftçilər Xəstəxanası və Gəncə Şəhər Birləşmiş Xəstəxanası yer alır” – deyə A.Əhmədova əlavə edib."
+        ]
+      },
+      {
+        "name": "Gəncə",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "“Əməliyyatların aparıldığı aparıcı tibb müəssisələri arasında Sabunçu Tibb Mərkəzi, Sumqayıt Tibb Mərkəzi, Yeni Klinika, Mərkəzi Neftçilər Xəstəxanası və Gəncə Şəhər Birləşmiş Xəstəxanası yer alır” – deyə A.Əhmədova əlavə edib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "təlim və məlumatlandırma tədbiri",
+      "description": "Aynurə Əhmədova TƏBİB və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi tərəfindən keçirilən “İctimaiyyətlə əlaqələr və media nümayəndələri üçün təlim”də 2025-ci ilin ilk 11 ayında dövlət tibb müəssisələrində icra olunan əməliyyatların statistikasını və ən çox aparılan əməliyyat növlərini açıqlayıb.",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "Aynurə Əhmədova"
+      ],
+      "participants_organizations": [
+        "İcbari Tibbi Sığorta üzrə Dövlət Agentliyi",
+        "TƏBİB"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "“2025-ci ilin ilk 11 ayında dövlət tibb müəssisələrində 347 mindən çox əməliyyat və prosedur icra olunub”.",
+        "1news.azxəbər verir ki, bunuİcbari Tibbi Sığorta üzrə Dövlət Agentliyinin Marketinq və ictimaiyyətlə əlaqələr departamentinin rəhbəri Aynurə Əhmədova bu gün TƏBİB və Agentlik tərəfindən keçirilən “İctimaiyyətlə əlaqələr və media nümayəndələri üçün təlim”də icbari tibbi sığorta hesabına icra olunan əməliyyatlardan danışıb.",
+        "Onun sözlərinə görə, Dövlət tibb müəssisələrində ən çox icra olunan əməliyyatlar əsasən uroloji, təbii doğuş və qeysəriyyə kəsiyi əməliyyatları olub.",
+        "“Əməliyyatların aparıldığı aparıcı tibb müəssisələri arasında Sabunçu Tibb Mərkəzi, Sumqayıt Tibb Mərkəzi, Yeni Klinika, Mərkəzi Neftçilər Xəstəxanası və Gəncə Şəhər Birləşmiş Xəstəxanası yer alır” – deyə A.Əhmədova əlavə edib."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,116 @@
+{
+  "article_id": 12,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/tuib-qarabag-ve-serqi-zengezurda-yeni-investisiya-layiheleri-muzakire-edilir",
+  "title": "TÜİB: Qarabağ və Şərqi Zəngəzurda yeni investisiya layihələri müzakirə edilir",
+  "entities": {
+    "persons": [
+      {
+        "name": "Hüseyn Büyükfırat",
+        "position": "Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyinin (TÜİB) İdarə Heyətinin sədri",
+        "role_in_story": "Qarabağ və Şərqi Zəngəzurda yeni investisiya layihələri barədə məlumat verən şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyinin (TÜİB) İdarə Heyətinin sədri Hüseyn Büyükfırat Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib.",
+          "Onun sözlərinə görə, bu məsələlərlə bağlı danışıqlar gedir: \"Azərbaycandakı imkanlar, tətbiq edilən güzəştlər, xüsusilə yeni yolların açılması, Orta Dəhlizin və İpək Yolunun canlanması yeni üstünlüklər yaradır\", - deyə o qeyd edib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyi (TÜİB)",
+        "org_type": "ictimai birlik, biznes assosiasiyası",
+        "country": "Azərbaycan, Türkiyə",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyinin (TÜİB) İdarə Heyətinin sədri Hüseyn Büyükfırat Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      },
+      {
+        "name": "II Azərbaycan-Türkiyə İnvestisiya Forumu",
+        "org_type": "forum, biznes tədbiri",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyinin (TÜİB) İdarə Heyətinin sədri Hüseyn Büyükfırat Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Qarabağ",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Hazırda Qarabağ və Şərqi Zəngəzurda 5-10 min insanın işlə təmin olunacağı yeni investisiya layihələri müzakirə edilir."
+        ]
+      },
+      {
+        "name": "Şərqi Zəngəzur",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Hazırda Qarabağ və Şərqi Zəngəzurda 5-10 min insanın işlə təmin olunacağı yeni investisiya layihələri müzakirə edilir."
+        ]
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "xəbər verir ki, bunu Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyinin (TÜİB) İdarə Heyətinin sədri Hüseyn Büyükfırat Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      },
+      {
+        "name": "Orta Dəhliz",
+        "country": null,
+        "evidence_sentences": [
+          "Onun sözlərinə görə, bu məsələlərlə bağlı danışıqlar gedir: \"Azərbaycandakı imkanlar, tətbiq edilən güzəştlər, xüsusilə yeni yolların açılması, Orta Dəhlizin və İpək Yolunun canlanması yeni üstünlüklər yaradır\", - deyə o qeyd edib."
+        ]
+      },
+      {
+        "name": "İpək Yolu",
+        "country": null,
+        "evidence_sentences": [
+          "Onun sözlərinə görə, bu məsələlərlə bağlı danışıqlar gedir: \"Azərbaycandakı imkanlar, tətbiq edilən güzəştlər, xüsusilə yeni yolların açılması, Orta Dəhlizin və İpək Yolunun canlanması yeni üstünlüklər yaradır\", - deyə o qeyd edib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "investisiya_layihəsi_müzakirəsi",
+      "description": "Qarabağ və Şərqi Zəngəzurda 5-10 min insanın işlə təmin olunacağı yeni investisiya layihələri ilə bağlı müzakirələr aparılır.",
+      "date": null,
+      "location": "Qarabağ və Şərqi Zəngəzur",
+      "participants_persons": [
+        "Hüseyn Büyükfırat"
+      ],
+      "participants_organizations": [
+        "Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyi (TÜİB)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Hazırda Qarabağ və Şərqi Zəngəzurda 5-10 min insanın işlə təmin olunacağı yeni investisiya layihələri müzakirə edilir.",
+        "Onun sözlərinə görə, bu məsələlərlə bağlı danışıqlar gedir: \"Azərbaycandakı imkanlar, tətbiq edilən güzəştlər, xüsusilə yeni yolların açılması, Orta Dəhlizin və İpək Yolunun canlanması yeni üstünlüklər yaradır\", - deyə o qeyd edib."
+      ]
+    },
+    {
+      "event_type": "mətbuat_konfransı",
+      "description": "Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfransı zamanı Hüseyn Büyükfırat yeni investisiya layihələri barədə açıqlama verib.",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [
+        "Hüseyn Büyükfırat"
+      ],
+      "participants_organizations": [
+        "Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyi (TÜİB)",
+        "II Azərbaycan-Türkiyə İnvestisiya Forumu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "xəbər verir ki, bunu Türkiyə - Azərbaycan İş Adamları və Sənayeçiləri İctimai Birliyinin (TÜİB) İdarə Heyətinin sədri Hüseyn Büyükfırat Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+      ]
+    }
+  ],
+  "risks": []
+}

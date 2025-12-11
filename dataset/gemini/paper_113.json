@@ -1,0 +1,103 @@
+{
+  "article_id": 113,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251206111136708-Kartof-yukunde-gizledilen-kulli-miqdarda-dermanin-olkeye-getirilmesi-qarshisi-alinib",
+  "title": "Kartof yükündə gizlədilən külli miqdarda dərmanın ölkəyə gətirilməsi qarşısı alınıb",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Dövlət Gömrük Komitəsi",
+        "org_type": "Government",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dövlət Gömrük Komitəsinin Əməliyyat-İstintaq Baş İdarəsinin Hədəf Mərkəzi tərəfindən tətbiq olunan müasir risk analizləri... hesabına xüsusilə külli miqdarda dərman vasitələrinin qaçaqmalçılıq yolu ilə ölkə ərazisinə gətirilməsi cəhdinin qarşısı alınıb."
+        ]
+      },
+      {
+        "name": "Tovuz Gömrük İdarəsi",
+        "org_type": "Government",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürülüb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Türkiyə Respublikası",
+        "country": "Türkiyə",
+        "evidence_sentences": [
+          "Hədəf Mərkəzinin analitik platforması tərəfindən Türkiyə Respublikasından Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması... aşkar olunub"
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Hədəf Mərkəzinin analitik platforması tərəfindən Türkiyə Respublikasından Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması... aşkar olunub"
+        ]
+      },
+      {
+        "name": "“Qırmızı Körpü” gömrük postu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürülüb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Smuggling Interception",
+      "description": "Türkiyədən gələn kartof yükündə gizlədilmiş 22 min ədəd dərman preparatının qaçaqmalçılıq yolu ilə ölkəyə gətirilməsinin qarşısı alınıb.",
+      "date": null,
+      "location": "“Qırmızı Körpü” gömrük postu",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Gömrük Komitəsi",
+        "Tovuz Gömrük İdarəsi"
+      ],
+      "related_risk_types": [
+        "fraud",
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Mobil qrup tərəfindən həyata keçirilən gömrük nəzarəti tədbirləri zamanı “kartof” yükünün içərisində gizlədilən və qaçaqmalçılar tərəfindən nəqliyyat vasitəsindən boşaldılmağa cəhd göstərilən karton qutular saxlanılıb.",
+        "Karton qutulara keçirilən baxış zamanı, ümumilikdə 90 adda 22 min ədəd dərman preparatı aşkar edilib."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "fraud",
+      "description": "Yük məlumatlarında uyğunsuzluqlar və dərman vasitələrinin kartof yükü adı altında gizlədilərək qaçaqmalçılıq yolu ilə keçirilməsi.",
+      "persons_involved": [],
+      "organizations_involved": [],
+      "events_related": [
+        "Smuggling Interception"
+      ],
+      "evidence_sentences": [
+        "Türkiyə Respublikasından Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması, yük məlumatlarında uyğunsuzluqlar aşkar olunub",
+        "“kartof” yükünün içərisində gizlədilən və qaçaqmalçılar tərəfindən nəqliyyat vasitəsindən boşaldılmağa cəhd göstərilən karton qutular saxlanılıb."
+      ]
+    },
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Aşkar edilmiş qaçaqmalçılıq faktı ilə bağlı araşdırma aparılır.",
+      "persons_involved": [],
+      "organizations_involved": [],
+      "events_related": [
+        "Smuggling Interception"
+      ],
+      "evidence_sentences": [
+        "Faktla bağlı araşdırma aparılır.",
+        "bu əməlləri törədən şəxslər müvafiq məsuliyyətə cəlb ediləcəklər."
+      ]
+    }
+  ]
+}

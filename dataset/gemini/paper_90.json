@@ -1,0 +1,123 @@
+{
+  "article_id": 90,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251209025501737-XIN-AI-ile-Ermenistan-arasinda-imzalanan-sened-sulh-gundeliyine-ziddir",
+  "title": "XİN: Aİ ilə Ermənistan arasında imzalanan sənəd sülh gündəliyinə ziddir",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Azərbaycan Xarici İşlər Nazirliyi",
+        "org_type": "Government",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu barədə Azərbaycan Xarici İşlər Nazirliyinin Avropa İttifaqı və Ermənistan arasında imzalanmış “Avropa İttifaqı-Ermənistan Tərəfdaşlığı üçün Strateji Gündəlik” sənədinə dair şərhində qeyd olunub."
+        ]
+      },
+      {
+        "name": "Avropa İttifaqı",
+        "org_type": "International",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "2 dekabr 2025-ci il tarixində Brüssel şəhərində keçirilmiş Avropa İttifaqı (Aİ) və Ermənistan arasında Tərəfdaşlıq Şurasının VI iclasının nəticəsində imzalanmış “Avropa İttifaqı-Ermənistan Tərəfdaşlığı üçün Strateji Gündəlik” adlı sənəddə..."
+        ]
+      },
+      {
+        "name": "Beynəlxalq Ədalət Məhkəməsi",
+        "org_type": "International Court",
+        "country": null,
+        "risk_types": [
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Həmçinin sənədin regionda normallaşma proseslərinə Aİ-nin mümkün töhfələri bölməsində Beynəlxalq Ədalət Məhkəməsinin bütün müvafiq qərarlarının tam, dərhal və effektiv həyata keçirilməsinin dəstəklənməsi birmənalı olaraq, Ermənistan tərəfindən Azərbaycana qarşı irəli sürülmüş məlum iddiaları nəzərdə tutur."
+        ]
+      },
+      {
+        "name": "Aİ-nin Ermənistandakı Müşahidə Missiyası (EUMA)",
+        "org_type": "Mission",
+        "country": "Ermənistan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycana qarşı təbliğat vasitəsi kimi istifadə olunan Aİ-nin Ermənistandakı Müşahidə Missiyasının (EUMA) fəaliyyətinə xitam vermək əvəzinə, EUMA-nın mövcudluğunun qorunmasının və missiyanın tam operativliyinin təmin olunmasının prioritetləşdirilməsi digər narahatlıq mənbəyidir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Brüssel",
+        "country": "Belçika",
+        "evidence_sentences": [
+          "2 dekabr 2025-ci il tarixində Brüssel şəhərində keçirilmiş Avropa İttifaqı (Aİ) və Ermənistan arasında Tərəfdaşlıq Şurasının VI iclası..."
+        ]
+      },
+      {
+        "name": "Vaşinqton",
+        "country": "ABŞ",
+        "evidence_sentences": [
+          "Azərbaycan, ABŞ və Ermənistan liderlərinin iştirakı ilə Vaşinqtonda paraflanmış sülh sazişində bu iddiaların aradan qaldırılmasına dair müddəa nəzərə alındıqda..."
+        ]
+      },
+      {
+        "name": "Qarabağ",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanın hərbi əməliyyatlarından sonra köçkün düşmüş Qarabağ erməniləri ifadəsinin işlədilməsi..."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Agreement/Meeting",
+      "description": "Avropa İttifaqı və Ermənistan arasında Tərəfdaşlıq Şurasının VI iclası keçirilib və “Avropa İttifaqı-Ermənistan Tərəfdaşlığı üçün Strateji Gündəlik” sənədi imzalanıb.",
+      "date": "2 dekabr 2025",
+      "location": "Brüssel",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Avropa İttifaqı",
+        "Ermənistan hökuməti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "2 dekabr 2025-ci il tarixində Brüssel şəhərində keçirilmiş Avropa İttifaqı (Aİ) və Ermənistan arasında Tərəfdaşlıq Şurasının VI iclasının nəticəsində imzalanmış “Avropa İttifaqı-Ermənistan Tərəfdaşlığı üçün Strateji Gündəlik” adlı sənəddə..."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Sənəddə Beynəlxalq Ədalət Məhkəməsinin qərarlarının dəstəklənməsi, Ermənistanın Azərbaycana qarşı iddialarının təşviqi kimi qiymətləndirilir.",
+      "persons_involved": [],
+      "organizations_involved": [
+        "Beynəlxalq Ədalət Məhkəməsi",
+        "Avropa İttifaqı"
+      ],
+      "events_related": [
+        "Avropa İttifaqı-Ermənistan Tərəfdaşlığı üçün Strateji Gündəlik sənədinin imzalanması"
+      ],
+      "evidence_sentences": [
+        "Beynəlxalq Ədalət Məhkəməsinin bütün müvafiq qərarlarının tam, dərhal və effektiv həyata keçirilməsinin dəstəklənməsi birmənalı olaraq, Ermənistan tərəfindən Azərbaycana qarşı irəli sürülmüş məlum iddiaları nəzərdə tutur.",
+        "Belə bir yanaşma Azərbaycanın da Ermənistan əleyhinə öz legitim məhkəmə iddialarının mövcudluğunu nəzərə almır."
+      ]
+    },
+    {
+      "risk_type": "criminal_ties",
+      "description": "Sənəddə insanlıq əleyhinə cinayətlər və hərbi cinayətlərdə ittiham olunan şəxslərin 'əsir' kimi qeyd edilməsi və azadlığa buraxılmasının tələb edilməsi.",
+      "persons_involved": [],
+      "organizations_involved": [
+        "Avropa İttifaqı"
+      ],
+      "events_related": [
+        "Avropa İttifaqı-Ermənistan Tərəfdaşlığı üçün Strateji Gündəlik sənədinin imzalanması"
+      ],
+      "evidence_sentences": [
+        "İnsanlıq əleyhinə cinayətlər və hərbi cinayətlərdə ittiham olunan və məhkum edilmiş erməni əsilli şəxslərin “əsir” statusunda qeyd edilməsi və onların azadlığa buraxılmasının ayrıca prioritet kimi müəyyən edilməsi reallıqların ciddi şəkildə təhrif edilməsidir."
+      ]
+    }
+  ]
+}

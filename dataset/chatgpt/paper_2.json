@@ -1,0 +1,86 @@
+{
+  "article_id": 2,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/azerbaycan-biznesinin-inkisafi-fondunun-nizamname-fondu-1-1-milyard-manat-olacaq",
+  "title": "\"Azərbaycan Biznesinin İnkişafı Fondu\"nun nizamnamə fondu 1,2 milyard manata yaxın olacaq",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Prezident",
+        "role_in_story": "Fərman imzalayaraq \"Azərbaycan Biznesinin İnkişafı Fondu\" ASC-nin yaradılmasını və nizamnamə kapitalının müəyyən edilməsini təmin edən dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin bu gün imzaladığı fərmanla yaradılmış \"Azərbaycan Biznesinin İnkişafı Fondu\" ASC-nin nizamnamə kapitalı1 milyard 180 milyon 929 min 648manat müəyyənləşdirilib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC",
+        "org_type": "kommersiya qurumu, fond, ASC",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin bu gün imzaladığı fərmanla yaradılmış \"Azərbaycan Biznesinin İnkişafı Fondu\" ASC-nin nizamnamə kapitalı1 milyard 180 milyon 929 min 648manat müəyyənləşdirilib.",
+          "Fondun nizamnamə kapitalı hər birinin nominal dəyəri 1 manat olan1 milyard 180 milyon 929 min 648ədəd adi səhmdən ibarətdir.",
+          "Cəmiyyətin bütün səhmləri dövlətə məxsusdur."
+        ]
+      },
+      {
+        "name": "İqtisadiyyat Nazirliyi",
+        "org_type": "dövlət qurumu, nazirlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Onların saxlanılmasını və idarə olunmasını İqtisadiyyat Nazirliyi həyata keçirəcək."
+        ]
+      },
+      {
+        "name": "dövlət",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Cəmiyyətin bütün səhmləri dövlətə məxsusdur."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin bu gün imzaladığı fərmanla yaradılmış \"Azərbaycan Biznesinin İnkişafı Fondu\" ASC-nin nizamnamə kapitalı1 milyard 180 milyon 929 min 648manat müəyyənləşdirilib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "fondun_yaradilmasi_ve_kapitalin_mueyyenlesdirilmesi",
+      "description": "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC Prezident İlham Əliyevin imzaladığı fərmanla yaradılıb, nizamnamə kapitalı 1 milyard 180 milyon 929 min 648 manat müəyyən edilib və bütün səhmlərin dövlətə məxsus olması, onların İqtisadiyyat Nazirliyi tərəfindən idarə olunması qərara alınıb.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC",
+        "İqtisadiyyat Nazirliyi",
+        "dövlət"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Prezident İlham Əliyevin bu gün imzaladığı fərmanla yaradılmış \"Azərbaycan Biznesinin İnkişafı Fondu\" ASC-nin nizamnamə kapitalı1 milyard 180 milyon 929 min 648manat müəyyənləşdirilib.",
+        "xəbər verir ki, bu, yeni kommersiya qurumunun Nizamnaməsində öz əksini tapıb.",
+        "Fondun nizamnamə kapitalı hər birinin nominal dəyəri 1 manat olan1 milyard 180 milyon 929 min 648ədəd adi səhmdən ibarətdir.",
+        "Cəmiyyətin bütün səhmləri dövlətə məxsusdur.",
+        "Onların saxlanılmasını və idarə olunmasını İqtisadiyyat Nazirliyi həyata keçirəcək."
+      ]
+    }
+  ],
+  "risks": []
+}

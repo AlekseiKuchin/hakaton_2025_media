@@ -1,0 +1,144 @@
+{
+  "article_id": 36,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128414.html",
+  "title": "Azərbaycan Biznesinin İnkişafı Fondu Açıq Səhmdar Cəmiyyətinə çevrilib - FƏRMAN",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Respublikasının Prezidenti",
+        "role_in_story": "Fondun Açıq Səhmdar Cəmiyyətinə çevrilməsi və digər təşkilati məsələlərlə bağlı Fərman imzalayan dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trend xəbər verir ki, bununla bağlı Prezident İlham Əliyev Fərman imzalayıb.",
+          "Fərmanla Cəmiyyətin ümumi yığıncağının səlahiyyətləri Azərbaycan Respublikasının Prezidentinə, İqtisadiyyat Nazirliyinə və Müşahidə Şurasına bölünüb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Biznesinin İnkişafı Fondu",
+        "org_type": "publik hüquqi şəxs",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Fərmana əsasən, İqtisadiyyat Nazirliyinin tabeliyindəki Fond ASC-yə çevrilmə yolu ilə yenidən təşkil edilib, eləcə də onun Nizamnaməsi təsdiqlənib.",
+          "Dövlət qeydiyyatına alınana qədər Fond fəaliyyətini publik hüquqi şəxs kimi davam etdirəcək."
+        ]
+      },
+      {
+        "name": "Azərbaycan Biznesinin İnkişafı Fondu ASC",
+        "org_type": "dövlətə məxsus kommersiya hüquqi şəxs",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Biznesinin İnkişafı Fondu Açıq Səhmdar Cəmiyyətinə çevrilib.",
+          "Cəmiyyət iqtisadiyyatın qeyri-neft/qaz sektorunun inkişafını dəstəkləyən, sahibkarlığın maliyyə təminatını gücləndirən və investisiyaların təşviqini təmin edən dövlətə məxsus kommersiya hüquqi şəxs kimi fəaliyyət göstərəcək."
+        ]
+      },
+      {
+        "name": "İqtisadiyyat Nazirliyi",
+        "org_type": "nazirlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Fərmana əsasən, İqtisadiyyat Nazirliyinin tabeliyindəki Fond ASC-yə çevrilmə yolu ilə yenidən təşkil edilib, eləcə də onun Nizamnaməsi təsdiqlənib.",
+          "Fərmanla Cəmiyyətin ümumi yığıncağının səlahiyyətləri Azərbaycan Respublikasının Prezidentinə, İqtisadiyyat Nazirliyinə və Müşahidə Şurasına bölünüb."
+        ]
+      },
+      {
+        "name": "Müşahidə Şurası",
+        "org_type": "nəzarət orqanı",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Cəmiyyətin fəaliyyətinə ümumi rəhbərliyi 5 üzvdən ibarət Müşahidə Şurası həyata keçirəcək, cari idarəetmə isə sədr və 4 müavinindən ibarət İdarə Heyəti tərəfindən təmin ediləcək.",
+          "Fərmanla Cəmiyyətin ümumi yığıncağının səlahiyyətləri Azərbaycan Respublikasının Prezidentinə, İqtisadiyyat Nazirliyinə və Müşahidə Şurasına bölünüb."
+        ]
+      },
+      {
+        "name": "İdarə Heyəti",
+        "org_type": "idarəetmə orqanı",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Cəmiyyətin fəaliyyətinə ümumi rəhbərliyi 5 üzvdən ibarət Müşahidə Şurası həyata keçirəcək, cari idarəetmə isə sədr və 4 müavinindən ibarət İdarə Heyəti tərəfindən təmin ediləcək."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan Respublikası",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Fərmanla Cəmiyyətin ümumi yığıncağının səlahiyyətləri Azərbaycan Respublikasının Prezidentinə, İqtisadiyyat Nazirliyinə və Müşahidə Şurasına bölünüb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "reorganization",
+      "description": "Azərbaycan Biznesinin İnkişafı Fondunun Açıq Səhmdar Cəmiyyətinə çevrilməsi və yenidən təşkili.",
+      "date": null,
+      "location": "Azərbaycan Respublikası",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Biznesinin İnkişafı Fondu",
+        "Azərbaycan Biznesinin İnkişafı Fondu ASC",
+        "İqtisadiyyat Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan Biznesinin İnkişafı Fondu Açıq Səhmdar Cəmiyyətinə çevrilib.",
+        "Trend xəbər verir ki, bununla bağlı Prezident İlham Əliyev Fərman imzalayıb.",
+        "Fərmana əsasən, İqtisadiyyat Nazirliyinin tabeliyindəki Fond ASC-yə çevrilmə yolu ilə yenidən təşkil edilib, eləcə də onun Nizamnaməsi təsdiqlənib."
+      ]
+    },
+    {
+      "event_type": "governance_change",
+      "description": "Cəmiyyətin idarəetmə strukturlarının və ümumi yığıncağın səlahiyyətlərinin Prezident, İqtisadiyyat Nazirliyi və Müşahidə Şurası arasında bölüşdürülməsi.",
+      "date": null,
+      "location": "Azərbaycan Respublikası",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Biznesinin İnkişafı Fondu ASC",
+        "İqtisadiyyat Nazirliyi",
+        "Müşahidə Şurası",
+        "İdarə Heyəti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Cəmiyyətin fəaliyyətinə ümumi rəhbərliyi 5 üzvdən ibarət Müşahidə Şurası həyata keçirəcək, cari idarəetmə isə sədr və 4 müavinindən ibarət İdarə Heyəti tərəfindən təmin ediləcək.",
+        "Fərmanla Cəmiyyətin ümumi yığıncağının səlahiyyətləri Azərbaycan Respublikasının Prezidentinə, İqtisadiyyat Nazirliyinə və Müşahidə Şurasına bölünüb."
+      ]
+    },
+    {
+      "event_type": "regulatory_change",
+      "description": "Fondun nizamnaməsinin təsdiqi, mövcud fərman və sərəncamlarda dəyişikliklərin edilməsi, dövlət əmlakının qorunması ilə bağlı normativ tədbirlərin gücləndirilməsi və Fondun vəsaitindən istifadə qaydalarında yeniliklərin tətbiqi.",
+      "date": null,
+      "location": "Azərbaycan Respublikası",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Biznesinin İnkişafı Fondu",
+        "Azərbaycan Biznesinin İnkişafı Fondu ASC",
+        "İqtisadiyyat Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Fərmanda Azərbaycan Biznesinin İnkişafı Fondunun nizamnaməsi təsdiq olunub, bəzi mövcud fərman və sərəncamlarda dəyişikliklər edilib, dövlət əmlakının qorunması və istifadəsi ilə bağlı normativ hüquqi tədbirlər gücləndirilib.",
+        "Fərman həmçinin, Fondun vəsaitindən istifadə qaydalarında yenilikləri, qeyri-neft/qaz sahələrində maliyyələşmə mexanizmlərinin tətbiqini və digər təşkilati məsələləri əhatə edir."
+      ]
+    }
+  ],
+  "risks": []
+}

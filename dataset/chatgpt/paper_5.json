@@ -1,0 +1,222 @@
+{
+  "article_id": 5,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/qirgizistan-azerbaycan-isguzar-surasinin-yaradilmasina-dair-sened-imzalanib",
+  "title": "Qırğızıstan-Azərbaycan İşgüzar Şurasının yaradılmasına dair sənəd imzalanıb",
+  "entities": {
+    "persons": [
+      {
+        "name": "Yusif Abdullayev",
+        "position": "İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktoru",
+        "role_in_story": "Qırğızıstan-Azərbaycan İşgüzar Şurasının yaradılmasına dair memorandumun imzalanması və iqtisadi-ticarət əlaqələri üzrə keçirilən görüşün əsas iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Məlumata görə, qurumun icraçı direktoru Yusif Abdullayevlə Palatanın vitse-prezidenti Avasbek Kerimbayev arasında görüş keçirilib."
+        ]
+      },
+      {
+        "name": "Avasbek Kerimbayev",
+        "position": "Qırğızıstanın Ticarət və Sənaye Palatasının vitse-prezidenti",
+        "role_in_story": "Memorandumun imzalanması və iqtisadi-ticarət əlaqələrinin müzakirə edildiyi görüşün iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Məlumata görə, qurumun icraçı direktoru Yusif Abdullayevlə Palatanın vitse-prezidenti Avasbek Kerimbayev arasında görüş keçirilib."
+        ]
+      },
+      {
+        "name": "Səməd Həsənov",
+        "position": "Mərkəzi Asiya ölkələri üzrə ticarət nümayəndəsi",
+        "role_in_story": "Azərbaycan və Qırğızıstan arasında iqtisadi-ticarət əlaqələrinin müzakirə olunduğu görüşdə iştirakçı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Mərkəzi Asiya ölkələri üzrə ticarət nümayəndəsi Səməd Həsənovun iştirakı ilə keçirilən görüşdə Azərbaycan və Qırğızıstan arasında iqtisadi-ticarət əlaqələrinin mövcud vəziyyəti və inkişaf perspektivləri, həmçinin idxal-ixrac əməliyyatlarının genişləndirilməsi və AZPROMO və Mərkəzi Asiya ölkələri üzrə Ticarət Nümayəndəliyinin Palata ilə yeni əməkdaşlıq imkanları müzakirə olunub, qarşılıqlı investisiyaların cəlb edilməsinin və ikitərəfli ticarət dövriyyəsinin artırılmasının, eləcə də biznes missiyalarının mütəmadi təşkilinin vacibliyi vurğulanıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "İxracın və İnvestisiyaların Təşviqi Agentliyi",
+        "org_type": "dövlət agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO) və Qırğızıstanın Ticarət və Sənaye Palatası arasında Qırğızıstan-Azərbaycan İşgüzar Şurasının yaradılmasına dair memorandum imzalanıb."
+        ]
+      },
+      {
+        "name": "AZPROMO",
+        "org_type": "dövlət agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO) və Qırğızıstanın Ticarət və Sənaye Palatası arasında Qırğızıstan-Azərbaycan İşgüzar Şurasının yaradılmasına dair memorandum imzalanıb."
+        ]
+      },
+      {
+        "name": "Qırğızıstanın Ticarət və Sənaye Palatası",
+        "org_type": "ticarət və sənaye palatası",
+        "country": "Qırğızıstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO) və Qırğızıstanın Ticarət və Sənaye Palatası arasında Qırğızıstan-Azərbaycan İşgüzar Şurasının yaradılmasına dair memorandum imzalanıb."
+        ]
+      },
+      {
+        "name": "Qırğızıstan-Azərbaycan İşgüzar Şurası",
+        "org_type": "işgüzar şura",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO) və Qırğızıstanın Ticarət və Sənaye Palatası arasında Qırğızıstan-Azərbaycan İşgüzar Şurasının yaradılmasına dair memorandum imzalanıb."
+        ]
+      },
+      {
+        "name": "Mərkəzi Asiya ölkələri üzrə Ticarət Nümayəndəliyi",
+        "org_type": "ticarət nümayəndəliyi",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Mərkəzi Asiya ölkələri üzrə ticarət nümayəndəsi Səməd Həsənovun iştirakı ilə keçirilən görüşdə Azərbaycan və Qırğızıstan arasında iqtisadi-ticarət əlaqələrinin mövcud vəziyyəti və inkişaf perspektivləri, həmçinin idxal-ixrac əməliyyatlarının genişləndirilməsi və AZPROMO və Mərkəzi Asiya ölkələri üzrə Ticarət Nümayəndəliyinin Palata ilə yeni əməkdaşlıq imkanları müzakirə olunub, qarşılıqlı investisiyaların cəlb edilməsinin və ikitərəfli ticarət dövriyyəsinin artırılmasının, eləcə də biznes missiyalarının mütəmadi təşkilinin vacibliyi vurğulanıb."
+        ]
+      },
+      {
+        "name": "Ticarət Nümayəndəliyi",
+        "org_type": "ticarət nümayəndəliyi",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qeyd olunub ki, yeni layihələrin müəyyənləşdirilməsi və iki ölkənin işgüzar dairələrinin əməkdaşlığının inkişaf etdirilməsi məqsədi ilə Ticarət Nümayəndəliyi və Palata arasında dekabr ayında Bişkekdə görüşün keçirilməsi nəzərdə tutulur."
+        ]
+      },
+      {
+        "name": "Palata",
+        "org_type": "ticarət və sənaye palatası",
+        "country": "Qırğızıstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qeyd olunub ki, yeni layihələrin müəyyənləşdirilməsi və iki ölkənin işgüzar dairələrinin əməkdaşlığının inkişaf etdirilməsi məqsədi ilə Ticarət Nümayəndəliyi və Palata arasında dekabr ayında Bişkekdə görüşün keçirilməsi nəzərdə tutulur."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Mərkəzi Asiya ölkələri üzrə ticarət nümayəndəsi Səməd Həsənovun iştirakı ilə keçirilən görüşdə Azərbaycan və Qırğızıstan arasında iqtisadi-ticarət əlaqələrinin mövcud vəziyyəti və inkişaf perspektivləri, həmçinin idxal-ixrac əməliyyatlarının genişləndirilməsi və AZPROMO və Mərkəzi Asiya ölkələri üzrə Ticarət Nümayəndəliyinin Palata ilə yeni əməkdaşlıq imkanları müzakirə olunub, qarşılıqlı investisiyaların cəlb edilməsinin və ikitərəfli ticarət dövriyyəsinin artırılmasının, eləcə də biznes missiyalarının mütəmadi təşkilinin vacibliyi vurğulanıb."
+        ]
+      },
+      {
+        "name": "Qırğızıstan",
+        "country": "Qırğızıstan",
+        "evidence_sentences": [
+          "Mərkəzi Asiya ölkələri üzrə ticarət nümayəndəsi Səməd Həsənovun iştirakı ilə keçirilən görüşdə Azərbaycan və Qırğızıstan arasında iqtisadi-ticarət əlaqələrinin mövcud vəziyyəti və inkişaf perspektivləri, həmçinin idxal-ixrac əməliyyatlarının genişləndirilməsi və AZPROMO və Mərkəzi Asiya ölkələri üzrə Ticarət Nümayəndəliyinin Palata ilə yeni əməkdaşlıq imkanları müzakirə olunub, qarşılıqlı investisiyaların cəlb edilməsinin və ikitərəfli ticarət dövriyyəsinin artırılmasının, eləcə də biznes missiyalarının mütəmadi təşkilinin vacibliyi vurğulanıb."
+        ]
+      },
+      {
+        "name": "Mərkəzi Asiya",
+        "country": null,
+        "evidence_sentences": [
+          "Mərkəzi Asiya ölkələri üzrə ticarət nümayəndəsi Səməd Həsənovun iştirakı ilə keçirilən görüşdə Azərbaycan və Qırğızıstan arasında iqtisadi-ticarət əlaqələrinin mövcud vəziyyəti və inkişaf perspektivləri, həmçinin idxal-ixrac əməliyyatlarının genişləndirilməsi və AZPROMO və Mərkəzi Asiya ölkələri üzrə Ticarət Nümayəndəliyinin Palata ilə yeni əməkdaşlıq imkanları müzakirə olunub, qarşılıqlı investisiyaların cəlb edilməsinin və ikitərəfli ticarət dövriyyəsinin artırılmasının, eləcə də biznes missiyalarının mütəmadi təşkilinin vacibliyi vurğulanıb."
+        ]
+      },
+      {
+        "name": "Bişkek",
+        "country": "Qırğızıstan",
+        "evidence_sentences": [
+          "Qeyd olunub ki, yeni layihələrin müəyyənləşdirilməsi və iki ölkənin işgüzar dairələrinin əməkdaşlığının inkişaf etdirilməsi məqsədi ilə Ticarət Nümayəndəliyi və Palata arasında dekabr ayında Bişkekdə görüşün keçirilməsi nəzərdə tutulur."
+        ]
+      },
+      {
+        "name": "İssık-Kul gölü sahili",
+        "country": "Qırğızıstan",
+        "evidence_sentences": [
+          "Müzakirələr zamanı Azərbaycan tərəfinin iştirakı ilə İssık-Kul gölü sahilində inşa edilən hotel layihəsinin artıq tamamlanma mərhələsində olduğu və obyektin 2026-cı ilin may ayında istifadəyə verilməsinin planlaşdırıldığı bildirilib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "memorandum_imzalanması",
+      "description": "AZPROMO və Qırğızıstanın Ticarət və Sənaye Palatası arasında Qırğızıstan-Azərbaycan İşgüzar Şurasının yaradılmasına dair memorandum imzalanıb.",
+      "date": null,
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "İxracın və İnvestisiyaların Təşviqi Agentliyi",
+        "AZPROMO",
+        "Qırğızıstanın Ticarət və Sənaye Palatası",
+        "Qırğızıstan-Azərbaycan İşgüzar Şurası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO) və Qırğızıstanın Ticarət və Sənaye Palatası arasında Qırğızıstan-Azərbaycan İşgüzar Şurasının yaradılmasına dair memorandum imzalanıb."
+      ]
+    },
+    {
+      "event_type": "görüş",
+      "description": "Yusif Abdullayev və Avasbek Kerimbayevin, həmçinin Səməd Həsənovun iştirakı ilə Azərbaycan və Qırğızıstan arasında iqtisadi-ticarət əlaqələri və əməkdaşlıq imkanları müzakirə edilib.",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "Yusif Abdullayev",
+        "Avasbek Kerimbayev",
+        "Səməd Həsənov"
+      ],
+      "participants_organizations": [
+        "İxracın və İnvestisiyaların Təşviqi Agentliyi",
+        "AZPROMO",
+        "Qırğızıstanın Ticarət və Sənaye Palatası",
+        "Mərkəzi Asiya ölkələri üzrə Ticarət Nümayəndəliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Məlumata görə, qurumun icraçı direktoru Yusif Abdullayevlə Palatanın vitse-prezidenti Avasbek Kerimbayev arasında görüş keçirilib.",
+        "Mərkəzi Asiya ölkələri üzrə ticarət nümayəndəsi Səməd Həsənovun iştirakı ilə keçirilən görüşdə Azərbaycan və Qırğızıstan arasında iqtisadi-ticarət əlaqələrinin mövcud vəziyyəti və inkişaf perspektivləri, həmçinin idxal-ixrac əməliyyatlarının genişləndirilməsi və AZPROMO və Mərkəzi Asiya ölkələri üzrə Ticarət Nümayəndəliyinin Palata ilə yeni əməkdaşlıq imkanları müzakirə olunub, qarşılıqlı investisiyaların cəlb edilməsinin və ikitərəfli ticarət dövriyyəsinin artırılmasının, eləcə də biznes missiyalarının mütəmadi təşkilinin vacibliyi vurğulanıb."
+      ]
+    },
+    {
+      "event_type": "planlaşdırılan_görüş",
+      "description": "Yeni layihələrin müəyyənləşdirilməsi və işgüzar dairələrin əməkdaşlığının inkişafı məqsədi ilə dekabr ayında Bişkekdə Ticarət Nümayəndəliyi və Palata arasında görüş keçirilməsi nəzərdə tutulur.",
+      "date": "dekabr",
+      "location": "Bişkek",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Ticarət Nümayəndəliyi",
+        "Palata"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Qeyd olunub ki, yeni layihələrin müəyyənləşdirilməsi və iki ölkənin işgüzar dairələrinin əməkdaşlığının inkişaf etdirilməsi məqsədi ilə Ticarət Nümayəndəliyi və Palata arasında dekabr ayında Bişkekdə görüşün keçirilməsi nəzərdə tutulur."
+      ]
+    },
+    {
+      "event_type": "tikinti_layihəsi",
+      "description": "Azərbaycan tərəfinin iştirakı ilə İssık-Kul gölü sahilində inşa edilən hotel layihəsi tamamlanma mərhələsindədir və obyektin 2026-cı ilin may ayında istifadəyə verilməsi planlaşdırılır.",
+      "date": "2026-cı ilin may ayı",
+      "location": "İssık-Kul gölü sahili",
+      "participants_persons": [],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Müzakirələr zamanı Azərbaycan tərəfinin iştirakı ilə İssık-Kul gölü sahilində inşa edilən hotel layihəsinin artıq tamamlanma mərhələsində olduğu və obyektin 2026-cı ilin may ayında istifadəyə verilməsinin planlaşdırıldığı bildirilib."
+      ]
+    },
+    {
+      "event_type": "planlaşdırılan_forum",
+      "description": "Hotelin açılışı çərçivəsində Qırğızıstan-Azərbaycan biznes forumunun təşkil olunması perspektivi nəzərdən keçirilib.",
+      "date": null,
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Hotelin açılışı çərçivəsində Qırğızıstan-Azərbaycan biznes forumunun təşkil olunması perspektivi də nəzərdən keçirilib."
+      ]
+    }
+  ],
+  "risks": []
+}

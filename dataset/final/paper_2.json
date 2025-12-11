@@ -1,0 +1,73 @@
+{
+  "article_id": 2,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/azerbaycan-biznesinin-inkisafi-fondunun-nizamname-fondu-1-1-milyard-manat-olacaq",
+  "title": "\"Azərbaycan Biznesinin İnkişafı Fondu\"nun nizamnamə fondu 1,2 milyard manata yaxın olacaq",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Prezident",
+        "role_in_story": "Fərmanı imzalayan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin bu gün imzaladığı fərmanla yaradılmış \"Azərbaycan Biznesinin İnkişafı Fondu\" ASC-nin nizamnamə kapitalı1 milyard 180 milyon 929 min 648manat müəyyənləşdirilib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Biznesinin İnkişafı Fondu ASC",
+        "org_type": "kommersiya qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin bu gün imzaladığı fərmanla yaradılmış \"Azərbaycan Biznesinin İnkişafı Fondu\" ASC-nin nizamnamə kapitalı1 milyard 180 milyon 929 min 648manat müəyyənləşdirilib.",
+          "xəbər verir ki, bu, yeni kommersiya qurumunun Nizamnaməsində öz əksini tapıb."
+        ]
+      },
+      {
+        "name": "İqtisadiyyat Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Onların saxlanılmasını və idarə olunmasını İqtisadiyyat Nazirliyi həyata keçirəcək."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin bu gün imzaladığı fərmanla yaradılmış \"Azərbaycan Biznesinin İnkişafı Fondu\" ASC-nin nizamnamə kapitalı1 milyard 180 milyon 929 min 648manat müəyyənləşdirilib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Fondun yaradılması",
+      "description": "Prezident İlham Əliyevin fərmanı ilə Azərbaycan Biznesinin İnkişafı Fondu ASC yaradılıb və 1 milyard 180 milyon 929 min 648 manat nizamnamə kapitalı müəyyən edilib",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Biznesinin İnkişafı Fondu ASC",
+        "İqtisadiyyat Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Prezident İlham Əliyevin bu gün imzaladığı fərmanla yaradılmış \"Azərbaycan Biznesinin İnkişafı Fondu\" ASC-nin nizamnamə kapitalı1 milyard 180 milyon 929 min 648manat müəyyənləşdirilib.",
+        "Fondun nizamnamə kapitalı hər birinin nominal dəyəri 1 manat olan1 milyard 180 milyon 929 min 648ədəd adi səhmdən ibarətdir.",
+        "Cəmiyyətin bütün səhmləri dövlətə məxsusdur."
+      ]
+    }
+  ],
+  "risks": []
+}

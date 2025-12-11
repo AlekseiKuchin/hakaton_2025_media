@@ -1,0 +1,183 @@
+{
+  "article_id": 110,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251206110428472-Avanturist-cehdler-reallashmayan-xulyalar-ve-miskin-insanlar-Kamaleddin-Qafarov",
+  "title": "Avantürist cəhdlər, reallaşmayan xülyalar və miskin insanlar - Kamaləddin Qafarov",
+  "entities": {
+    "persons": [
+      {
+        "name": "Ramiz Mehdiyev",
+        "position": "bir vaxtlar hakimiyyət strukturlarında mühüm rol oynayan siyasətçi",
+        "role_in_story": "prosesləri kənardan manipulyasiya edən və dövlət çevrilişi planlarında əsas fiqur",
+        "risk_types": [
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "Bir vaxtlar hakimiyyət strukturlarında mühüm rol oynayan, lakin sonradan siyasi meydanda öz təsir imkanlarını itirən Ramiz Mehdiyev üçün kənardan prosesləri manipulyasiya etmək əsas hədəfə çevrilmişdi.",
+          "\"Boz kardinal\" obrazı ilə tanınan Ramiz Mehdiyevin gizli görüşləri, məxfi məlumatların ötürülməsi və proseslərin koordinasiyası barədə yayılan məlumatlar bu ittifaqın xəyanətkar mahiyyətini bir daha üzə çıxarır."
+        ]
+      },
+      {
+        "name": "Əli Kərimli",
+        "position": "müxalifət siyasətçisi",
+        "role_in_story": "Mehdiyevlə ittifaqda olan və \"Qafqaz baharı\" ssenarisi ilə çevriliş cəhdində ittiham olunan şəxs",
+        "risk_types": [
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "Əli Kərimli isə uzun illərdir reallıqlara uyğunlaşmayan, cəmiyyətdən dəstək görməyən müxalifət iddiasını yalnız belə ittifaqlarla davam etdirməyə çalışırdı.",
+          "O, regionda baş verən geosiyasi dəyişikliklərin Azərbaycanda da analoji proseslər doğura biləcəyini düşünərək kənar güclərin dəstəyi ilə çevrilişə bənzər prosesləri stimullaşdırmağa çalışırdı."
+        ]
+      },
+      {
+        "name": "Cəmi Həsənli",
+        "position": "Milli Şuranın rəhbəri",
+        "role_in_story": "Milli Şura layihəsinin rəhbəri",
+        "risk_types": [
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "Onun fikrincə, Cəmi Həsənlinin rəhbərlik etdiyi Milli Şura layihəsi həmin planın ön səhnəsi idi."
+        ]
+      },
+      {
+        "name": "Kamaləddin Qafarov",
+        "position": "Milli Məclisin deputatı",
+        "role_in_story": "hadisələri şərh edən və qiymətləndirən deputat",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, Milli Məclisin deputatı Kamaləddin Qafarov son dövrdə ölkədə ifşa edilən antimilli qaragüruhu belə dəyərləndirib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Milli Şura",
+        "org_type": "müxalifət koalisiyası",
+        "country": "Azərbaycan",
+        "risk_types": [
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "Formal olaraq müxalifət koalisiyası kimi təqdim olunan bu qurum, əslində, daxildən iflasa məhkum idi.",
+          "AXCP və Milli Şura xəttinin Rusiyadakı bir qisim azərbaycanlılar tərəfindən maliyyələşdirilməsi, bəzi şübhəli kanallarla əlaqələrin mövcudluğu artıq uzun müddətdir ictimai müzakirələrdə yer alırdı."
+        ]
+      },
+      {
+        "name": "AXCP",
+        "org_type": "siyasi partiya",
+        "country": "Azərbaycan",
+        "risk_types": [
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "AXCP və Milli Şura xəttinin Rusiyadakı bir qisim azərbaycanlılar tərəfindən maliyyələşdirilməsi, bəzi şübhəli kanallarla əlaqələrin mövcudluğu artıq uzun müddətdir ictimai müzakirələrdə yer alırdı.",
+          "Çünki prosesin əsas daşıyıcılarından biri kimi AXCP-nin öndə getməsi, Mehdiyevin isə köhnə əlaqələrindən istifadə etməsi ehtimalı ciddi təhlükə yaradırdı."
+        ]
+      },
+      {
+        "name": "Milli Məclis",
+        "org_type": "parlament",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, Milli Məclisin deputatı Kamaləddin Qafarov son dövrdə ölkədə ifşa edilən antimilli qaragüruhu belə dəyərləndirib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Ramiz Mehdiyev-Əli Kərimli-Milli Şura antidövlətçilik xəttinin iflası və ifşası Azərbaycanın siyasi sisteminə qarşı planlaşdırılan təxribatların mahiyyətini açıq şəkildə göstərdi."
+        ]
+      },
+      {
+        "name": "Rusiya",
+        "country": "Rusiya",
+        "evidence_sentences": [
+          "Bu məqsədlə Rusiyadakı müəyyən qruplar, həmçinin diaspora vasitəsilə maliyyə və informasiya dəstəyi təmin olunurdu.",
+          "Xüsusilə Rusiya-Ukrayna müharibəsindən sonra Moskvanın Cənubi Qafqazdakı təsirini bərpa etmək planları da bu kontekstdə təsadüfi deyil."
+        ]
+      },
+      {
+        "name": "Cənubi Qafqaz",
+        "country": null,
+        "evidence_sentences": [
+          "Xüsusilə Rusiya-Ukrayna müharibəsindən sonra Moskvanın Cənubi Qafqazdakı təsirini bərpa etmək planları da bu kontekstdə təsadüfi deyil."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Dövlət çevrilişi planı",
+      "description": "Ramiz Mehdiyev və Əli Kərimli arasında formalaşan siyasi ittifaqın ölkədə qeyri-sabitlik yaratmaq və dövlət çevrilişi planları",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Ramiz Mehdiyev",
+        "Əli Kərimli",
+        "Cəmi Həsənli"
+      ],
+      "participants_organizations": [
+        "Milli Şura",
+        "AXCP"
+      ],
+      "related_risk_types": [
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "Nəticədə bu iki fiqur və \"mifik struktur\" arasında yaranan siyasi simbioz ölkədə qeyri-sabitlik yaratmaq, hakimiyyətə təzyiq göstərmək və nəhayət, dövlət çevrilişi yolu ilə hakimiyyəti ələ keçirmək planlarının mərkəzinə çevrildi."
+      ]
+    },
+    {
+      "event_type": "Xarici maliyyələşdirmə",
+      "description": "AXCP və Milli Şuranın Rusiyadakı qruplar və diaspora vasitəsilə maliyyə və informasiya dəstəyi alması",
+      "date": null,
+      "location": "Rusiya",
+      "participants_persons": [
+        "Ramiz Mehdiyev",
+        "Əli Kərimli"
+      ],
+      "participants_organizations": [
+        "AXCP",
+        "Milli Şura"
+      ],
+      "related_risk_types": [
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "Bu məqsədlə Rusiyadakı müəyyən qruplar, həmçinin diaspora vasitəsilə maliyyə və informasiya dəstəyi təmin olunurdu.",
+        "AXCP və Milli Şura xəttinin Rusiyadakı bir qisim azərbaycanlılar tərəfindən maliyyələşdirilməsi, bəzi şübhəli kanallarla əlaqələrin mövcudluğu artıq uzun müddətdir ictimai müzakirələrdə yer alırdı."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "criminal_ties",
+      "description": "Ramiz Mehdiyev və Əli Kərimlinin xarici qüvvələrlə əlaqədə olaraq dövlət çevrilişi planlaması və şübhəli maliyyə kanallarından istifadə etməsi",
+      "persons_involved": [
+        "Ramiz Mehdiyev",
+        "Əli Kərimli",
+        "Cəmi Həsənli"
+      ],
+      "organizations_involved": [
+        "Milli Şura",
+        "AXCP"
+      ],
+      "events_related": [
+        "Dövlət çevrilişi planı",
+        "Xarici maliyyələşdirmə"
+      ],
+      "evidence_sentences": [
+        "Nəticədə bu iki fiqur və \"mifik struktur\" arasında yaranan siyasi simbioz ölkədə qeyri-sabitlik yaratmaq, hakimiyyətə təzyiq göstərmək və nəhayət, dövlət çevrilişi yolu ilə hakimiyyəti ələ keçirmək planlarının mərkəzinə çevrildi.",
+        "AXCP və Milli Şura xəttinin Rusiyadakı bir qisim azərbaycanlılar tərəfindən maliyyələşdirilməsi, bəzi şübhəli kanallarla əlaqələrin mövcudluğu artıq uzun müddətdir ictimai müzakirələrdə yer alırdı.",
+        "\"Boz kardinal\" obrazı ilə tanınan Ramiz Mehdiyevin gizli görüşləri, məxfi məlumatların ötürülməsi və proseslərin koordinasiyası barədə yayılan məlumatlar bu ittifaqın xəyanətkar mahiyyətini bir daha üzə çıxarır."
+      ]
+    }
+  ]
+}

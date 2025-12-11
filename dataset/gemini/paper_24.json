@@ -1,0 +1,81 @@
+{
+  "article_id": 24,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128525.html",
+  "title": "Azərbaycan və İraq arasında ikinci konsulluq məsləhətləşmələri keçirilib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Emil Səfərov",
+        "position": "Xarici İşlər Nazirliyinin Konsulluq idarəsinin rəisi",
+        "role_in_story": "Azərbaycan nümayəndə heyətinin rəhbəri",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Məsləhətləşmələrdə Azərbaycan nümayəndə heyətinə Xarici İşlər Nazirliyinin Konsulluq idarəsinin rəisi Emil Səfərov... rəhbərlik edib."
+        ]
+      },
+      {
+        "name": "Falah Abdulhassan",
+        "position": "Xarici İşlər Nazirliyinin Konsulluq idarəsinin rəisi",
+        "role_in_story": "İraq nümayəndə heyətinin rəhbəri",
+        "risk_types": [],
+        "evidence_sentences": [
+          "...İraq nümayəndə heyətinə isə Xarici İşlər Nazirliyinin Konsulluq idarəsinin rəisi Falah Abdulhassan rəhbərlik edib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Respublikasının Xarici İşlər Nazirliyi",
+        "org_type": "Government",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "8 dekabr 2025-ci il tarixində Bağdad şəhərində Azərbaycan Respublikasının Xarici İşlər Nazirliyi ilə İraq Respublikasının Xarici İşlər Nazirliyi arasında ikinci konsulluq məsləhətləşmələri baş tutub."
+        ]
+      },
+      {
+        "name": "İraq Respublikasının Xarici İşlər Nazirliyi",
+        "org_type": "Government",
+        "country": "İraq",
+        "risk_types": [],
+        "evidence_sentences": [
+          "8 dekabr 2025-ci il tarixində Bağdad şəhərində Azərbaycan Respublikasının Xarici İşlər Nazirliyi ilə İraq Respublikasının Xarici İşlər Nazirliyi arasında ikinci konsulluq məsləhətləşmələri baş tutub."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bağdad",
+        "country": "İraq",
+        "evidence_sentences": [
+          "8 dekabr 2025-ci il tarixində Bağdad şəhərində Azərbaycan Respublikasının Xarici İşlər Nazirliyi ilə İraq Respublikasının Xarici İşlər Nazirliyi arasında ikinci konsulluq məsləhətləşmələri baş tutub."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Diplomatic Meeting",
+      "description": "Azərbaycan və İraq Xarici İşlər Nazirlikləri arasında ikinci konsulluq məsləhətləşmələri keçirilib, viza rejiminin sadələşdirilməsi və hüquqi əməkdaşlıq müzakirə olunub.",
+      "date": "8 dekabr 2025-ci il",
+      "location": "Bağdad",
+      "participants_persons": [
+        "Emil Səfərov",
+        "Falah Abdulhassan"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikasının Xarici İşlər Nazirliyi",
+        "İraq Respublikasının Xarici İşlər Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "8 dekabr 2025-ci il tarixində Bağdad şəhərində Azərbaycan Respublikasının Xarici İşlər Nazirliyi ilə İraq Respublikasının Xarici İşlər Nazirliyi arasında ikinci konsulluq məsləhətləşmələri baş tutub.",
+        "Görüş zamanı Azərbaycan-İraq konsulluq əməkdaşlığının cari vəziyyəti və inkişaf perspektivləri, o cümlədən iki ölkə vətəndaşları üçün viza rejiminin sadələşdirilməsi məsələləri müzakirə olunub."
+      ]
+    }
+  ],
+  "risks": []
+}

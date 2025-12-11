@@ -1,0 +1,102 @@
+{
+  "article_id": 14,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/keyfiyyet-informasiya-sistemi-haqqinda-esasname-tesdiq-edilib",
+  "title": "Azərbaycanda \"Keyfiyyət informasiya sistemi haqqında Əsasnamə\" təsdiqlənib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Əli Əsədov",
+        "position": "Baş nazir",
+        "role_in_story": "Qərarı imzalayan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bununla bağlı Baş nazir Əli Əsədov yeni qərar imzalayıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Nazirlər Kabineti",
+        "org_type": "dövlət orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Nazirlər Kabineti \"Keyfiyyət informasiya sistemi haqqında Əsasnamə\"ni təsdiq edib."
+        ]
+      },
+      {
+        "name": "Prezident yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi",
+        "org_type": "dövlət agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qərara əsasən, Prezident yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi keyfiyyət informasiya sisteminin formalaşdırılması və aparılması, həmçinin fəaliyyətinin təşkili, saxlanması, ondan səmərəli istifadənin təmin edilməsi və inkişaf etdirilməsi üçün zəruri tədbirlər görməli"
+        ]
+      },
+      {
+        "name": "Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi",
+        "org_type": "nazirlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (RİNN) ilə birlikdə Keyfiyyət informasiya sistemində formalaşan açıq məlumatların \"Açıq məlumatlar\" portalında yerləşdirilməsini təmin etməli"
+        ]
+      },
+      {
+        "name": "Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti",
+        "org_type": "dövlət xidməti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti isə RİİN ilə birlikdə \"Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları\"nın təsdiq edilməsi və elektron hökumətlə bağlı bəzi tədbirlər haqqında\" ölkə Prezidentinin 12 sentyabr 2018-ci il tarixli fərmanının tələblərindən irəli gələn tədbirlərin həyata keçirilməsini təmin etməlidir."
+        ]
+      },
+      {
+        "name": "Azərbaycan Akkreditasiya Mərkəzi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Sistemin sahibi Dövlət Agentliyinin tabeliyində olan Azərbaycan Akkreditasiya Mərkəzidir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanda \"Keyfiyyət informasiya sistemi haqqında Əsasnamə\" təsdiqlənib"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "hökumət qərarı",
+      "description": "Nazirlər Kabineti \"Keyfiyyət informasiya sistemi haqqında Əsasnamə\"ni təsdiq edib və müxtəlif dövlət qurumlarına Keyfiyyət informasiya sisteminin formalaşdırılması ilə bağlı tapşırıqlar verilib",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Əli Əsədov"
+      ],
+      "participants_organizations": [
+        "Nazirlər Kabineti",
+        "Prezident yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi",
+        "Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi",
+        "Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti",
+        "Azərbaycan Akkreditasiya Mərkəzi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Nazirlər Kabineti \"Keyfiyyət informasiya sistemi haqqında Əsasnamə\"ni təsdiq edib.",
+        "bununla bağlı Baş nazir Əli Əsədov yeni qərar imzalayıb.",
+        "Əsasnamə Keyfiyyət informasiya sisteminin fəaliyyətinin hüquqi, təşkilati və texnoloji əsaslarını müəyyən edir."
+      ]
+    }
+  ],
+  "risks": []
+}

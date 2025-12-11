@@ -1,0 +1,127 @@
+{
+  "article_id": 135,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251203010050127-Ozunu-vezifeli-shexs-kimi-qeleme-verib-deleduzluq-eden-shexs-saxlanildi",
+  "title": "Özünü vəzifəli şəxs kimi qələmə verib dələduzluq edən şəxs saxlanıldı",
+  "entities": {
+    "persons": [
+      {
+        "name": "Qadir Piriyev",
+        "position": null,
+        "role_in_story": "Dələduzluqda şübhəli bilinən şəxs",
+        "risk_types": [
+          "fraud",
+          "legal_proceedings",
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "dələduzluqla vətəndaşların maddi vəsaitini ələ keçirən, əvvəllər də dəfələrlə məhkum olunmuş 36 yaşlı Qadir Piriyev saxlanılıb",
+          "o özünü vəzifəli şəxs kimi təqdim edərək müxtəlif vədlərlə zərərçəkmişlərdən bank kartına pul göndərməsini tələb edib"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Ağsu RPŞ",
+        "org_type": "Polis şöbəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Ağsu RPŞ-nin keçirdiyi tədbirlərlə dələduzluqla vətəndaşların maddi vəsaitini ələ keçirən... Qadir Piriyev saxlanılıb"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Ağsu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Ağsuda özünü vəzifəli şəxs kimi qələmə verərək dələduzluq edən şəxs saxlanılıb"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Saxlanılma",
+      "description": "Qadir Piriyevin Ağsu RPŞ əməkdaşları tərəfindən saxlanılması.",
+      "date": null,
+      "location": "Ağsu",
+      "participants_persons": [
+        "Qadir Piriyev"
+      ],
+      "participants_organizations": [
+        "Ağsu RPŞ"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Ağsu RPŞ-nin keçirdiyi tədbirlərlə dələduzluqla vətəndaşların maddi vəsaitini ələ keçirən... Qadir Piriyev saxlanılıb"
+      ]
+    },
+    {
+      "event_type": "Məhkəmə qərarı",
+      "description": "Qadir Piriyev barəsində toplanmış materialların məhkəməyə göndərilməsi və onun 23 sutka inzibati qaydada həbs olunması.",
+      "date": null,
+      "location": "Ağsu",
+      "participants_persons": [
+        "Qadir Piriyev"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Q. Piriyev barəsində toplanmış materiallar baxılması üçün məhkəməyə göndərilib və o, 23 sutka inzibati qaydada həbs olunub"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "fraud",
+      "description": "Şəxsin özünü vəzifəli şəxs kimi təqdim edərək vətəndaşlardan pul tələb etməsi.",
+      "persons_involved": [
+        "Qadir Piriyev"
+      ],
+      "organizations_involved": [],
+      "events_related": [
+        "Saxlanılma"
+      ],
+      "evidence_sentences": [
+        "o özünü vəzifəli şəxs kimi təqdim edərək müxtəlif vədlərlə zərərçəkmişlərdən bank kartına pul göndərməsini tələb edib"
+      ]
+    },
+    {
+      "risk_type": "criminal_ties",
+      "description": "Şəxsin əvvəllər dəfələrlə məhkum olunması.",
+      "persons_involved": [
+        "Qadir Piriyev"
+      ],
+      "organizations_involved": [],
+      "events_related": [],
+      "evidence_sentences": [
+        "əvvəllər də dəfələrlə məhkum olunmuş 36 yaşlı Qadir Piriyev"
+      ]
+    },
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Şəxsin saxlanılması və inzibati qaydada həbs olunması.",
+      "persons_involved": [
+        "Qadir Piriyev"
+      ],
+      "organizations_involved": [
+        "Ağsu RPŞ"
+      ],
+      "events_related": [
+        "Saxlanılma",
+        "Məhkəmə qərarı"
+      ],
+      "evidence_sentences": [
+        "Q. Piriyev barəsində toplanmış materiallar baxılması üçün məhkəməyə göndərilib və o, 23 sutka inzibati qaydada həbs olunub"
+      ]
+    }
+  ]
+}

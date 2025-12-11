@@ -1,0 +1,49 @@
+{
+  "article_id": 43,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251211090822847-Xezer-denizinde-zelzele-qeyde-alinib",
+  "title": "Xəzər dənizində zəlzələ qeydə alınıb",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Respublika Seysmoloji Xidmət Mərkəzi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu barədə Respublika Seysmoloji Xidmət Mərkəzi məlumat yayıb"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Xəzər dənizi",
+        "country": null,
+        "evidence_sentences": [
+          "Xəzər dənizində zəlzələ qeydə alınıb"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Zəlzələ",
+      "description": "Xəzər dənizində 3,8 maqnitudalı zəlzələ baş verib, ocağı 72 kilometr dərinlikdə yerləşib.",
+      "date": "yerli vaxtla saat 04:31",
+      "location": "Xəzər dənizi",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Respublika Seysmoloji Xidmət Mərkəzi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Məlumata görə, yerli vaxtla saat 04:31-də qeydə alınan zəlzələnin maqnitudası 3,8 olub.",
+        "Zəlzələnin ocağı 72 kilometr dərinlikdə yerləşib."
+      ]
+    }
+  ],
+  "risks": []
+}

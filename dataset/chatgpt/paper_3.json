@@ -1,0 +1,197 @@
+{
+  "article_id": 3,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/azerbaycan-biznesinin-inkisafi-fondu-sehmdar-cemiyyetine-cevrilib",
+  "title": "Azərbaycan Biznesinin İnkişafı Fondu səhmdar cəmiyyətinə çevrilib",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Prezidenti",
+        "role_in_story": "Azərbaycan Biznesinin İnkişafı Fondunun yenidən təşkil edilməsi barədə fərman imzalayan dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyev Azərbaycan Biznesinin İnkişafı Fondunun yenidən təşkil edilməsi və bununla əlaqədar bəzi fərmanlarında dəyişiklik edilməsi haqqında fərman imzalayıb.",
+          "Nazirlər Kabineti fərmanı nəzərə almaqla, normativ hüquqi aktların təkmilləşdirilməsi ilə bağlı təkliflərini üç ay müddətində hazırlayıb dövlət başçısına təqdim etməli, ərmandan irəli gələn digər məsələləri həll etməlidir.",
+          "Nazirlik ... iqtisadiyyatın tələbləri nəzərə alınmaqla, ölkə Prezidentinin 23 dekabr 2024-cü il tarixli fərmanı ilə təsdiq edilmiş \"Azərbaycan Biznesinin İnkişafı Fondunun vəsaitindən istifadə Qaydası\"nın 1.3.1-ci yarımbəndində göstərilən güzəştli şərtlərlə digər maliyyələşmə mexanizmlərinin tətbiqi imkanlarını öyrənsin və nəticəsindən asılı olaraq təkliflərini Nazirlər Kabinetinə təqdim etməli, fərmandan irəli gələn digər məsələlərin həlli üçün zəruri tədbirlər görməlidir."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Biznesinin İnkişafı Fondu",
+        "org_type": "dövlət fondu, publik hüquqi şəxs",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyev Azərbaycan Biznesinin İnkişafı Fondunun yenidən təşkil edilməsi və bununla əlaqədar bəzi fərmanlarında dəyişiklik edilməsi haqqında fərman imzalayıb.",
+          "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC eyni adlı publik hüquqi şəxsin hüquqi varisidir, onun hüquq və öhdəlikləri, habelə əmlakı Cəmiyyətə keçir.",
+          "Nazirlik ... Cəmiyyət \"Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında\" qanunla müəyyən edilmiş qaydada dövlət qeydiyyatına alındığı gündən1ay müddətində Fondun balansında olan dövlət əmlakının Cəmiyyətin balansına verilməsi ilə bağlı tədbirlər görməli, iqtisadiyyatın tələbləri nəzərə alınmaqla, ölkə Prezidentinin 23 dekabr 2024-cü il tarixli fərmanı ilə təsdiq edilmiş \"Azərbaycan Biznesinin İnkişafı Fondunun vəsaitindən istifadə Qaydası\"nın 1.3.1-ci yarımbəndində göstərilən güzəştli şərtlərlə digər maliyyələşmə mexanizmlərinin tətbiqi imkanlarını öyrənsin və nəticəsindən asılı olaraq təkliflərini Nazirlər Kabinetinə təqdim etməli, fərmandan irəli gələn digər məsələlərin həlli üçün zəruri tədbirlər görməlidir."
+        ]
+      },
+      {
+        "name": "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC",
+        "org_type": "dövlətə məxsus kommersiya hüquqi şəxs, səhmdar cəmiyyəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, fərmana əsasən, İqtisadiyyat Nazirliyinin tabeliyindəki Fond ASC-yə çevrilmə yolu ilə yenidən təşkil edilib, eləcə də onun Nizamnaməsi təsdiqlənib.",
+          "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC eyni adlı publik hüquqi şəxsin hüquqi varisidir, onun hüquq və öhdəlikləri, habelə əmlakı Cəmiyyətə keçir.",
+          "Cəmiyyət iqtisadiyyatın qeyri-neft/qaz sektorunun inkişafını dəstəkləyən, sahibkarlığın maliyyə təminatını gücləndirən, investisiyaların təşviqi və sahibkarlığa dəstək mexanizmlərinin inkişafını təmin edən və vəsaitini müəyyən olunmuş qaydada yerləşdirməklə dövlətin iqtisadi inkişaf prioritetlərinə xidmət edən dövlətə məxsus kommersiya hüquqi şəxsidir.",
+          "Cəmiyyətin fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirmək üçün sədr də daxil olmaqla5üzvdən ibarət Müşahidə Şurası yaradılır."
+        ]
+      },
+      {
+        "name": "İqtisadiyyat Nazirliyi",
+        "org_type": "nazirlik, mərkəzi icra hakimiyyəti orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, fərmana əsasən, İqtisadiyyat Nazirliyinin tabeliyindəki Fond ASC-yə çevrilmə yolu ilə yenidən təşkil edilib, eləcə də onun Nizamnaməsi təsdiqlənib.",
+          "Nazirlik Cəmiyyətin dövlət qeydiyyatına alınması üçün3gün müddətində \"Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında\" qanunla müəyyən edilmiş qaydada tədbirlər görməli, Cəmiyyət \"Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında\" qanunla müəyyən edilmiş qaydada dövlət qeydiyyatına alındığı gündən1ay müddətində Fondun balansında olan dövlət əmlakının Cəmiyyətin balansına verilməsi ilə bağlı tədbirlər görməli, iqtisadiyyatın tələbləri nəzərə alınmaqla, ölkə Prezidentinin 23 dekabr 2024-cü il tarixli fərmanı ilə təsdiq edilmiş \"Azərbaycan Biznesinin İnkişafı Fondunun vəsaitindən istifadə Qaydası\"nın 1.3.1-ci yarımbəndində göstərilən güzəştli şərtlərlə digər maliyyələşmə mexanizmlərinin tətbiqi imkanlarını öyrənsin və nəticəsindən asılı olaraq təkliflərini Nazirlər Kabinetinə təqdim etməli, fərmandan irəli gələn digər məsələlərin həlli üçün zəruri tədbirlər görməlidir."
+        ]
+      },
+      {
+        "name": "Nazirlər Kabineti",
+        "org_type": "dövlət orqanı, hökumət",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Nazirlər Kabineti fərmanı nəzərə almaqla, normativ hüquqi aktların təkmilləşdirilməsi ilə bağlı təkliflərini üç ay müddətində hazırlayıb dövlət başçısına təqdim etməli, ərmandan irəli gələn digər məsələləri həll etməlidir.",
+          "Nazirlik ... iqtisadiyyatın tələbləri nəzərə alınmaqla, ölkə Prezidentinin 23 dekabr 2024-cü il tarixli fərmanı ilə təsdiq edilmiş \"Azərbaycan Biznesinin İnkişafı Fondunun vəsaitindən istifadə Qaydası\"nın 1.3.1-ci yarımbəndində göstərilən güzəştli şərtlərlə digər maliyyələşmə mexanizmlərinin tətbiqi imkanlarını öyrənsin və nəticəsindən asılı olaraq təkliflərini Nazirlər Kabinetinə təqdim etməli, fərmandan irəli gələn digər məsələlərin həlli üçün zəruri tədbirlər görməlidir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Prezident İlham Əliyev Azərbaycan Biznesinin İnkişafı Fondunun yenidən təşkil edilməsi və bununla əlaqədar bəzi fərmanlarında dəyişiklik edilməsi haqqında fərman imzalayıb.",
+          "Cəmiyyət iqtisadiyyatın qeyri-neft/qaz sektorunun inkişafını dəstəkləyən, sahibkarlığın maliyyə təminatını gücləndirən, investisiyaların təşviqi və sahibkarlığa dəstək mexanizmlərinin inkişafını təmin edən və vəsaitini müəyyən olunmuş qaydada yerləşdirməklə dövlətin iqtisadi inkişaf prioritetlərinə xidmət edən dövlətə məxsus kommersiya hüquqi şəxsidir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "yenidən_təşkilat",
+      "description": "Azərbaycan Biznesinin İnkişafı Fondu İqtisadiyyat Nazirliyinin tabeliyində ASC-yə çevrilmə yolu ilə yenidən təşkil edilib və yeni Nizamnamə təsdiqlənib.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Biznesinin İnkişafı Fondu",
+        "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC",
+        "İqtisadiyyat Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Prezident İlham Əliyev Azərbaycan Biznesinin İnkişafı Fondunun yenidən təşkil edilməsi və bununla əlaqədar bəzi fərmanlarında dəyişiklik edilməsi haqqında fərman imzalayıb.",
+        "xəbər verir ki, fərmana əsasən, İqtisadiyyat Nazirliyinin tabeliyindəki Fond ASC-yə çevrilmə yolu ilə yenidən təşkil edilib, eləcə də onun Nizamnaməsi təsdiqlənib.",
+        "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC eyni adlı publik hüquqi şəxsin hüquqi varisidir, onun hüquq və öhdəlikləri, habelə əmlakı Cəmiyyətə keçir."
+      ]
+    },
+    {
+      "event_type": "idarəetmə_strukturunun_yaradılması",
+      "description": "Cəmiyyətin fəaliyyətinə ümumi rəhbərliyi həyata keçirmək üçün Müşahidə Şurası və cari rəhbərliyi həyata keçirmək üçün İdarə Heyəti formalaşdırılır.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Cəmiyyətin fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirmək üçün sədr də daxil olmaqla5üzvdən ibarət Müşahidə Şurası yaradılır.",
+        "Cəmiyyətin fəaliyyətinə cari rəhbərliyi Şuranın vəzifəyə təyin və vəzifədən azad etdiyi sədr, onun4müavinindən ibarət İdarə Heyəti həyata keçirir."
+      ]
+    },
+    {
+      "event_type": "səlahiyyətlərin_müəyyənləşdirilməsi",
+      "description": "Cəmiyyətin ümumi yığıncağının səlahiyyətləri nizamnamənin təsdiqi, Müşahidə Şurasının formalaşdırılması və iri əqdlərlə bağlı qərarların qəbulu kimi məsələlər üzrə müəyyən edilib.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Cəmiyyətin ümumi yığıncağının səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilib:",
+        "- Cəmiyyətin nizamnaməsinin təsdiqi və nizamnamə kapitalının miqdarının müəyyən edilməsi, onlarda dəyişiklik edilməsi;",
+        "- Cəmiyyətin Müşahidə Şurasının sədrinin və digər üzvlərinin vəzifəyə təyin və vəzifədən azad edilməsi;",
+        "- Cəmiyyətin xalis aktivlərinin dəyərinin25%-dən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin), eləcə də müstəqil auditorun rəyi ilə aidiyyəti şəxslə dəyəri Cəmiyyətin aktivlərinin5%-ni və daha çox hissəsini təşkil edən əqdin bağlanılması haqqında qərar qəbul edilməsi;"
+      ]
+    },
+    {
+      "event_type": "keçid_dövrlü_fəaliyyət",
+      "description": "Cəmiyyət dövlət qeydiyyatına alındığı günə qədər eyni adlı publik hüquqi şəxs fəaliyyətini davam etdirəcək.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Biznesinin İnkişafı Fondu",
+        "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Cəmiyyət \"Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında\" qanunla müəyyən edilmiş qaydada dövlət qeydiyyatına alındığı günə qədər eyni adlı publik hüquqi şəxs fəaliyyətini davam etdirəcək."
+      ]
+    },
+    {
+      "event_type": "hökumətə_tapşırıqlar",
+      "description": "Nazirlər Kabinetinə normativ hüquqi aktların təkmilləşdirilməsi ilə bağlı təkliflərin hazırlanması və fərmandan irəli gələn digər məsələlərin həlli tapşırılıb.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Nazirlər Kabineti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Nazirlər Kabineti fərmanı nəzərə almaqla, normativ hüquqi aktların təkmilləşdirilməsi ilə bağlı təkliflərini üç ay müddətində hazırlayıb dövlət başçısına təqdim etməli, ərmandan irəli gələn digər məsələləri həll etməlidir."
+      ]
+    },
+    {
+      "event_type": "icra_tədirləri",
+      "description": "İqtisadiyyat Nazirliyi Cəmiyyətin dövlət qeydiyyatına alınması, Fondun balansındakı dövlət əmlakının Cəmiyyətə verilməsi və digər maliyyələşmə mexanizmlərinin tətbiqi imkanlarının öyrənilməsi üzrə tədbirlər görməlidir.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "İqtisadiyyat Nazirliyi",
+        "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC",
+        "Azərbaycan Biznesinin İnkişafı Fondu",
+        "Nazirlər Kabineti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Nazirlik Cəmiyyətin dövlət qeydiyyatına alınması üçün3gün müddətində \"Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında\" qanunla müəyyən edilmiş qaydada tədbirlər görməli, Cəmiyyət \"Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında\" qanunla müəyyən edilmiş qaydada dövlət qeydiyyatına alındığı gündən1ay müddətində Fondun balansında olan dövlət əmlakının Cəmiyyətin balansına verilməsi ilə bağlı tədbirlər görməli, iqtisadiyyatın tələbləri nəzərə alınmaqla, ölkə Prezidentinin 23 dekabr 2024-cü il tarixli fərmanı ilə təsdiq edilmiş \"Azərbaycan Biznesinin İnkişafı Fondunun vəsaitindən istifadə Qaydası\"nın 1.3.1-ci yarımbəndində göstərilən güzəştli şərtlərlə digər maliyyələşmə mexanizmlərinin tətbiqi imkanlarını öyrənsin və nəticəsindən asılı olaraq təkliflərini Nazirlər Kabinetinə təqdim etməli, fərmandan irəli gələn digər məsələlərin həlli üçün zəruri tədbirlər görməlidir."
+      ]
+    },
+    {
+      "event_type": "normativ_aktın_qəbuluna_istinad",
+      "description": "Məqalədə ölkə Prezidentinin 23 dekabr 2024-cü il tarixli fərmanı ilə təsdiq edilmiş \"Azərbaycan Biznesinin İnkişafı Fondunun vəsaitindən istifadə Qaydası\"na istinad edilir.",
+      "date": "2024-12-23",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Biznesinin İnkişafı Fondu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Nazirlik ... iqtisadiyyatın tələbləri nəzərə alınmaqla, ölkə Prezidentinin 23 dekabr 2024-cü il tarixli fərmanı ilə təsdiq edilmiş \"Azərbaycan Biznesinin İnkişafı Fondunun vəsaitindən istifadə Qaydası\"nın 1.3.1-ci yarımbəndində göstərilən güzəştli şərtlərlə digər maliyyələşmə mexanizmlərinin tətbiqi imkanlarını öyrənsin və nəticəsindən asılı olaraq təkliflərini Nazirlər Kabinetinə təqdim etməli, fərmandan irəli gələn digər məsələlərin həlli üçün zəruri tədbirlər görməlidir."
+      ]
+    }
+  ],
+  "risks": []
+}

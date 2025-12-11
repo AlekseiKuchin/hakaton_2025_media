@@ -1,0 +1,155 @@
+{
+  "article_id": 112,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251206113124407-Azerbaycan-ve-Latviya-arasinda-sehiyye-sahesinde-emekdashliq-imkanlari-muzakire-olunub",
+  "title": "Azərbaycan və Latviya arasında səhiyyə sahəsində əməkdaşlıq imkanları müzakirə olunub",
+  "entities": {
+    "persons": [
+      {
+        "name": "Teymur Musayev",
+        "position": "səhiyyə naziri",
+        "role_in_story": "nümayəndə heyətinin rəhbəri",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bununla bağlı danışıqlar səhiyyə naziri Teymur Musayevin rəhbərlik etdiyi nümayəndə heyətinin Latviyaya səfəri çərçivəsində baş tutub."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Riqa Beynəlxalq İqtisadiyyat və Biznes İdarəçiliyi Məktəbi (RISEBA)",
+        "org_type": "ali təhsil ocağı",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan nümayəndə heyəti Riqa Beynəlxalq İqtisadiyyat və Biznes İdarəçiliyi Məktəbinin (RISEBA) rəhbərliyi ilə görüşüb."
+        ]
+      },
+      {
+        "name": "Riqa Şərq Universiteti Xəstəxanası",
+        "org_type": "xəstəxana",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Riqa Şərq Universitetii Xəstəxanasının Təcili yardım və pasiyent qəbulu klinikası, eləcə də Travmatologiya və Ortopediya Xəstəxanasına da baş çəkilib."
+        ]
+      },
+      {
+        "name": "Travmatologiya və Ortopediya Xəstəxanası",
+        "org_type": "xəstəxana",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Riqa Şərq Universitetii Xəstəxanasının Təcili yardım və pasiyent qəbulu klinikası, eləcə də Travmatologiya və Ortopediya Xəstəxanasına da baş çəkilib."
+        ]
+      },
+      {
+        "name": "Grindeks",
+        "org_type": "əczaçılıq şirkəti",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Həmçinin Latviyanın \"Grindeks\" aparıcı əczaçılıq şirkətinin fəaliyyəti ilə tanışlıq baş tutub."
+        ]
+      },
+      {
+        "name": "Riqa Stradinş Universitetinin Tibb Təhsil Texnologiyaları Mərkəzi",
+        "org_type": "tibbi təhsil mərkəzi",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Riqa Stradinş Universitetinin Tibb Təhsil Texnologiyaları Mərkəzi, Latviya Universitetinin Tibb və Həyat Elmləri fakültəsi, eləcə də Uşaq Klinik Universitet Xəstəxanasında görüşlər keçirilib."
+        ]
+      },
+      {
+        "name": "Latviya Universitetinin Tibb və Həyat Elmləri fakültəsi",
+        "org_type": "universitet fakültəsi",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Riqa Stradinş Universitetinin Tibb Təhsil Texnologiyaları Mərkəzi, Latviya Universitetinin Tibb və Həyat Elmləri fakültəsi, eləcə də Uşaq Klinik Universitet Xəstəxanasında görüşlər keçirilib."
+        ]
+      },
+      {
+        "name": "Uşaq Klinik Universitet Xəstəxanası",
+        "org_type": "xəstəxana",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Riqa Stradinş Universitetinin Tibb Təhsil Texnologiyaları Mərkəzi, Latviya Universitetinin Tibb və Həyat Elmləri fakültəsi, eləcə də Uşaq Klinik Universitet Xəstəxanasında görüşlər keçirilib."
+        ]
+      },
+      {
+        "name": "E. Qulbis laboratoriyası",
+        "org_type": "laboratoriya",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Nümayəndə heyəti E. Qulbis laboratoriyasında Latviya Tibb İşəgötürənləri Assosiasiyasının (VADDA) rəhbərliyi ilə görüşüb."
+        ]
+      },
+      {
+        "name": "Latviya Tibb İşəgötürənləri Assosiasiyası (VADDA)",
+        "org_type": "assosiasiya",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Nümayəndə heyəti E. Qulbis laboratoriyasında Latviya Tibb İşəgötürənləri Assosiasiyasının (VADDA) rəhbərliyi ilə görüşüb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycan və Latviya arasında tibbi təhsilin modernləşdirilməsi, simulyasiya mərkəzlərində birgə təlimlər, pediatriya sahəsində elmi və klinik əməkdaşlıq imkanları müzakirə olunub."
+        ]
+      },
+      {
+        "name": "Latviya",
+        "country": "Latviya",
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bununla bağlı danışıqlar səhiyyə naziri Teymur Musayevin rəhbərlik etdiyi nümayəndə heyətinin Latviyaya səfəri çərçivəsində baş tutub."
+        ]
+      },
+      {
+        "name": "Riqa",
+        "country": "Latviya",
+        "evidence_sentences": [
+          "Azərbaycan nümayəndə heyəti Riqa Beynəlxalq İqtisadiyyat və Biznes İdarəçiliyi Məktəbinin (RISEBA) rəhbərliyi ilə görüşüb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "rəsmi_səfər",
+      "description": "Səhiyyə naziri Teymur Musayevin rəhbərlik etdiyi Azərbaycan nümayəndə heyətinin Latviyaya səfəri və səhiyyə sahəsində əməkdaşlıq imkanlarının müzakirəsi",
+      "date": null,
+      "location": "Latviya",
+      "participants_persons": [
+        "Teymur Musayev"
+      ],
+      "participants_organizations": [
+        "Riqa Beynəlxalq İqtisadiyyat və Biznes İdarəçiliyi Məktəbi (RISEBA)",
+        "Riqa Şərq Universiteti Xəstəxanası",
+        "Travmatologiya və Ortopediya Xəstəxanası",
+        "Grindeks",
+        "Riqa Stradinş Universitetinin Tibb Təhsil Texnologiyaları Mərkəzi",
+        "Latviya Universitetinin Tibb və Həyat Elmləri fakültəsi",
+        "Uşaq Klinik Universitet Xəstəxanası",
+        "E. Qulbis laboratoriyası",
+        "Latviya Tibb İşəgötürənləri Assosiasiyası (VADDA)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "1news.azxəbər verir ki, bununla bağlı danışıqlar səhiyyə naziri Teymur Musayevin rəhbərlik etdiyi nümayəndə heyətinin Latviyaya səfəri çərçivəsində baş tutub.",
+        "Səfər çərçivəsində nümayəndə heyəti Latviyanın aparıcı tibb müəssisələri, elmi-tədqiqat mərkəzləri və ali təhsil ocaqlarının fəaliyyəti ilə də tanış olub."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,128 @@
+{
+  "article_id": 128,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251204090105211-Paytaxtda-sixliq-mushahide-olunan-kuche-ve-prospektler",
+  "title": "Paytaxtda sıxlıq müşahidə olunan küçə və prospektlər",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Daxili İşlər Nazirliyi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu barədə Daxili İşlər Nazirliyinin Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) məlumat yayıb."
+        ]
+      },
+      {
+        "name": "Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM)",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu barədə Daxili İşlər Nazirliyinin Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) məlumat yayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Paytaxtda sıxlıq müşahidə olunan küçə və prospektlər açıqlanıb."
+        ]
+      },
+      {
+        "name": "Bakı-Sumqayıt şosesi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakı-Sumqayıt şosesi, \"20 Yanvar\" metro stansiyası istiqamətində"
+        ]
+      },
+      {
+        "name": "Ziya Bünyadov prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Ziya Bünyadov prospekti, Müzəffər Nərimanov küçəsi ilə kəsişmədən \"20 Yanvar\" metro stansiyası istiqamətində"
+        ]
+      },
+      {
+        "name": "Binəqədi şosesi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Binəqədi şosesi, \"Azadlıq prospekti\" metro stansiyası istiqamətində"
+        ]
+      },
+      {
+        "name": "Tbilisi prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Tbilisi prospekti, \"20 Yanvar\" metro stansiyasından mərkəz istiqamətində"
+        ]
+      },
+      {
+        "name": "Azadlıq prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azadlıq prospekti, Salatın Əsgərova küçəsi ilə kəsişmədən Dilarə Əliyeva küçəsi ilə kəsişməyə qədər"
+        ]
+      },
+      {
+        "name": "Heydər Əliyev prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Heydər Əliyev prospekti, əsas yol, mərkəz istiqamətində"
+        ]
+      },
+      {
+        "name": "Atatürk prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Atatürk prospekti, Ziya Bünyadov prospekti istiqamətində sıxlıq müşahidə olunur."
+        ]
+      },
+      {
+        "name": "Alı Mustafayev küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Alı Mustafayev küçəsi, Ziya Bünyadov prospekti istiqamətində"
+        ]
+      },
+      {
+        "name": "Bakıxanov küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakıxanov küçəsi, İnşaatçılar prospekti ilə kəsişmədən \"Dədə Qorqud\" parkı istiqamətində"
+        ]
+      },
+      {
+        "name": "1-ci Göl kənarı yolu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "1-ci Göl kənarı yolu, Ziya Bünyadov prospekti istiqamətində"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Nəqliyyat sıxlığı",
+      "description": "Paytaxtın müxtəlif küçə və prospektlərində, o cümlədən Bakı-Sumqayıt şosesi, Ziya Bünyadov, Tbilisi və Heydər Əliyev prospektlərində nəqliyyat sıxlığı müşahidə olunur.",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Paytaxtda sıxlıq müşahidə olunan küçə və prospektlər açıqlanıb.",
+        "Hal-hazırda yollardakı vəziyyət: 1. Bakı-Sumqayıt şosesi... 14. Atatürk prospekti, Ziya Bünyadov prospekti istiqamətində sıxlıq müşahidə olunur."
+      ]
+    }
+  ],
+  "risks": []
+}

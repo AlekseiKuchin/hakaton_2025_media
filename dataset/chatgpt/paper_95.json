@@ -1,0 +1,81 @@
+{
+  "article_id": 95,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251209010949406-Sabah-hava-nece-olacaq-PROQNOZ",
+  "title": "Sabah hava necə olacaq? - PROQNOZ",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Milli Hidrometeorologiya Xidməti",
+        "org_type": "dövlət xidməti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Hidrometeorologiya Xidmətindən1news.az-a verilən məlumata görə, mülayim şimal-şərq küləyi əsəcək."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Hidrometeorologiya Xidmətindən1news.az-a verilən məlumata görə, mülayim şimal-şərq küləyi əsəcək."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakıda və Abşeron yarımadasında dekabrın 10-da arabir leysan xarakterli yağış yağacağı, bəzi yerlərdə intensivləşəcəyi gözlənilir."
+        ]
+      },
+      {
+        "name": "Abşeron yarımadası",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakıda və Abşeron yarımadasında dekabrın 10-da arabir leysan xarakterli yağış yağacağı, bəzi yerlərdə intensivləşəcəyi gözlənilir."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanın rayonlarında bəzi yerlərdə arabir yağıntılı olacağı, dağlıq ərazilərdə qar yağacağı gözlənilir."
+        ]
+      },
+      {
+        "name": "dağlıq ərazilər",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanın rayonlarında bəzi yerlərdə arabir yağıntılı olacağı, dağlıq ərazilərdə qar yağacağı gözlənilir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "hava_proqnozu",
+      "description": "Dekabrın 10-da Bakı, Abşeron yarımadası və Azərbaycanın rayonları üçün leysan xarakterli yağış, dağlıq ərazilərdə qar, güclənən külək və temperatur göstəriciləri barədə hava proqnozu verilir.",
+      "date": "10 dekabr",
+      "location": "Bakı, Abşeron yarımadası və Azərbaycanın rayonları",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milli Hidrometeorologiya Xidməti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bakıda və Abşeron yarımadasında dekabrın 10-da arabir leysan xarakterli yağış yağacağı, bəzi yerlərdə intensivləşəcəyi gözlənilir.",
+        "Milli Hidrometeorologiya Xidmətindən1news.az-a verilən məlumata görə, mülayim şimal-şərq küləyi əsəcək.",
+        "Azərbaycanın rayonlarında bəzi yerlərdə arabir yağıntılı olacağı, dağlıq ərazilərdə qar yağacağı gözlənilir.",
+        "Ayrı-ayrı yerlərdə leysan xarakterli intensiv olacağı, bəzi şərq rayonlarında isə bir qədər güclənəcəyi ehtimalı var."
+      ]
+    }
+  ],
+  "risks": []
+}

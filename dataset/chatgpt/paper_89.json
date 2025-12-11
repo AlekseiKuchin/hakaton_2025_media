@@ -1,0 +1,126 @@
+{
+  "article_id": 89,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251210100959183-Gencede-donerden-zeherlenen-8-shagird-mualice-uchun-eve-buraxilib",
+  "title": "Gəncədə dönərdən zəhərlənən 8 şagird müalicə üçün evə buraxılıb",
+  "entities": {
+    "persons": [
+      {
+        "name": "Abbas Səhhət",
+        "position": null,
+        "role_in_story": "xəstəxananın adını daşıyan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Ötən gün saat 21:30 radələrindən başlayaraq 5-i kişi, 3-ü qadın cinsli olmaqla 8 nəfər Gəncə Şəhər Birləşmiş Xəstəxanasının nəzdində olan Abbas Səhhət adına xəstəxananın Yoluxucu xəstəliklər şöbəsinə hospitalizasiya olunub."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Gəncə Şəhər Birləşmiş Xəstəxanası",
+        "org_type": "xəstəxana",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Ötən gün saat 21:30 radələrindən başlayaraq 5-i kişi, 3-ü qadın cinsli olmaqla 8 nəfər Gəncə Şəhər Birləşmiş Xəstəxanasının nəzdində olan Abbas Səhhət adına xəstəxananın Yoluxucu xəstəliklər şöbəsinə hospitalizasiya olunub."
+        ]
+      },
+      {
+        "name": "Abbas Səhhət adına xəstəxana",
+        "org_type": "xəstəxana",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Ötən gün saat 21:30 radələrindən başlayaraq 5-i kişi, 3-ü qadın cinsli olmaqla 8 nəfər Gəncə Şəhər Birləşmiş Xəstəxanasının nəzdində olan Abbas Səhhət adına xəstəxananın Yoluxucu xəstəliklər şöbəsinə hospitalizasiya olunub."
+        ]
+      },
+      {
+        "name": "Yoluxucu xəstəliklər şöbəsi",
+        "org_type": "xəstəxana şöbəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Ötən gün saat 21:30 radələrindən başlayaraq 5-i kişi, 3-ü qadın cinsli olmaqla 8 nəfər Gəncə Şəhər Birləşmiş Xəstəxanasının nəzdində olan Abbas Səhhət adına xəstəxananın Yoluxucu xəstəliklər şöbəsinə hospitalizasiya olunub."
+        ]
+      },
+      {
+        "name": "TƏBİB",
+        "org_type": "dövlət tibb qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azAPA-ya istinadən xəbər verir ki, bu barədə TƏBİB-dən bildirilib."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azAPA-ya istinadən xəbər verir ki, bu barədə TƏBİB-dən bildirilib."
+        ]
+      },
+      {
+        "name": "APA",
+        "org_type": "informasiya agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azAPA-ya istinadən xəbər verir ki, bu barədə TƏBİB-dən bildirilib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Gəncə",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Ötən gün saat 21:30 radələrindən başlayaraq 5-i kişi, 3-ü qadın cinsli olmaqla 8 nəfər Gəncə Şəhər Birləşmiş Xəstəxanasının nəzdində olan Abbas Səhhət adına xəstəxananın Yoluxucu xəstəliklər şöbəsinə hospitalizasiya olunub.",
+          "Gəncədə dönərdən zəhərlənən 8 şagird müalicə üçün evə buraxılıb"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "hospitalization",
+      "description": "Gəncədə dönərdən zəhərlənən, 5-i kişi, 3-ü qadın olmaqla 8 şagird Gəncə Şəhər Birləşmiş Xəstəxanasının nəzdində olan Abbas Səhhət adına xəstəxananın Yoluxucu xəstəliklər şöbəsinə hospitalizasiya olunub və onlara dəqiqləşdirilməmiş mənşəli qastroenteritlər və kolitlər diaqnozu qoyulub.",
+      "date": null,
+      "location": "Gəncə",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Gəncə Şəhər Birləşmiş Xəstəxanası",
+        "Abbas Səhhət adına xəstəxana",
+        "Yoluxucu xəstəliklər şöbəsi",
+        "TƏBİB"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Gəncədə dönərdən zəhərlənən 8 şagird müalicə üçün evə buraxılıb",
+        "Ötən gün saat 21:30 radələrindən başlayaraq 5-i kişi, 3-ü qadın cinsli olmaqla 8 nəfər Gəncə Şəhər Birləşmiş Xəstəxanasının nəzdində olan Abbas Səhhət adına xəstəxananın Yoluxucu xəstəliklər şöbəsinə hospitalizasiya olunub.",
+        "Qeyd edilib ki, dəqiqləşdirilməmiş mənşəli qastroenteritlər və kolitlər diaqnozu təyin edilən pasiyentlərə zəruri tibbi xidmətlər göstərilib."
+      ]
+    },
+    {
+      "event_type": "medical_discharge",
+      "description": "Vəziyyətləri qənaətbəxş qiymətləndirilən, dönərdən zəhərlənən 8 şagird ambulator müalicə üçün evə buraxılıb.",
+      "date": null,
+      "location": "Gəncə",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Gəncə Şəhər Birləşmiş Xəstəxanası",
+        "Abbas Səhhət adına xəstəxana",
+        "TƏBİB"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Gəncədə dönərdən zəhərlənən 8 şagird müalicə üçün evə buraxılıb",
+        "\"Vəziyyətləri qənaətbəxş qiymətləndirilən şəxslər ambulator müalicə üçün evə buraxılıblar\", - məlumatda deyilir."
+      ]
+    }
+  ],
+  "risks": []
+}

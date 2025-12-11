@@ -1,0 +1,101 @@
+{
+  "article_id": 117,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251205012744650-Novbeti-koch-karvani-Cebrayilin-Horovlu-kendine-chatib",
+  "title": "Növbəti köç karvanı Cəbrayılın Horovlu kəndinə çatıb",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Prezident",
+        "role_in_story": "Sakinlərin təşəkkür etdiyi dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Doğma yurda qayıdan sakinlər hərtərəfli dövlət qayğısı ilə əhatə olunduqlarına görə Prezident İlham Əliyevə və Birinci vitse-prezident Mehriban xanım Əliyevaya təşəkkür ediblər."
+        ]
+      },
+      {
+        "name": "Mehriban Əliyeva",
+        "position": "Birinci vitse-prezident",
+        "role_in_story": "Sakinlərin təşəkkür etdiyi dövlət rəsmisi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Doğma yurda qayıdan sakinlər hərtərəfli dövlət qayğısı ilə əhatə olunduqlarına görə Prezident İlham Əliyevə və Birinci vitse-prezident Mehriban xanım Əliyevaya təşəkkür ediblər."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Ordusu",
+        "org_type": "Silahlı Qüvvələr",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Onlar, həmçinin torpaqlarımızı işğaldan qurtaran rəşadətli Azərbaycan Ordusuna, qəhrəman əsgər və zabitlərimizə minnətdarlıqlarını bildirib..."
+        ]
+      },
+      {
+        "name": "Trend",
+        "org_type": "Xəbər agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azTrend-ə istinadən xəbər verir ki,​ Cəbrayıl rayonu Horovlu kəndi bugün 18 ailə olmaqla 66 nəfərə qucaq açıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Cəbrayıl rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "“Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərinə Böyük Qayıdışa dair I Dövlət Proqramı”na əsasən Cəbrayıl rayonu Horovlu kəndinə növbəti köç prosesi gerçəkləşib..."
+        ]
+      },
+      {
+        "name": "Horovlu kəndi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Cəbrayıl rayonu Horovlu kəndi bugün 18 ailə olmaqla 66 nəfərə qucaq açıb."
+        ]
+      },
+      {
+        "name": "Bayraq meydanı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Eyni zamanda, Bayraq meydanından bazar kompleksinə qədər gəzinti yolları salınıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Repatriation",
+      "description": "Cəbrayıl rayonunun Horovlu kəndinə 18 ailə (66 nəfər) köçürülüb.",
+      "date": "2025-12-05",
+      "location": "Horovlu kəndi, Cəbrayıl rayonu",
+      "participants_persons": [],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Cəbrayıl rayonu Horovlu kəndi bugün 18 ailə olmaqla 66 nəfərə qucaq açıb."
+      ]
+    },
+    {
+      "event_type": "Construction",
+      "description": "Horovlu kəndində evlərin, məktəbin, uşaq bağçasının və digər infrastruktur obyektlərinin tikintisi və bərpası.",
+      "date": null,
+      "location": "Horovlu kəndi",
+      "participants_persons": [],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Birinci mərhələdə 94 hektar ərazidə 334 fərdi ev inşa edilib.",
+        "624 şagird yerlik məktəb binasının, 220 yerlik körpələr evi-uşaq bağçasının... tikintisi həyata keçirilib."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,61 @@
+{
+  "article_id": 16,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/orxan-memmedov-texnologiya-tehlukesizliyi-guclendirdiyi-qeder-yeni-riskler-de-yaradir",
+  "title": "Orxan Məmmədov: \"Texnologiya təhlükəsizliyi gücləndirdiyi qədər yeni risklər də yaradır\"",
+  "entities": {
+    "persons": [
+      {
+        "name": "Orxan Məmmədov",
+        "position": "İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyinin İdarə Heyətinin sədri",
+        "role_in_story": "Müsahib/Məruzəçi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bunu İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyinin İdarə Heyətinin sədri Orxan Məmmədov \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "İqtisadiyyat Nazirliyi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bunu İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyinin İdarə Heyətinin sədri Orxan Məmmədov..."
+        ]
+      },
+      {
+        "name": "Kiçik və Orta Biznesin İnkişafı Agentliyi",
+        "org_type": "Dövlət agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bunu İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyinin İdarə Heyətinin sədri Orxan Məmmədov..."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "Konfrans/Tədbir",
+      "description": "Sənaye Təhlükəsizliyi Zirvəsi 2025",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "Orxan Məmmədov"
+      ],
+      "participants_organizations": [
+        "Kiçik və Orta Biznesin İnkişafı Agentliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Orxan Məmmədov \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib."
+      ]
+    }
+  ],
+  "risks": []
+}

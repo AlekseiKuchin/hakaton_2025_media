@@ -1,0 +1,84 @@
+{
+  "article_id": 7,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/azerbaycan-boyuk-britaniya-ile-iqtisadi-emekdasligi-muzakire-edib",
+  "title": "Azərbaycan Böyük Britaniya ilə iqtisadi əməkdaşlığı müzakirə edib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Mikayıl Cabbarov",
+        "position": "iqtisadiyyat naziri",
+        "role_in_story": "Azərbaycan və Böyük Britaniya arasında iqtisadi əməkdaşlıq barədə məlumat verən rəsmi şəxs, görüşün iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu iqtisadiyyat naziri Mikayıl Cabbarov \"X\" sosial şəbəkəsindəki hesabında bildirib.",
+          "\"Birləşmiş Krallıqla iqtisadi əməkdaşlığın gündəmində olan prioritet fəaliyyət istiqamətləri, biznes, investisiya və ticarət tərəfdaşlığının gücləndirilməsi, enerji, yüksək texnologiyalar və rəqəmsal transformasiya sahələrində birgə fəaliyyətin təşviqi imkanları barədə fikirlərimizi bölüşdük\", - deyə o qeyd edib."
+        ]
+      },
+      {
+        "name": "Lord Con Alderdays",
+        "position": "Böyük Britaniyanın Baş nazirinin Azərbaycan və Mərkəzi Asiya ölkələri üzrə ticarət elçisi",
+        "role_in_story": "Azərbaycanı ziyarət edən və iqtisadi əməkdaşlığın müzakirəsində iştirak edən ticarət elçisi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "\"Böyük Britaniyanın Baş nazirinin Azərbaycan və Mərkəzi Asiya ölkələri üzrə ticarət elçisi cənab Lord Con Alderdaysı ölkəmizdə qarşılamaqdan məmnun olduq."
+        ]
+      }
+    ],
+    "organizations": [],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycan və Böyük Britaniya arasında iqtisadi əməkdaşlıq müzakirə edilib.",
+          "\"Böyük Britaniyanın Baş nazirinin Azərbaycan və Mərkəzi Asiya ölkələri üzrə ticarət elçisi cənab Lord Con Alderdaysı ölkəmizdə qarşılamaqdan məmnun olduq."
+        ]
+      },
+      {
+        "name": "Böyük Britaniya",
+        "country": "Böyük Britaniya",
+        "evidence_sentences": [
+          "Azərbaycan və Böyük Britaniya arasında iqtisadi əməkdaşlıq müzakirə edilib.",
+          "\"Böyük Britaniyanın Baş nazirinin Azərbaycan və Mərkəzi Asiya ölkələri üzrə ticarət elçisi cənab Lord Con Alderdaysı ölkəmizdə qarşılamaqdan məmnun olduq."
+        ]
+      },
+      {
+        "name": "Mərkəzi Asiya",
+        "country": null,
+        "evidence_sentences": [
+          "\"Böyük Britaniyanın Baş nazirinin Azərbaycan və Mərkəzi Asiya ölkələri üzrə ticarət elçisi cənab Lord Con Alderdaysı ölkəmizdə qarşılamaqdan məmnun olduq."
+        ]
+      },
+      {
+        "name": "Birləşmiş Krallıq",
+        "country": "Böyük Britaniya",
+        "evidence_sentences": [
+          "\"Birləşmiş Krallıqla iqtisadi əməkdaşlığın gündəmində olan prioritet fəaliyyət istiqamətləri, biznes, investisiya və ticarət tərəfdaşlığının gücləndirilməsi, enerji, yüksək texnologiyalar və rəqəmsal transformasiya sahələrində birgə fəaliyyətin təşviqi imkanları barədə fikirlərimizi bölüşdük\", - deyə o qeyd edib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "iqtisadi əməkdaşlıq müzakirəsi",
+      "description": "Azərbaycan və Böyük Britaniya arasında iqtisadi əməkdaşlığın prioritet istiqamətləri, biznes, investisiya, ticarət tərəfdaşlığı, enerji, yüksək texnologiyalar və rəqəmsal transformasiya sahələrində birgə fəaliyyət imkanları müzakirə edilib.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Mikayıl Cabbarov",
+        "Lord Con Alderdays"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan və Böyük Britaniya arasında iqtisadi əməkdaşlıq müzakirə edilib.",
+        "\"Böyük Britaniyanın Baş nazirinin Azərbaycan və Mərkəzi Asiya ölkələri üzrə ticarət elçisi cənab Lord Con Alderdaysı ölkəmizdə qarşılamaqdan məmnun olduq.",
+        "\"Birləşmiş Krallıqla iqtisadi əməkdaşlığın gündəmində olan prioritet fəaliyyət istiqamətləri, biznes, investisiya və ticarət tərəfdaşlığının gücləndirilməsi, enerji, yüksək texnologiyalar və rəqəmsal transformasiya sahələrində birgə fəaliyyətin təşviqi imkanları barədə fikirlərimizi bölüşdük\", - deyə o qeyd edib."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,97 @@
+{
+  "article_id": 28,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128459.html",
+  "title": "Sahibə Qafarova Lord Olderdaysla iqtisadi və parlamentlərarası əməkdaşlığı müzakirə edib (FOTO)",
+  "entities": {
+    "persons": [
+      {
+        "name": "Sahibə Qafarova",
+        "position": "Milli Məclisin sədri",
+        "role_in_story": "Böyük Britaniyanın ticarət elçisi ilə görüşən və müzakirələr aparan rəsmi şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Məclisin sədri Sahibə Qafarova dekabrın 10-da ölkəmizdə səfərdə olan Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığının Azərbaycan Respublikası üzrə ticarət elçisi Lord Olderdaysla görüşüb."
+        ]
+      },
+      {
+        "name": "Lord Olderdays",
+        "position": "Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığının Azərbaycan Respublikası üzrə ticarət elçisi",
+        "role_in_story": "Azərbaycana səfər edən və əməkdaşlıq məsələlərini müzakirə edən qonaq",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Məclisin sədri Sahibə Qafarova dekabrın 10-da ölkəmizdə səfərdə olan Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığının Azərbaycan Respublikası üzrə ticarət elçisi Lord Olderdaysla görüşüb."
+        ]
+      },
+      {
+        "name": "İlham Əliyev",
+        "position": "Prezident",
+        "role_in_story": "İkitərəfli münasibətlərin inkişafında səfərləri vurğulanan dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin Birləşmiş Krallığa səfərlərinin... ikitərəfli əməkdaşlıq gündəliyi baxımından önəmi diqqətə çatdırılıb."
+        ]
+      },
+      {
+        "name": "Kir Starmer",
+        "position": "Birləşmiş Krallığın Baş naziri",
+        "role_in_story": "COP29-da iştirak üçün Azərbaycana səfəri xatırlanan rəsmi şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Birləşmiş Krallığın Baş naziri Kir Starmerin ötən il COP29-da iştirak üçün ölkəmizə səfərinin ikitərəfli əməkdaşlıq gündəliyi baxımından önəmi diqqətə çatdırılıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Milli Məclis",
+        "org_type": "Dövlət orqanı (Parlament)",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Məclisin sədri Sahibə Qafarova dekabrın 10-da ölkəmizdə səfərdə olan... Lord Olderdaysla görüşüb.",
+          "Bildirilib ki, Milli Məclisin Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığı ilə parlamentlərarası əlaqələr üzrə işçi qrupu ən böyük qruplardan biridir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Milli Məclisin sədri Sahibə Qafarova dekabrın 10-da ölkəmizdə səfərdə olan...",
+          "Qonaq Azərbaycanın olduqca əlverişli geostrateji mövqeyi... barədə fikirlərini bölüşüb."
+        ]
+      },
+      {
+        "name": "Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığı",
+        "country": "Böyük Britaniya",
+        "evidence_sentences": [
+          "Milli Məclisin sədri Sahibə Qafarova dekabrın 10-da ölkəmizdə səfərdə olan Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığının Azərbaycan Respublikası üzrə ticarət elçisi Lord Olderdaysla görüşüb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Rəsmi görüş",
+      "description": "Milli Məclisin sədri Sahibə Qafarova ilə Böyük Britaniyanın ticarət elçisi Lord Olderdays arasında iqtisadi və parlamentlərarası əməkdaşlığın müzakirəsi.",
+      "date": "10 dekabr",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Sahibə Qafarova",
+        "Lord Olderdays"
+      ],
+      "participants_organizations": [
+        "Milli Məclis"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Milli Məclisin sədri Sahibə Qafarova dekabrın 10-da ölkəmizdə səfərdə olan Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığının Azərbaycan Respublikası üzrə ticarət elçisi Lord Olderdaysla görüşüb."
+      ]
+    }
+  ],
+  "risks": []
+}

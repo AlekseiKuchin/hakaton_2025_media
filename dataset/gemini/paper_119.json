@@ -1,0 +1,122 @@
+{
+  "article_id": 119,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251205124311717-Evveller-quldurluq-etdiyi-uchun-mehkum-olunmush-shexs-bu-defe-22-kq-narkotikle-saxlanilib-VIDEO",
+  "title": "Əvvəllər quldurluq etdiyi üçün məhkum olunmuş şəxs bu dəfə 22 kq narkotiklə saxlanılıb - VİDEO",
+  "entities": {
+    "persons": [
+      {
+        "name": "Etibar Həsənov",
+        "position": null,
+        "role_in_story": "Saxlanılan şəxs, əvvəllər məhkum olunmuş",
+        "risk_types": [
+          "criminal_ties",
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Əməliyyat zamanı əvvəllər quldurluq cinayətinə görə məhkum olunmuş 37 yaşlı Etibar Həsənov saxlanılıb.",
+          "E.Həsənov barəsində məhkəmənin qərarı ilə həbs qətimkan tədbiri seçilib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Daxili İşlər Nazirliyi",
+        "org_type": "Government/Law Enforcement",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu barədə Daxili İşlər Nazirliyinin Mətbuat xidmətindən bildirilib."
+        ]
+      },
+      {
+        "name": "Baş Narkotiklərlə Mübarizə İdarəsi",
+        "org_type": "Law Enforcement",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "DİN-in Baş Narkotiklərlə Mübarizə İdarəsinin əməkdaşları tərəfindən həyata keçirilən növbəti əməliyyat zamanı külli miqdarda narkotik vasitənin Abşeron rayonunda qanunsuz dövriyyəyə buraxılmasının qarşısı alınıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Abşeron rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "külli miqdarda narkotik vasitənin Abşeron rayonunda qanunsuz dövriyyəyə buraxılmasının qarşısı alınıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Arrest/Operation",
+      "description": "DİN əməkdaşları tərəfindən keçirilən əməliyyat zamanı Etibar Həsənov saxlanılıb və ondan 22 kq narkotik aşkarlanıb.",
+      "date": null,
+      "location": "Abşeron rayonu",
+      "participants_persons": [
+        "Etibar Həsənov"
+      ],
+      "participants_organizations": [
+        "Daxili İşlər Nazirliyi",
+        "Baş Narkotiklərlə Mübarizə İdarəsi"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Əməliyyat zamanı əvvəllər quldurluq cinayətinə görə məhkum olunmuş 37 yaşlı Etibar Həsənov saxlanılıb.",
+        "Ondan 22 kq tərkibinə zərərli maddələr əlavə edilmiş marixuana aşkarlanıb."
+      ]
+    },
+    {
+      "event_type": "Legal Ruling",
+      "description": "Etibar Həsənov barəsində məhkəmə qərarı ilə həbs qətimkan tədbiri seçilib.",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "Etibar Həsənov"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "E.Həsənov barəsində məhkəmənin qərarı ilə həbs qətimkan tədbiri seçilib."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "criminal_ties",
+      "description": "Saxlanılan şəxs əvvəllər quldurluq cinayətinə görə məhkum olunub.",
+      "persons_involved": [
+        "Etibar Həsənov"
+      ],
+      "organizations_involved": [],
+      "events_related": [],
+      "evidence_sentences": [
+        "Əməliyyat zamanı əvvəllər quldurluq cinayətinə görə məhkum olunmuş 37 yaşlı Etibar Həsənov saxlanılıb."
+      ]
+    },
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Şəxs barəsində cinayət işi başlanılıb və həbs qətimkan tədbiri seçilib.",
+      "persons_involved": [
+        "Etibar Həsənov"
+      ],
+      "organizations_involved": [],
+      "events_related": [
+        "Arrest/Operation",
+        "Legal Ruling"
+      ],
+      "evidence_sentences": [
+        "Faktla bağlı cinayət işi başlanılıb.",
+        "E.Həsənov barəsində məhkəmənin qərarı ilə həbs qətimkan tədbiri seçilib."
+      ]
+    }
+  ]
+}

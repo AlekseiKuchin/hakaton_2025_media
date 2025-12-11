@@ -1,0 +1,70 @@
+{
+  "article_id": 84,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251210121710734-Sabah-fasilelerle-yagish-yagacagi-gozlenilir-PROQNOZ",
+  "title": "Sabah fasilələrlə yağış yağacağı gözlənilir - PROQNOZ",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Milli Hidrometeorologiya Xidməti",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az xəbər verir ki, bu barədə Milli Hidrometeorologiya Xidməti məlumat yayıb"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanda dekabrın 11-də havanın yağışlı, bəzi yerlərdə leysan xarakterli olacağı gözlənilir"
+        ]
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bildirilib ki, Bakıda və Abşeron yarımadasında bəzi yerlərdə fasilələrlə yağış yağacağı gözlənilir"
+        ]
+      },
+      {
+        "name": "Abşeron yarımadası",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bildirilib ki, Bakıda və Abşeron yarımadasında bəzi yerlərdə fasilələrlə yağış yağacağı gözlənilir"
+        ]
+      },
+      {
+        "name": "dağlıq ərazilər",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanın rayonlarında bəzi yerlərdə arabir yağıntılı olacağı, dağlıq ərazilərdə qar yağacağı gözlənilir"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "hava proqnozu",
+      "description": "Dekabrın 11-də Azərbaycanda havanın yağışlı, bəzi yerlərdə leysan xarakterli, dağlıq ərazilərdə qarlı olacağı gözlənilir",
+      "date": "dekabrın 11-i",
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milli Hidrometeorologiya Xidməti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycanda dekabrın 11-də havanın yağışlı, bəzi yerlərdə leysan xarakterli olacağı gözlənilir",
+        "Azərbaycanın rayonlarında bəzi yerlərdə arabir yağıntılı olacağı, dağlıq ərazilərdə qar yağacağı gözlənilir"
+      ]
+    }
+  ],
+  "risks": []
+}

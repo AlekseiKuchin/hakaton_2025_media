@@ -1,0 +1,128 @@
+{
+  "article_id": 21,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128556.html",
+  "title": "Sürücülərin NƏZƏRİNƏ: Bakıda bu yollarda sıxlıq var - SİYAHI (FOTO)",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM)",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trend xəbər verir ki, bu barədə Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) məlumat yayıb."
+        ]
+      },
+      {
+        "name": "Trend",
+        "org_type": "Xəbər agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trend xəbər verir ki, bu barədə Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) məlumat yayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı-Sumqayıt şosesi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakı-Sumqayıt şosesi, \"20 Yanvar\" metro stansiyası istiqamətində"
+        ]
+      },
+      {
+        "name": "Alı Mustafayev küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Alı Mustafayev küçəsi, Ziya Bünyadov prospekti istiqamətində"
+        ]
+      },
+      {
+        "name": "Ziya Bünyadov prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Alı Mustafayev küçəsi, Ziya Bünyadov prospekti istiqamətində"
+        ]
+      },
+      {
+        "name": "Əbdülvahab Salamzadə küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Əbdülvahab Salamzadə küçəsi, Ziya Bünyadov prospekti istiqamətində"
+        ]
+      },
+      {
+        "name": "Tbilisi prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Tbilisi prospekti, \"20 Yanvar\" metro stansiyasından mərkəz istiqamətində"
+        ]
+      },
+      {
+        "name": "Babək prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Babək prospekti, mərkəz istiqamətində"
+        ]
+      },
+      {
+        "name": "Bakıxanov küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakıxanov küçəsi, İnşaatçılar prospekti ilə kəsişmədən \"Dədə Qorqud\" parkı istiqamətində"
+        ]
+      },
+      {
+        "name": "İnşaatçılar prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakıxanov küçəsi, İnşaatçılar prospekti ilə kəsişmədən \"Dədə Qorqud\" parkı istiqamətində"
+        ]
+      },
+      {
+        "name": "Xətai prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Xətai prospekti, Heydər Əliyev prospekti istiqamətində"
+        ]
+      },
+      {
+        "name": "Heydər Əliyev prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Xətai prospekti, Heydər Əliyev prospekti istiqamətində"
+        ]
+      },
+      {
+        "name": "Mikayıl Müşfiq küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Mikayıl Müşfiq küçəsi, \"Badamdar\" dairəsindən 20 nörməli məktəb-lisey istiqamətində sıxlıq müşahidə olunur."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Yol hərəkəti məlumatı",
+      "description": "Nəqliyyatı İntellektual İdarəetmə Mərkəzi Bakı şəhərinin müxtəlif küçə və prospektlərində nəqliyyat sıxlığı barədə məlumat yayıb.",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Trend xəbər verir ki, bu barədə Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) məlumat yayıb.",
+        "Hal-hazırda yollardakı vəziyyət..."
+      ]
+    }
+  ],
+  "risks": []
+}

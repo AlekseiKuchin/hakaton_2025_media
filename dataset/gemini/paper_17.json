@@ -1,0 +1,237 @@
+{
+  "article_id": 17,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128570.html",
+  "title": "Milli Məclisdə Azərbaycan və Latviya arasında kənd təsərrüfatı, qida sənayesi və səhiyyə sahələrində əməkdaşlıq müzakirə edilib (FOTO)",
+  "entities": {
+    "persons": [
+      {
+        "name": "Edqars Skuya",
+        "position": "Latviyanın Azərbaycandakı səfiri",
+        "role_in_story": "Milli Məclisdə keçirilən görüşdə iştirak edib, ikitərəfli əlaqələri müzakirə edib.",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dekabrın 10-da Milli Məclisdə Azərbaycan-Latviya parlamentlərarası əlaqələr üzrə işçi qrupunun üzvlərinin Latviyanın Azərbaycandakı səfiri Edqars Skuya ilə görüşü keçirilib."
+        ]
+      },
+      {
+        "name": "Kamran Bayramov",
+        "position": "İşçi qrupunun rəhbəri",
+        "role_in_story": "Görüşdə münasibətlərin inkişafı barədə məlumat verib.",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İşçi qrupunun rəhbəri Kamran Bayramov məlumat verib ki, həm 2024-cü il, həm də 2025-ci il Azərbaycan və Latviya arasında münasibətlərin genişlənməsi baxımından olduqca zəngin və əlamətdar olub."
+        ]
+      },
+      {
+        "name": "Teymur Musayev",
+        "position": "Azərbaycanın səhiyyə naziri",
+        "role_in_story": "Latviyada işgüzar səfərdə olub, əməkdaşlıq sazişi imzalayıb.",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bir neçə gün əvvəl isə Azərbaycanın səhiyyə naziri Teymur Musayevin rəhbərlik etdiyi nümayəndə heyəti Latviyada işgüzar səfərdə olub..."
+        ]
+      },
+      {
+        "name": "Sevil Mikayılova",
+        "position": "Millət vəkili",
+        "role_in_story": "İşçi qrupunun üzvü kimi görüşdə iştirak edib.",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qeyd edək ki, görüşdə Azərbaycan-Latviya parlamentlərarası əlaqələr üzrə işçi qrupunun üzvü olan millət vəkilləri Sevil Mikayılova... iştirak ediblər."
+        ]
+      },
+      {
+        "name": "Elçin Mirzəbəyli",
+        "position": "Millət vəkili",
+        "role_in_story": "İşçi qrupunun üzvü kimi görüşdə iştirak edib.",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qeyd edək ki, görüşdə... millət vəkilləri... Elçin Mirzəbəyli... iştirak ediblər."
+        ]
+      },
+      {
+        "name": "Azər Allahverənov",
+        "position": "Millət vəkili",
+        "role_in_story": "İşçi qrupunun üzvü kimi görüşdə iştirak edib.",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qeyd edək ki, görüşdə... millət vəkilləri... Azər Allahverənov... iştirak ediblər."
+        ]
+      },
+      {
+        "name": "Mahir Süleymanlı",
+        "position": "Millət vəkili",
+        "role_in_story": "İşçi qrupunun üzvü kimi görüşdə iştirak edib.",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qeyd edək ki, görüşdə... millət vəkilləri... Mahir, Süleymanlı... iştirak ediblər."
+        ]
+      },
+      {
+        "name": "Malik Həsənov",
+        "position": "Millət vəkili",
+        "role_in_story": "İşçi qrupunun üzvü kimi görüşdə iştirak edib.",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qeyd edək ki, görüşdə... millət vəkilləri... Malik Həsənov... iştirak ediblər."
+        ]
+      },
+      {
+        "name": "Aydın Hüseyov",
+        "position": "Millət vəkili",
+        "role_in_story": "İşçi qrupunun üzvü kimi görüşdə iştirak edib.",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qeyd edək ki, görüşdə... millət vəkilləri... Aydın Hüseyov və digər rəsmi şəxslər iştirak ediblər."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Milli Məclis",
+        "org_type": "Dövlət orqanı (Parlament)",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dekabrın 10-da Milli Məclisdə Azərbaycan-Latviya parlamentlərarası əlaqələr üzrə işçi qrupunun üzvlərinin Latviyanın Azərbaycandakı səfiri Edqars Skuya ilə görüşü keçirilib."
+        ]
+      },
+      {
+        "name": "Latviya Seymi",
+        "org_type": "Dövlət orqanı (Parlament)",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Məclis və Latviya Seymi arasında əlaqələrin genişlənməsi... ön plana çəkilib."
+        ]
+      },
+      {
+        "name": "Azərbaycan Səhiyyə Nazirliyi",
+        "org_type": "Dövlət orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan və Latviya Səhiyyə nazirlikləri arasında səhiyyə və tibb elmi sahəsində Əməkdaşlıq Sazişi imzalanıb."
+        ]
+      },
+      {
+        "name": "Latviya Səhiyyə Nazirliyi",
+        "org_type": "Dövlət orqanı",
+        "country": "Latviya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan və Latviya Səhiyyə nazirlikləri arasında səhiyyə və tibb elmi sahəsində Əməkdaşlıq Sazişi imzalanıb."
+        ]
+      },
+      {
+        "name": "Trend",
+        "org_type": "Media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trend-in məlumatına görə, görüşün məqsədi parlament seçkilərindən sonra yeni formalaşan dostluq qrupunun üzvləri ilə səfirin tanışlığı olub."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dekabrın 10-da Milli Məclisdə Azərbaycan-Latviya parlamentlərarası əlaqələr üzrə işçi qrupunun üzvlərinin Latviyanın Azərbaycandakı səfiri Edqars Skuya ilə görüşü keçirilib."
+        ]
+      },
+      {
+        "name": "Latviya",
+        "country": "Latviya",
+        "evidence_sentences": [
+          "Azərbaycan və Latviya arasında münasibətlərin genişlənməsi baxımından olduqca zəngin və əlamətdar olub."
+        ]
+      },
+      {
+        "name": "Vaşinqton",
+        "country": "ABŞ",
+        "evidence_sentences": [
+          "Latviya səfirinə... Vaşinqton Sammiti və onun nəticələri... barədə ətraflı məlumat verilib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Meeting",
+      "description": "Milli Məclisdə Azərbaycan-Latviya parlamentlərarası əlaqələr üzrə işçi qrupunun üzvləri ilə Latviya səfiri arasında görüş.",
+      "date": "2024-12-10",
+      "location": "Milli Məclis, Azərbaycan",
+      "participants_persons": [
+        "Edqars Skuya",
+        "Kamran Bayramov",
+        "Sevil Mikayılova",
+        "Elçin Mirzəbəyli",
+        "Azər Allahverənov",
+        "Mahir Süleymanlı",
+        "Malik Həsənov",
+        "Aydın Hüseyov"
+      ],
+      "participants_organizations": [
+        "Milli Məclis",
+        "Azərbaycan-Latviya parlamentlərarası əlaqələr üzrə işçi qrupu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dekabrın 10-da Milli Məclisdə Azərbaycan-Latviya parlamentlərarası əlaqələr üzrə işçi qrupunun üzvlərinin Latviyanın Azərbaycandakı səfiri Edqars Skuya ilə görüşü keçirilib."
+      ]
+    },
+    {
+      "event_type": "Official Visit",
+      "description": "Latviyanın kənd təsərrüfatı nazirinin Azərbaycana səfəri və sərgilərdə iştirakı.",
+      "date": "2024-05",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Latviyanın kənd təsərrüfatı naziri"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bu ilin mayında Latviyanın kənd təsərrüfatı naziri Azərbaycana səfər edərək kənd təsərrüfatı və qida sənayesi sərgilərində iştirak edib."
+      ]
+    },
+    {
+      "event_type": "Official Visit",
+      "description": "Latviyanın səhiyyə nazirinin Azərbaycana səfəri və Milli Məclisdə görüşü.",
+      "date": "2024-08",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Latviyanın səhiyyə naziri"
+      ],
+      "participants_organizations": [
+        "Milli Məclis"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Avqustda isə Latviyanın səhiyyə naziri ölkəmizdə səfərdə olub, qastroenterologiya konqresində iştirak edib və Milli Məclisdə Dostluq Qrupunun üzvləri ilə görüş keçirib."
+      ]
+    },
+    {
+      "event_type": "Official Visit",
+      "description": "Azərbaycanın səhiyyə naziri Teymur Musayevin Latviyaya işgüzar səfəri və Əməkdaşlıq Sazişinin imzalanması.",
+      "date": "Dekabr 2024 (təxmini)",
+      "location": "Latviya",
+      "participants_persons": [
+        "Teymur Musayev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Səhiyyə Nazirliyi",
+        "Latviya Səhiyyə Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bir neçə gün əvvəl isə Azərbaycanın səhiyyə naziri Teymur Musayevin rəhbərlik etdiyi nümayəndə heyəti Latviyada işgüzar səfərdə olub... Azərbaycan və Latviya Səhiyyə nazirlikləri arasında səhiyyə və tibb elmi sahəsində Əməkdaşlıq Sazişi imzalanıb."
+      ]
+    }
+  ],
+  "risks": []
+}

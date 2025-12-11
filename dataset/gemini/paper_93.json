@@ -1,0 +1,72 @@
+{
+  "article_id": 93,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251209015320657-Sabah-Baki-Sumqayit-Absheron-uzre-pensiyalar-odenilecek",
+  "title": "Sabah Bakı, Sumqayıt, Abşeron üzrə pensiyalar ödəniləcək",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Sosial Müdafiə Fondu tərəfindən dekabrın 10-da Bakı və Sumqayıt şəhərləri, eləcə də Abşeron rayonu üzrə bu ayın pensiyalarının ödənilməsi nəzərdə tutulub."
+        ]
+      },
+      {
+        "name": "Dövlət Sosial Müdafiə Fondu",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Sosial Müdafiə Fondu tərəfindən dekabrın 10-da Bakı və Sumqayıt şəhərləri, eləcə də Abşeron rayonu üzrə bu ayın pensiyalarının ödənilməsi nəzərdə tutulub."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakı və Sumqayıt şəhərləri, eləcə də Abşeron rayonu üzrə bu ayın pensiyalarının ödənilməsi nəzərdə tutulub."
+        ]
+      },
+      {
+        "name": "Sumqayıt",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakı və Sumqayıt şəhərləri, eləcə də Abşeron rayonu üzrə bu ayın pensiyalarının ödənilməsi nəzərdə tutulub."
+        ]
+      },
+      {
+        "name": "Abşeron",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakı və Sumqayıt şəhərləri, eləcə də Abşeron rayonu üzrə bu ayın pensiyalarının ödənilməsi nəzərdə tutulub."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Maliyyə ödənişi",
+      "description": "Bakı, Sumqayıt və Abşeron rayonu üzrə pensiyaların ödənilməsi.",
+      "date": "10 dekabr",
+      "location": "Bakı, Sumqayıt, Abşeron",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Sosial Müdafiə Fondu",
+        "Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Sosial Müdafiə Fondu tərəfindən dekabrın 10-da Bakı və Sumqayıt şəhərləri, eləcə də Abşeron rayonu üzrə bu ayın pensiyalarının ödənilməsi nəzərdə tutulub."
+      ]
+    }
+  ],
+  "risks": []
+}

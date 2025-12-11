@@ -1,0 +1,144 @@
+{
+  "article_id": 5,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/qirgizistan-azerbaycan-isguzar-surasinin-yaradilmasina-dair-sened-imzalanib",
+  "title": "Qırğızıstan-Azərbaycan İşgüzar Şurasının yaradılmasına dair sənəd imzalanıb",
+  "entities": {
+    "persons": [
+      {
+        "name": "Yusif Abdullayev",
+        "position": "İcraçı direktor",
+        "role_in_story": "AZPROMO-nun rəhbəri kimi görüşdə iştirak edib",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Məlumata görə, qurumun icraçı direktoru Yusif Abdullayevlə Palatanın vitse-prezidenti Avasbek Kerimbayev arasında görüş keçirilib."
+        ]
+      },
+      {
+        "name": "Avasbek Kerimbayev",
+        "position": "Vitse-prezident",
+        "role_in_story": "Qırğızıstanın Ticarət və Sənaye Palatasının təmsilçisi kimi görüşdə iştirak edib",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Məlumata görə, qurumun icraçı direktoru Yusif Abdullayevlə Palatanın vitse-prezidenti Avasbek Kerimbayev arasında görüş keçirilib."
+        ]
+      },
+      {
+        "name": "Səməd Həsənov",
+        "position": "Mərkəzi Asiya ölkələri üzrə ticarət nümayəndəsi",
+        "role_in_story": "Görüşdə iştirak edib və müzakirələrə qatılıb",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Mərkəzi Asiya ölkələri üzrə ticarət nümayəndəsi Səməd Həsənovun iştirakı ilə keçirilən görüşdə Azərbaycan və Qırğızıstan arasında iqtisadi-ticarət əlaqələrinin mövcud vəziyyəti və inkişaf perspektivləri... müzakirə olunub"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO)",
+        "org_type": "Dövlət agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO) və Qırğızıstanın Ticarət və Sənaye Palatası arasında Qırğızıstan-Azərbaycan İşgüzar Şurasının yaradılmasına dair memorandum imzalanıb."
+        ]
+      },
+      {
+        "name": "Qırğızıstanın Ticarət və Sənaye Palatası",
+        "org_type": "Ticarət palatası",
+        "country": "Qırğızıstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO) və Qırğızıstanın Ticarət və Sənaye Palatası arasında Qırğızıstan-Azərbaycan İşgüzar Şurasının yaradılmasına dair memorandum imzalanıb."
+        ]
+      },
+      {
+        "name": "Qırğızıstan-Azərbaycan İşgüzar Şurası",
+        "org_type": "Biznes şurası",
+        "country": "Azərbaycan/Qırğızıstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO) və Qırğızıstanın Ticarət və Sənaye Palatası arasında Qırğızıstan-Azərbaycan İşgüzar Şurasının yaradılmasına dair memorandum imzalanıb."
+        ]
+      },
+      {
+        "name": "Mərkəzi Asiya ölkələri üzrə Ticarət Nümayəndəliyi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "AZPROMO və Mərkəzi Asiya ölkələri üzrə Ticarət Nümayəndəliyinin Palata ilə yeni əməkdaşlıq imkanları müzakirə olunub"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bişkek",
+        "country": "Qırğızıstan",
+        "evidence_sentences": [
+          "Ticarət Nümayəndəliyi və Palata arasında dekabr ayında Bişkekdə görüşün keçirilməsi nəzərdə tutulur."
+        ]
+      },
+      {
+        "name": "İssık-Kul gölü",
+        "country": "Qırğızıstan",
+        "evidence_sentences": [
+          "Müzakirələr zamanı Azərbaycan tərəfinin iştirakı ilə İssık-Kul gölü sahilində inşa edilən hotel layihəsinin artıq tamamlanma mərhələsində olduğu... bildirilib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Memorandum imzalanması",
+      "description": "AZPROMO və Qırğızıstanın Ticarət və Sənaye Palatası arasında Qırğızıstan-Azərbaycan İşgüzar Şurasının yaradılmasına dair memorandum imzalanıb.",
+      "date": null,
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO)",
+        "Qırğızıstanın Ticarət və Sənaye Palatası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO) və Qırğızıstanın Ticarət və Sənaye Palatası arasında Qırğızıstan-Azərbaycan İşgüzar Şurasının yaradılmasına dair memorandum imzalanıb."
+      ]
+    },
+    {
+      "event_type": "Rəsmi görüş",
+      "description": "Yusif Abdullayev, Avasbek Kerimbayev və Səməd Həsənov arasında iqtisadi-ticarət əlaqələrinin müzakirəsi məqsədilə görüş keçirilib.",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "Yusif Abdullayev",
+        "Avasbek Kerimbayev",
+        "Səməd Həsənov"
+      ],
+      "participants_organizations": [
+        "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO)",
+        "Qırğızıstanın Ticarət və Sənaye Palatası",
+        "Mərkəzi Asiya ölkələri üzrə Ticarət Nümayəndəliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Məlumata görə, qurumun icraçı direktoru Yusif Abdullayevlə Palatanın vitse-prezidenti Avasbek Kerimbayev arasında görüş keçirilib.",
+        "Mərkəzi Asiya ölkələri üzrə ticarət nümayəndəsi Səməd Həsənovun iştirakı ilə keçirilən görüşdə Azərbaycan və Qırğızıstan arasında iqtisadi-ticarət əlaqələrinin mövcud vəziyyəti və inkişaf perspektivləri... müzakirə olunub"
+      ]
+    },
+    {
+      "event_type": "Hotel tikintisi və planlaşdırılan açılış",
+      "description": "İssık-Kul gölü sahilində Azərbaycan tərəfinin iştirakı ilə inşa edilən hotelin 2026-cı ilin may ayında istifadəyə verilməsi planlaşdırılır.",
+      "date": "2026-05",
+      "location": "İssık-Kul gölü",
+      "participants_persons": [],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Müzakirələr zamanı Azərbaycan tərəfinin iştirakı ilə İssık-Kul gölü sahilində inşa edilən hotel layihəsinin artıq tamamlanma mərhələsində olduğu və obyektin 2026-cı ilin may ayında istifadəyə verilməsinin planlaşdırıldığı bildirilib."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,107 @@
+{
+  "article_id": 32,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128439.html",
+  "title": "Ceyhun Bayramov Macarıstana işgüzar səfərə gedib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Ceyhun Bayramov",
+        "position": "Azərbaycan Respublikasının xarici işlər naziri",
+        "role_in_story": "Macarıstana işgüzar səfərə gedən, Azərbaycan-Macarıstan Strateji Dialoqunun iclasında və rəsmi görüşlərdə iştirak edəcək nazir",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının xarici işlər naziri Ceyhun Bayramov bu gün Macarıstana işgüzar səfərə yola düşüb.",
+          "Səfər çərçivəsində 11 dekabr tarixində Azərbaycan-Macarıstan Strateji Dialoqunun üçüncü iclasının, nazir Ceyhun Bayramov ilə Macarıstanın xarici işlər və ticarət naziri Peter Siyarto arasında və digər yüksək vəzifəli rəsmi şəxslərlə görüşlərinin keçirilməsi nəzərdə tutulub."
+        ]
+      },
+      {
+        "name": "Peter Siyarto",
+        "position": "Macarıstanın xarici işlər və ticarət naziri",
+        "role_in_story": "Ceyhun Bayramov ilə görüşü nəzərdə tutulan Macarıstan rəsmisi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Səfər çərçivəsində 11 dekabr tarixində Azərbaycan-Macarıstan Strateji Dialoqunun üçüncü iclasının, nazir Ceyhun Bayramov ilə Macarıstanın xarici işlər və ticarət naziri Peter Siyarto arasında və digər yüksək vəzifəli rəsmi şəxslərlə görüşlərinin keçirilməsi nəzərdə tutulub."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan-Macarıstan Strateji Dialoqu",
+        "org_type": "strateji dialoq platforması",
+        "country": "Azərbaycan və Macarıstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Səfər çərçivəsində 11 dekabr tarixində Azərbaycan-Macarıstan Strateji Dialoqunun üçüncü iclasının, nazir Ceyhun Bayramov ilə Macarıstanın xarici işlər və ticarət naziri Peter Siyarto arasında və digər yüksək vəzifəli rəsmi şəxslərlə görüşlərinin keçirilməsi nəzərdə tutulub."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının xarici işlər naziri Ceyhun Bayramov bu gün Macarıstana işgüzar səfərə yola düşüb."
+        ]
+      },
+      {
+        "name": "Macarıstan",
+        "country": "Macarıstan",
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının xarici işlər naziri Ceyhun Bayramov bu gün Macarıstana işgüzar səfərə yola düşüb.",
+          "Səfər çərçivəsində 11 dekabr tarixində Azərbaycan-Macarıstan Strateji Dialoqunun üçüncü iclasının, nazir Ceyhun Bayramov ilə Macarıstanın xarici işlər və ticarət naziri Peter Siyarto arasında və digər yüksək vəzifəli rəsmi şəxslərlə görüşlərinin keçirilməsi nəzərdə tutulub."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "işgüzar səfər",
+      "description": "Azərbaycanın xarici işlər naziri Ceyhun Bayramov Macarıstana işgüzar səfərə yola düşüb.",
+      "date": "bu gün",
+      "location": "Macarıstan",
+      "participants_persons": [
+        "Ceyhun Bayramov"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan Respublikasının xarici işlər naziri Ceyhun Bayramov bu gün Macarıstana işgüzar səfərə yola düşüb."
+      ]
+    },
+    {
+      "event_type": "iclas",
+      "description": "Səfər çərçivəsində Azərbaycan-Macarıstan Strateji Dialoqunun üçüncü iclasının keçirilməsi nəzərdə tutulub.",
+      "date": "11 dekabr",
+      "location": "Macarıstan",
+      "participants_persons": [
+        "Ceyhun Bayramov"
+      ],
+      "participants_organizations": [
+        "Azərbaycan-Macarıstan Strateji Dialoqu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Səfər çərçivəsində 11 dekabr tarixində Azərbaycan-Macarıstan Strateji Dialoqunun üçüncü iclasının, nazir Ceyhun Bayramov ilə Macarıstanın xarici işlər və ticarət naziri Peter Siyarto arasında və digər yüksək vəzifəli rəsmi şəxslərlə görüşlərinin keçirilməsi nəzərdə tutulub."
+      ]
+    },
+    {
+      "event_type": "görüş",
+      "description": "Ceyhun Bayramov ilə Macarıstanın xarici işlər və ticarət naziri Peter Siyarto arasında və digər yüksək vəzifəli rəsmi şəxslərlə görüşlərin keçirilməsi planlaşdırılır.",
+      "date": "11 dekabr",
+      "location": "Macarıstan",
+      "participants_persons": [
+        "Ceyhun Bayramov",
+        "Peter Siyarto"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Səfər çərçivəsində 11 dekabr tarixində Azərbaycan-Macarıstan Strateji Dialoqunun üçüncü iclasının, nazir Ceyhun Bayramov ilə Macarıstanın xarici işlər və ticarət naziri Peter Siyarto arasında və digər yüksək vəzifəli rəsmi şəxslərlə görüşlərinin keçirilməsi nəzərdə tutulub."
+      ]
+    }
+  ],
+  "risks": []
+}
