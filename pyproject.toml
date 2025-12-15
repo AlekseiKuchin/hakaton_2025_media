@@ -1,0 +1,21 @@
+[project]
+name = "hakaton-2025"
+version = "0.1.0"
+description = "Create a working prototype of a media monitoring system that automatically collects news from Azerbaijani websites, extracts information about companies and individuals from the texts, and generates structured data for analyzing reputational and compliance risks."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bs4>=0.0.2",
+    "openai>=1.54.3",
+    "psycopg2>=2.9.11",
+    "python-dotenv>=1.0.1",
+    "requests>=2.32.5",
+    "tqdm>=4.66.5",
+    "types-requests>=2.32.4.20250913",
+]
+
+[tool.mypy]
+python_version = "3.13"
+disallow_untyped_defs = true
+warn_return_any = true
+ignore_missing_imports = true
