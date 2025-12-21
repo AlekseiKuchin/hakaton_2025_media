@@ -1,0 +1,27 @@
+{
+  "total_sentences": 551,
+  "train": {
+    "sentences": 385,
+    "entities": {
+      "PER": 119,
+      "ORG": 206,
+      "LOC": 183
+    }
+  },
+  "val": {
+    "sentences": 82,
+    "entities": {
+      "PER": 14,
+      "ORG": 46,
+      "LOC": 46
+    }
+  },
+  "test": {
+    "sentences": 84,
+    "entities": {
+      "PER": 23,
+      "ORG": 42,
+      "LOC": 46
+    }
+  }
+}
