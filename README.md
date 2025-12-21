@@ -1,21 +1,71 @@
-<<<<<<< HEAD
 ## Хакатон - Создание системы автоматического мониторинга азербайджанских СМИ для выявления рисков компаний и персон.
+
+### API (FastAPI)
+
+В репозитории добавлен REST API, который:
+- принимает новый текст и (опционально) сохраняет его в Postgres;
+- извлекает сущности (PER/ORG/LOC) через NER backend (пока можно в режиме `mock`);
+- ищет статьи по тексту и/или по сущностям.
+
+#### Запуск через Docker Compose
+
+1) (Опционально) создай файл окружения (можно начать с шаблона):
+
+```bash
+cp env.example .env
+```
+
+2) Подними сервисы:
+
+```bash
+docker compose up -d --build
+```
+
+3) Открой Swagger:
+- `http://localhost:8000/docs`
+
+#### Запуск без Docker (локально, через uv)
+
+```bash
+uv run uvicorn api.main:app --host 0.0.0.0 --port 8000
+```
+
+#### Эндпоинты
+
+- `GET /health` — healthcheck
+- `POST /v1/process-text` — обработка нового текста (store=true по умолчанию)
+- `GET /v1/news/search` — поиск по базе (q/entity/entity_type/source/date_from/date_to/limit/offset)
+
+Пример запроса:
+
+```bash
+curl -X POST "http://localhost:8000/v1/process-text" \
+  -H "Content-Type: application/json" \
+  -d '{"text":"Prezident İlham Əliyev Bakıda görüş keçirdi.","store":true}'
+```
+
+Пример поиска:
+
+```bash
+curl "http://localhost:8000/v1/news/search?q=bank&limit=5"
+```
+
+#### Включение реальной NER модели
+
+По умолчанию в Docker стоит `MODEL_BACKEND=mock` (возвращает пустые сущности).
+Чтобы включить HuggingFace inference, нужно:
+- поставить зависимости `transformers` + `torch`;
+- положить модель в путь `MODEL_PATH`;
+- выставить `MODEL_BACKEND=hf`.
 
 
 ### Быстрый запуск:
-git clone git@github.com:AlekseiKuchin/hakaton_2025_media.git  
+git clone  
 cd hakaton_2025  
 Установить uv: pip install uv  
+uv init  
 uv sync  
-docker compose up -d  
 
-В файле main.py указать количество страниц и категорию новостей в аргументе category. Допустимые значения:  
- - "business"  # Бизнес  
- - "policy" # Политика  
- - "economy" # Экономика  
- - "incidents" # Происшествия  
-
-и запустить uv run python main.py
 
 ### Структура проекта:
 
@@ -33,7 +83,7 @@ docker compose up -d
 ├── scripts  
 ├── src  
 └── uv.lock - файл для фиксации окружения.  
-=======
+
 # AZ NER - Named Entity Recognition для азербайджанского языка
 
 Модель извлечения сущностей (PER, ORG, LOC) из азербайджанских текстов.
@@ -84,4 +134,3 @@ for entity in entities:
 ## Результаты
 
 См. `RESULTS.md` для сравнения всех моделей.
->>>>>>> origin/model
