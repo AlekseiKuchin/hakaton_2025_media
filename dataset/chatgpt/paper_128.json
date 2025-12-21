@@ -1,0 +1,225 @@
+{
+  "article_id": 128,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251204090105211-Paytaxtda-sixliq-mushahide-olunan-kuche-ve-prospektler",
+  "title": "Paytaxtda sıxlıq müşahidə olunan küçə və prospektlər",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Daxili İşlər Nazirliyi",
+        "org_type": "nazirlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az xəbər verir ki, bu barədə Daxili İşlər Nazirliyinin Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) məlumat yayıb."
+        ]
+      },
+      {
+        "name": "Daxili İşlər Nazirliyinin Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM)",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az xəbər verir ki, bu barədə Daxili İşlər Nazirliyinin Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) məlumat yayıb."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az xəbər verir ki, bu barədə Daxili İşlər Nazirliyinin Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) məlumat yayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "1. Bakı-Sumqayıt şosesi, \"20 Yanvar\" metro stansiyası istiqamətində;"
+        ]
+      },
+      {
+        "name": "Sumqayıt",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "1. Bakı-Sumqayıt şosesi, \"20 Yanvar\" metro stansiyası istiqamətində;"
+        ]
+      },
+      {
+        "name": "Bakı-Sumqayıt şosesi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Hal-hazırda yollardakı vəziyyət:1. Bakı-Sumqayıt şosesi, \"20 Yanvar\" metro stansiyası istiqamətində;"
+        ]
+      },
+      {
+        "name": "\"20 Yanvar\" metro stansiyası",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "1. Bakı-Sumqayıt şosesi, \"20 Yanvar\" metro stansiyası istiqamətində;"
+        ]
+      },
+      {
+        "name": "Alı Mustafayev küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "2. Alı Mustafayev küçəsi, Ziya Bünyadov prospekti istiqamətində;"
+        ]
+      },
+      {
+        "name": "Ziya Bünyadov prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "2. Alı Mustafayev küçəsi, Ziya Bünyadov prospekti istiqamətində;",
+          "4. Ziya Bünyadov prospekti, Müzəffər Nərimanov küçəsi ilə kəsişmədən \"20 Yanvar\" metro stansiyası istiqamətində;",
+          "5. Ziya Bünyadov prospekti, Əhməd Rəcəbli küçəsi ilə kəsişmədən Atatürk prospekti ilə kəsişməyə qədər;",
+          "6. Ziya Bünyadov prospekti, Əbdülvahab Salamzadə küçəsi ilə kəsişmədən Əhməd Rəcəbli küçəsi istiqamətində;",
+          "13. 1-ci Göl kənarı yolu, Ziya Bünyadov prospekti istiqamətində;",
+          "14. Atatürk prospekti, Ziya Bünyadov prospekti istiqamətində sıxlıq müşahidə olunur."
+        ]
+      },
+      {
+        "name": "Binəqədi şosesi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "3. Binəqədi şosesi, \"Azadlıq prospekti\" metro stansiyası istiqamətində;"
+        ]
+      },
+      {
+        "name": "\"Azadlıq prospekti\" metro stansiyası",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "3. Binəqədi şosesi, \"Azadlıq prospekti\" metro stansiyası istiqamətində;"
+        ]
+      },
+      {
+        "name": "Müzəffər Nərimanov küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "4. Ziya Bünyadov prospekti, Müzəffər Nərimanov küçəsi ilə kəsişmədən \"20 Yanvar\" metro stansiyası istiqamətində;"
+        ]
+      },
+      {
+        "name": "Əhməd Rəcəbli küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "5. Ziya Bünyadov prospekti, Əhməd Rəcəbli küçəsi ilə kəsişmədən Atatürk prospekti ilə kəsişməyə qədər;",
+          "6. Ziya Bünyadov prospekti, Əbdülvahab Salamzadə küçəsi ilə kəsişmədən Əhməd Rəcəbli küçəsi istiqamətində;"
+        ]
+      },
+      {
+        "name": "Əbdülvahab Salamzadə küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "6. Ziya Bünyadov prospekti, Əbdülvahab Salamzadə küçəsi ilə kəsişmədən Əhməd Rəcəbli küçəsi istiqamətində;"
+        ]
+      },
+      {
+        "name": "Tbilisi prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "7. Tbilisi prospekti, \"20 Yanvar\" metro stansiyasından mərkəz istiqamətində;",
+          "8. Tbilisi prospekti, İzmir küçəsi ilə kəsişmədən \"20 Yanvar\" metro stansiyası istiqamətində;"
+        ]
+      },
+      {
+        "name": "İzmir küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "8. Tbilisi prospekti, İzmir küçəsi ilə kəsişmədən \"20 Yanvar\" metro stansiyası istiqamətində;"
+        ]
+      },
+      {
+        "name": "Bakıxanov küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "9. Bakıxanov küçəsi, İnşaatçılar prospekti ilə kəsişmədən \"Dədə Qorqud\" parkı istiqamətində;"
+        ]
+      },
+      {
+        "name": "İnşaatçılar prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "9. Bakıxanov küçəsi, İnşaatçılar prospekti ilə kəsişmədən \"Dədə Qorqud\" parkı istiqamətində;"
+        ]
+      },
+      {
+        "name": "\"Dədə Qorqud\" parkı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "9. Bakıxanov küçəsi, İnşaatçılar prospekti ilə kəsişmədən \"Dədə Qorqud\" parkı istiqamətində;"
+        ]
+      },
+      {
+        "name": "Azadlıq prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "10. Azadlıq prospekti, Salatın Əsgərova küçəsi ilə kəsişmədən Dilarə Əliyeva küçəsi ilə kəsişməyə qədər;"
+        ]
+      },
+      {
+        "name": "Salatın Əsgərova küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "10. Azadlıq prospekti, Salatın Əsgərova küçəsi ilə kəsişmədən Dilarə Əliyeva küçəsi ilə kəsişməyə qədər;"
+        ]
+      },
+      {
+        "name": "Dilarə Əliyeva küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "10. Azadlıq prospekti, Salatın Əsgərova küçəsi ilə kəsişmədən Dilarə Əliyeva küçəsi ilə kəsişməyə qədər;"
+        ]
+      },
+      {
+        "name": "Heydər Əliyev prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "11. Heydər Əliyev prospekti, əsas yol, mərkəz istiqamətində;",
+          "12. Heydər Əliyev prospekti, köməkçi yol, mərkəz istiqamətində;"
+        ]
+      },
+      {
+        "name": "1-ci Göl kənarı yolu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "13. 1-ci Göl kənarı yolu, Ziya Bünyadov prospekti istiqamətində;"
+        ]
+      },
+      {
+        "name": "Atatürk prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "5. Ziya Bünyadov prospekti, Əhməd Rəcəbli küçəsi ilə kəsişmədən Atatürk prospekti ilə kəsişməyə qədər;",
+          "14. Atatürk prospekti, Ziya Bünyadov prospekti istiqamətində sıxlıq müşahidə olunur."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "traffic_update",
+      "description": "Daxili İşlər Nazirliyinin Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) Bakıda bir sıra küçə və prospektlərdə sıxlıq olduğunu açıqlayıb.",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Daxili İşlər Nazirliyinin Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM)",
+        "Daxili İşlər Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Paytaxtda sıxlıq müşahidə olunan küçə və prospektlər açıqlanıb.",
+        "1news.az xəbər verir ki, bu barədə Daxili İşlər Nazirliyinin Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) məlumat yayıb.",
+        "Hal-hazırda yollardakı vəziyyət:1. Bakı-Sumqayıt şosesi, \"20 Yanvar\" metro stansiyası istiqamətində;2. Alı Mustafayev küçəsi, Ziya Bünyadov prospekti istiqamətində;3. Binəqədi şosesi, \"Azadlıq prospekti\" metro stansiyası istiqamətində;4. Ziya Bünyadov prospekti, Müzəffər Nərimanov küçəsi ilə kəsişmədən \"20 Yanvar\" metro stansiyası istiqamətində;5. Ziya Bünyadov prospekti, Əhməd Rəcəbli küçəsi ilə kəsişmədən Atatürk prospekti ilə kəsişməyə qədər;6. Ziya Bünyadov prospekti, Əbdülvahab Salamzadə küçəsi ilə kəsişmədən Əhməd Rəcəbli küçəsi istiqamətində;7. Tbilisi prospekti, \"20 Yanvar\" metro stansiyasından mərkəz istiqamətində;8. Tbilisi prospekti, İzmir küçəsi ilə kəsişmədən \"20 Yanvar\" metro stansiyası istiqamətində;9. Bakıxanov küçəsi, İnşaatçılar prospekti ilə kəsişmədən \"Dədə Qorqud\" parkı istiqamətində;10. Azadlıq prospekti, Salatın Əsgərova küçəsi ilə kəsişmədən Dilarə Əliyeva küçəsi ilə kəsişməyə qədər;11. Heydər Əliyev prospekti, əsas yol, mərkəz istiqamətində;12. Heydər Əliyev prospekti, köməkçi yol, mərkəz istiqamətində;13. 1-ci Göl kənarı yolu, Ziya Bünyadov prospekti istiqamətində;14. Atatürk prospekti, Ziya Bünyadov prospekti istiqamətində sıxlıq müşahidə olunur."
+      ]
+    }
+  ],
+  "risks": []
+}

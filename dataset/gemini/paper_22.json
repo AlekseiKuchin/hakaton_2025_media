@@ -1,0 +1,187 @@
+{
+  "article_id": 22,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128537.html",
+  "title": "TÜRKPA Baş katibi TDT-nin Budapeştdəki nümayəndəliyinin icraçı direktoru ilə görüşüb (FOTO)",
+  "entities": {
+    "persons": [
+      {
+        "name": "Ramil Həsən",
+        "position": "TÜRKPA-nın Baş katibi, səfir",
+        "role_in_story": "Nümayəndə heyətinə rəhbərlik edən və görüşdə iştirak edən əsas şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "TÜRKPA-nın Baş katibi səfir Ramil Həsənin rəhbərlik etdiyi nümayəndə heyəti Macarıstana rəsmi səfəri çərçivəsində Türk Dövlətləri Təşkilatının (TDT) Budapeştdəki nümayəndəliyinin icraçı direktoru, səfir Balaş Hendrix ilə görüşüb."
+        ]
+      },
+      {
+        "name": "Balaş Hendrix",
+        "position": "TDT-nin Budapeştdəki nümayəndəliyinin icraçı direktoru, səfir",
+        "role_in_story": "TÜRKPA nümayəndə heyətini qəbul edən və əməkdaşlıq məsələlərini müzakirə edən şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "TÜRKPA-nın Baş katibi səfir Ramil Həsənin rəhbərlik etdiyi nümayəndə heyəti Macarıstana rəsmi səfəri çərçivəsində Türk Dövlətləri Təşkilatının (TDT) Budapeştdəki nümayəndəliyinin icraçı direktoru, səfir Balaş Hendrix ilə görüşüb."
+        ]
+      },
+      {
+        "name": "Attila Tilki",
+        "position": "Macarıstanın ATƏT Parlament Assambleyasındakı nümayəndə heyətinin rəhbəri",
+        "role_in_story": "Keçmiş koordinasiya iclasında iştirakı yüksək qiymətləndirilən şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "O, həmçinin Macarıstanın ATƏT Parlament Assambleyasındakı nümayəndə heyətinin rəhbəri Attila Tilkinin noyabr ayında İstanbulda ATƏT PA-nın payız sessiyası çərçivəsində keçirilmiş koordinasiya iclasında iştirakını yüksək qiymətləndirib."
+        ]
+      },
+      {
+        "name": "Talqat Aduov",
+        "position": "TÜRKPA Baş katibinin müavini",
+        "role_in_story": "Nümayəndə heyətinin üzvü",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Görüşdə Baş katibi onun müavinləri Talqat Aduov, Muhammet Alper Hayali, Komissiya katibi Aynurə Abutalıbova və Protokol xidmətinin rəisi Yadigar Məmmədov müşayiət ediblər."
+        ]
+      },
+      {
+        "name": "Muhammet Alper Hayali",
+        "position": "TÜRKPA Baş katibinin müavini",
+        "role_in_story": "Nümayəndə heyətinin üzvü",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Görüşdə Baş katibi onun müavinləri Talqat Aduov, Muhammet Alper Hayali, Komissiya katibi Aynurə Abutalıbova və Protokol xidmətinin rəisi Yadigar Məmmədov müşayiət ediblər."
+        ]
+      },
+      {
+        "name": "Aynurə Abutalıbova",
+        "position": "Komissiya katibi",
+        "role_in_story": "Nümayəndə heyətinin üzvü",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Görüşdə Baş katibi onun müavinləri Talqat Aduov, Muhammet Alper Hayali, Komissiya katibi Aynurə Abutalıbova və Protokol xidmətinin rəisi Yadigar Məmmədov müşayiət ediblər."
+        ]
+      },
+      {
+        "name": "Yadigar Məmmədov",
+        "position": "Protokol xidmətinin rəisi",
+        "role_in_story": "Nümayəndə heyətinin üzvü",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Görüşdə Baş katibi onun müavinləri Talqat Aduov, Muhammet Alper Hayali, Komissiya katibi Aynurə Abutalıbova və Protokol xidmətinin rəisi Yadigar Məmmədov müşayiət ediblər."
+        ]
+      },
+      {
+        "name": "Ali Kılıçarslan",
+        "position": "TDT-nin Budapeşt nümayəndəliyinin layihə koordinatoru",
+        "role_in_story": "Görüş iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Həmçinin TDT-nin Budapeşt nümayəndəliyinin layihə koordinatoru Ali Kılıçarslan da görüşdə iştirak edib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "TÜRKPA",
+        "org_type": "Beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "TÜRKPA-nın Baş katibi səfir Ramil Həsənin rəhbərlik etdiyi nümayəndə heyəti Macarıstana rəsmi səfəri çərçivəsində..."
+        ]
+      },
+      {
+        "name": "Türk Dövlətləri Təşkilatı (TDT)",
+        "org_type": "Beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "...Türk Dövlətləri Təşkilatının (TDT) Budapeştdəki nümayəndəliyinin icraçı direktoru, səfir Balaş Hendrix ilə görüşüb."
+        ]
+      },
+      {
+        "name": "Avropa İttifaqı",
+        "org_type": "Beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "...bu çərçivədə Avropa İttifaqı ilə əlaqələrdə Macarıstan nümayəndəliyinin “körpü” rolunu xüsusi vurğulayıb."
+        ]
+      },
+      {
+        "name": "Macarıstan Xarici İşlər Nazirliyi",
+        "org_type": "Dövlət qurumu",
+        "country": "Macarıstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İcraçı direktor Macarıstan Xarici İşlər Nazirliyi və Baş nazirin tam dəstəyi ilə fəaliyyət göstərən Avropa nümayəndəliyinin bütün türk qurumları üçün ortaq bir məkana çevrildiyini bildirib."
+        ]
+      },
+      {
+        "name": "ATƏT Parlament Assambleyası",
+        "org_type": "Beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "O, həmçinin Macarıstanın ATƏT Parlament Assambleyasındakı nümayəndə heyətinin rəhbəri Attila Tilkinin..."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Macarıstan",
+        "country": "Macarıstan",
+        "evidence_sentences": [
+          "TÜRKPA-nın Baş katibi səfir Ramil Həsənin rəhbərlik etdiyi nümayəndə heyəti Macarıstana rəsmi səfəri çərçivəsində..."
+        ]
+      },
+      {
+        "name": "Budapeşt",
+        "country": "Macarıstan",
+        "evidence_sentences": [
+          "...Türk Dövlətləri Təşkilatının (TDT) Budapeştdəki nümayəndəliyinin icraçı direktoru..."
+        ]
+      },
+      {
+        "name": "İstanbul",
+        "country": "Türkiyə",
+        "evidence_sentences": [
+          "...noyabr ayında İstanbulda ATƏT PA-nın payız sessiyası çərçivəsində keçirilmiş koordinasiya iclasında..."
+        ]
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Səfir gələcək müzakirələr və əməkdaşlığın genişləndirilməsi məqsədilə səfir Balaş Hendrixi TÜRKPA-nın Bakıdakı Beynəlxalq Katibliyini ziyarət etməyə dəvət edib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Rəsmi görüş",
+      "description": "TÜRKPA-nın Baş katibi Ramil Həsən və nümayəndə heyəti Budapeştdə TDT-nin nümayəndəliyinin icraçı direktoru Balaş Hendrix ilə görüşüb, əməkdaşlıq və gələcək planları müzakirə ediblər.",
+      "date": null,
+      "location": "Budapeşt, Macarıstan",
+      "participants_persons": [
+        "Ramil Həsən",
+        "Balaş Hendrix",
+        "Talqat Aduov",
+        "Muhammet Alper Hayali",
+        "Aynurə Abutalıbova",
+        "Yadigar Məmmədov",
+        "Ali Kılıçarslan"
+      ],
+      "participants_organizations": [
+        "TÜRKPA",
+        "TDT"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "TÜRKPA-nın Baş katibi səfir Ramil Həsənin rəhbərlik etdiyi nümayəndə heyəti Macarıstana rəsmi səfəri çərçivəsində Türk Dövlətləri Təşkilatının (TDT) Budapeştdəki nümayəndəliyinin icraçı direktoru, səfir Balaş Hendrix ilə görüşüb."
+      ]
+    }
+  ],
+  "risks": []
+}

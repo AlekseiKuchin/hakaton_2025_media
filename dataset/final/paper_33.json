@@ -1,0 +1,314 @@
+{
+  "article_id": 33,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128469.html",
+  "title": "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva Türkmənistanda beynəlxalq konfransda iştirak edib (FOTO)",
+  "entities": {
+    "persons": [
+      {
+        "name": "Leyla Əliyeva",
+        "position": "Heydər Əliyev Fondunun vitse-prezidenti",
+        "role_in_story": "Konfrans iştirakçısı və çıxışçı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trendxəbər verir ki, Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva konfransda iştirak edib.",
+          "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva çıxışında qeyd edib ki, qadınların liderliyi, biliyi və təcrübəsi cəmiyyətin davamlı inkişafı üçün həlledici əhəmiyyətə malikdir.",
+          "Leyla Əliyeva Heydər Əliyev Fondunun fəaliyyəti, o cümlədən beynəlxalq layihələri barədə məlumat verib."
+        ]
+      },
+      {
+        "name": "Oğulcahan Atabayeva",
+        "position": "Qurbanqulu Berdiməhəmmədov adına Qayğıya ehtiyacı olan uşaqlara yardım üzrə xeyriyyə Fondunun tibb sahəsi üzrə vitse-prezidenti",
+        "role_in_story": "Konfransın açılışında çıxış edən natiq",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Tədbirin açılışında çıxış edən Qurbanqulu Berdiməhəmmədov adına Qayğıya ehtiyacı olan uşaqlara yardım üzrə xeyriyyə Fondunun tibb sahəsi üzrə vitse-prezidenti Oğulcahan Atabayeva konfransın fəal və konstruktiv dialoq şəraitində keçəcəyinə əminliyini ifadə edib.",
+          "Uşaqlara tibbi və psixoloji yardım, qadınlara sosial və hüquqi dəstək, operativ humanitar yardım, mobil tibbi qrupların formalaşdırılması mühüm məsələlərdəndir"
+        ]
+      },
+      {
+        "name": "Tatyana Valovaya",
+        "position": "BMT-nin Cenevrə ofisinin baş direktoru",
+        "role_in_story": "Konfrans iştirakçısı və çıxışçı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "BMT-nin Cenevrə ofisinin baş direktoru Tatyana Valovaya bu il üç mühüm tarixin – Birləşmiş Millətlər Təşkilatının 80, Pekin Bəyannaməsinin 30 və Türkmənistanın daimi neytrallıq statusunun beynəlxalq səviyyədə tanınmasının 30 illik yubileylərinin qeyd edildiyini bildirib.",
+          "Türkmənistanda qadınlar bu proseslərdə mühüm rol oynayırlar. Onlar ölkəni BMT-də və digər beynəlxalq təşkilatlarda təmsil edir, danışıqlara qatılır və çoxtərəfli dialoqun genişlənməsinə töhfə verirlər."
+        ]
+      },
+      {
+        "name": "Saida Mirziyoyeva",
+        "position": "Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri",
+        "role_in_story": "Konfrans iştirakçısı və çıxışçı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva ölkələrində qadın hüquqlarının müdafiə edildiyini diqqətə çatdıraraq deyib ki, qızlar və qadınlar üçün pulsuz magistr proqramları, dünyanın aparıcı universitetlərində təhsil almaq üçün təqaüdlər təsis olunub.",
+          "Biz, həmçinin qadın sahibkarlar üçün keyfiyyətli maliyyələşdirmə, mentorluq və dünya təcrübəsinə çıxış imkanı verən unikal sürətləndirici proqram yaratmışıq"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Heydər Əliyev Fondu",
+        "org_type": "xeyriyyə fondu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva konfransda iştirak edib.",
+          "Leyla Əliyeva Heydər Əliyev Fondunun fəaliyyəti, o cümlədən beynəlxalq layihələri barədə məlumat verib.",
+          "Fond bir sıra ölkələrdə, eləcə də Çin, Gürcüstan, Misir, Rusiya, Rumıniya, Vyetnam və Niderlandda məktəblərin tikintisi və yenidən qurulması layihələri həyata keçirib."
+        ]
+      },
+      {
+        "name": "Qurbanqulu Berdiməhəmmədov adına Qayğıya ehtiyacı olan uşaqlara yardım üzrə xeyriyyə Fondu",
+        "org_type": "xeyriyyə fondu",
+        "country": "Türkmənistan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Tədbirin açılışında çıxış edən Qurbanqulu Berdiməhəmmədov adına Qayğıya ehtiyacı olan uşaqlara yardım üzrə xeyriyyə Fondunun tibb sahəsi üzrə vitse-prezidenti Oğulcahan Atabayeva konfransın fəal və konstruktiv dialoq şəraitində keçəcəyinə əminliyini ifadə edib."
+        ]
+      },
+      {
+        "name": "BMT",
+        "org_type": "beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "BMT-nin Cenevrə ofisinin baş direktoru Tatyana Valovaya bu il üç mühüm tarixin – Birləşmiş Millətlər Təşkilatının 80, Pekin Bəyannaməsinin 30 və Türkmənistanın daimi neytrallıq statusunun beynəlxalq səviyyədə tanınmasının 30 illik yubileylərinin qeyd edildiyini bildirib.",
+          "Onlar ölkəni BMT-də və digər beynəlxalq təşkilatlarda təmsil edir, danışıqlara qatılır və çoxtərəfli dialoqun genişlənməsinə töhfə verirlər."
+        ]
+      },
+      {
+        "name": "Özbəkistan Respublikası Prezidenti Administrasiyası",
+        "org_type": "dövlət qurumu",
+        "country": "Özbəkistan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva ölkələrində qadın hüquqlarının müdafiə edildiyini diqqətə çatdıraraq deyib ki, qızlar və qadınlar üçün pulsuz magistr proqramları, dünyanın aparıcı universitetlərində təhsil almaq üçün təqaüdlər təsis olunub."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Türkmənistan",
+        "country": "Türkmənistan",
+        "evidence_sentences": [
+          "Dekabrın 10-da Türkmənistanın Türkmənbaşı şəhərindəki “Avaza” Milli Turizm Zonasında “Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusunda beynəlxalq konfrans keçirilib.",
+          "Türkmənistanın neytrallıq statusu ölkənin dialoq, vasitəçilik və əməkdaşlığın inkişafına istiqamətlənmiş xarici siyasətinin əsasını təşkil edir."
+        ]
+      },
+      {
+        "name": "Türkmənbaşı şəhəri",
+        "country": "Türkmənistan",
+        "evidence_sentences": [
+          "Dekabrın 10-da Türkmənistanın Türkmənbaşı şəhərindəki “Avaza” Milli Turizm Zonasında “Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusunda beynəlxalq konfrans keçirilib."
+        ]
+      },
+      {
+        "name": "“Avaza” Milli Turizm Zonası",
+        "country": "Türkmənistan",
+        "evidence_sentences": [
+          "Dekabrın 10-da Türkmənistanın Türkmənbaşı şəhərindəki “Avaza” Milli Turizm Zonasında “Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusunda beynəlxalq konfrans keçirilib."
+        ]
+      },
+      {
+        "name": "Çin",
+        "country": null,
+        "evidence_sentences": [
+          "“Fond bir sıra ölkələrdə, eləcə də Çin, Gürcüstan, Misir, Rusiya, Rumıniya, Vyetnam və Niderlandda məktəblərin tikintisi və yenidən qurulması layihələri həyata keçirib."
+        ]
+      },
+      {
+        "name": "Gürcüstan",
+        "country": null,
+        "evidence_sentences": [
+          "“Fond bir sıra ölkələrdə, eləcə də Çin, Gürcüstan, Misir, Rusiya, Rumıniya, Vyetnam və Niderlandda məktəblərin tikintisi və yenidən qurulması layihələri həyata keçirib."
+        ]
+      },
+      {
+        "name": "Misir",
+        "country": null,
+        "evidence_sentences": [
+          "“Fond bir sıra ölkələrdə, eləcə də Çin, Gürcüstan, Misir, Rusiya, Rumıniya, Vyetnam və Niderlandda məktəblərin tikintisi və yenidən qurulması layihələri həyata keçirib."
+        ]
+      },
+      {
+        "name": "Rusiya",
+        "country": null,
+        "evidence_sentences": [
+          "“Fond bir sıra ölkələrdə, eləcə də Çin, Gürcüstan, Misir, Rusiya, Rumıniya, Vyetnam və Niderlandda məktəblərin tikintisi və yenidən qurulması layihələri həyata keçirib."
+        ]
+      },
+      {
+        "name": "Rumıniya",
+        "country": null,
+        "evidence_sentences": [
+          "“Fond bir sıra ölkələrdə, eləcə də Çin, Gürcüstan, Misir, Rusiya, Rumıniya, Vyetnam və Niderlandda məktəblərin tikintisi və yenidən qurulması layihələri həyata keçirib."
+        ]
+      },
+      {
+        "name": "Vyetnam",
+        "country": null,
+        "evidence_sentences": [
+          "“Fond bir sıra ölkələrdə, eləcə də Çin, Gürcüstan, Misir, Rusiya, Rumıniya, Vyetnam və Niderlandda məktəblərin tikintisi və yenidən qurulması layihələri həyata keçirib."
+        ]
+      },
+      {
+        "name": "Niderland",
+        "country": null,
+        "evidence_sentences": [
+          "“Fond bir sıra ölkələrdə, eləcə də Çin, Gürcüstan, Misir, Rusiya, Rumıniya, Vyetnam və Niderlandda məktəblərin tikintisi və yenidən qurulması layihələri həyata keçirib."
+        ]
+      },
+      {
+        "name": "Pakistan",
+        "country": null,
+        "evidence_sentences": [
+          "Pakistanda qızlar məktəbi və məktəb infrastrukturunun yenidən qurulması, eləcə də Keniya və Ruandada informasiya texnologiyaları avadanlığının təchizatı üzrə proqramlar icra edilib”."
+        ]
+      },
+      {
+        "name": "Keniya",
+        "country": null,
+        "evidence_sentences": [
+          "Pakistanda qızlar məktəbi və məktəb infrastrukturunun yenidən qurulması, eləcə də Keniya və Ruandada informasiya texnologiyaları avadanlığının təchizatı üzrə proqramlar icra edilib”."
+        ]
+      },
+      {
+        "name": "Ruanda",
+        "country": null,
+        "evidence_sentences": [
+          "Pakistanda qızlar məktəbi və məktəb infrastrukturunun yenidən qurulması, eləcə də Keniya və Ruandada informasiya texnologiyaları avadanlığının təchizatı üzrə proqramlar icra edilib”."
+        ]
+      },
+      {
+        "name": "Burkina-Faso",
+        "country": null,
+        "evidence_sentences": [
+          "O, həmçinin Burkina-Faso, Mali, Niger və Hondurasdakı layihələrlə qızların təhsilinə və inkişafına dəstək göstərildiyini vurğulayıb."
+        ]
+      },
+      {
+        "name": "Mali",
+        "country": null,
+        "evidence_sentences": [
+          "O, həmçinin Burkina-Faso, Mali, Niger və Hondurasdakı layihələrlə qızların təhsilinə və inkişafına dəstək göstərildiyini vurğulayıb."
+        ]
+      },
+      {
+        "name": "Niger",
+        "country": null,
+        "evidence_sentences": [
+          "O, həmçinin Burkina-Faso, Mali, Niger və Hondurasdakı layihələrlə qızların təhsilinə və inkişafına dəstək göstərildiyini vurğulayıb."
+        ]
+      },
+      {
+        "name": "Honduras",
+        "country": null,
+        "evidence_sentences": [
+          "O, həmçinin Burkina-Faso, Mali, Niger və Hondurasdakı layihələrlə qızların təhsilinə və inkişafına dəstək göstərildiyini vurğulayıb."
+        ]
+      },
+      {
+        "name": "Xəzər dənizi",
+        "country": null,
+        "evidence_sentences": [
+          "O, çıxışı zamanı ortaq dəyər olan Xəzər dənizinin səviyyəsinin əhəmiyyətli dərəcədə azalması probleminə də toxunaraq deyib: “Xəzərin səviyyəsinin azalması nərə balığı, qızıl balıq və suitilər kimi dəniz canlılarının həyatına ciddi təsir göstərir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "beynəlxalq konfrans",
+      "description": "Dekabrın 10-da Türkmənistanın Türkmənbaşı şəhərindəki “Avaza” Milli Turizm Zonasında “Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusunda beynəlxalq konfrans keçirilib və qadınların rolu, davamlı inkişaf və beynəlxalq əməkdaşlıq müzakirə edilib.",
+      "date": "Dekabrın 10-da",
+      "location": "Türkmənistan, Türkmənbaşı şəhəri, “Avaza” Milli Turizm Zonası",
+      "participants_persons": [
+        "Leyla Əliyeva",
+        "Oğulcahan Atabayeva",
+        "Tatyana Valovaya",
+        "Saida Mirziyoyeva"
+      ],
+      "participants_organizations": [
+        "Heydər Əliyev Fondu",
+        "Qurbanqulu Berdiməhəmmədov adına Qayğıya ehtiyacı olan uşaqlara yardım üzrə xeyriyyə Fondu",
+        "BMT-nin Cenevrə ofisi",
+        "Özbəkistan Respublikası Prezidenti Administrasiyası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dekabrın 10-da Türkmənistanın Türkmənbaşı şəhərindəki “Avaza” Milli Turizm Zonasında “Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusunda beynəlxalq konfrans keçirilib.",
+        "Konfrans qadınların rolunun gücləndirilməsi və davamlı inkişafın qlobal gündəminin təbliği sahəsində mühüm təşəbbüslərin müzakirəsi üçün beynəlxalq təşkilatların nümayəndələrini və ekspertləri bir araya gətirib."
+      ]
+    },
+    {
+      "event_type": "çıxış və təqdimat",
+      "description": "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva konfransda çıxış edərək qadınların liderliyinin əhəmiyyətini vurğulayıb, Fondun müxtəlif ölkələrdə təhsil və sosial layihələri haqqında məlumat verib və Xəzər dənizinin səviyyəsinin azalması problemini diqqətə çatdırıb.",
+      "date": null,
+      "location": "Türkmənistan, Türkmənbaşı şəhəri",
+      "participants_persons": [
+        "Leyla Əliyeva"
+      ],
+      "participants_organizations": [
+        "Heydər Əliyev Fondu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva çıxışında qeyd edib ki, qadınların liderliyi, biliyi və təcrübəsi cəmiyyətin davamlı inkişafı üçün həlledici əhəmiyyətə malikdir.",
+        "“Fond bir sıra ölkələrdə, eləcə də Çin, Gürcüstan, Misir, Rusiya, Rumıniya, Vyetnam və Niderlandda məktəblərin tikintisi və yenidən qurulması layihələri həyata keçirib.",
+        "Pakistanda qızlar məktəbi və məktəb infrastrukturunun yenidən qurulması, eləcə də Keniya və Ruandada informasiya texnologiyaları avadanlığının təchizatı üzrə proqramlar icra edilib”.",
+        "O, həmçinin Burkina-Faso, Mali, Niger və Hondurasdakı layihələrlə qızların təhsilinə və inkişafına dəstək göstərildiyini vurğulayıb.",
+        "O, çıxışı zamanı ortaq dəyər olan Xəzər dənizinin səviyyəsinin əhəmiyyətli dərəcədə azalması probleminə də toxunaraq deyib: “Xəzərin səviyyəsinin azalması nərə balığı, qızıl balıq və suitilər kimi dəniz canlılarının həyatına ciddi təsir göstərir."
+      ]
+    },
+    {
+      "event_type": "rəsmi çıxışlar",
+      "description": "Konfrans çərçivəsində Oğulcahan Atabayeva, Tatyana Valovaya və Saida Mirziyoyeva qadınların cəmiyyətdə rolu, sosial dəstək mexanizmləri, Türkmənistanın neytrallıq siyasəti və Özbəkistanda qadın hüquqları və qadın sahibkarlar üçün proqramlar barədə çıxışlar ediblər.",
+      "date": null,
+      "location": "Türkmənistan, Türkmənbaşı şəhəri",
+      "participants_persons": [
+        "Oğulcahan Atabayeva",
+        "Tatyana Valovaya",
+        "Saida Mirziyoyeva"
+      ],
+      "participants_organizations": [
+        "Qurbanqulu Berdiməhəmmədov adına Qayğıya ehtiyacı olan uşaqlara yardım üzrə xeyriyyə Fondu",
+        "BMT-nin Cenevrə ofisi",
+        "Özbəkistan Respublikası Prezidenti Administrasiyası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Tədbirin açılışında çıxış edən Qurbanqulu Berdiməhəmmədov adına Qayğıya ehtiyacı olan uşaqlara yardım üzrə xeyriyyə Fondunun tibb sahəsi üzrə vitse-prezidenti Oğulcahan Atabayeva konfransın fəal və konstruktiv dialoq şəraitində keçəcəyinə əminliyini ifadə edib.",
+        "BMT-nin Cenevrə ofisinin baş direktoru Tatyana Valovaya bu il üç mühüm tarixin – Birləşmiş Millətlər Təşkilatının 80, Pekin Bəyannaməsinin 30 və Türkmənistanın daimi neytrallıq statusunun beynəlxalq səviyyədə tanınmasının 30 illik yubileylərinin qeyd edildiyini bildirib.",
+        "Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva ölkələrində qadın hüquqlarının müdafiə edildiyini diqqətə çatdıraraq deyib ki, qızlar və qadınlar üçün pulsuz magistr proqramları, dünyanın aparıcı universitetlərində təhsil almaq üçün təqaüdlər təsis olunub."
+      ]
+    },
+    {
+      "event_type": "Beynəlxalq konfrans",
+      "description": "“Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusunda beynəlxalq konfrans.",
+      "date": "10 dekabr",
+      "location": "Türkmənistan, Türkmənbaşı şəhəri, “Avaza” Milli Turizm Zonası",
+      "participants_persons": [
+        "Leyla Əliyeva",
+        "Oğulcahan Atabayeva",
+        "Tatyana Valovaya",
+        "Saida Mirziyoyeva"
+      ],
+      "participants_organizations": [
+        "Heydər Əliyev Fondu",
+        "BMT",
+        "Qurbanqulu Berdiməhəmmədov adına Qayğıya ehtiyacı olan uşaqlara yardım üzrə xeyriyyə Fondu",
+        "Özbəkistan Respublikası Prezidenti Administrasiyası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dekabrın 10-da Türkmənistanın Türkmənbaşı şəhərindəki “Avaza” Milli Turizm Zonasında “Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusunda beynəlxalq konfrans keçirilib.",
+        "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva konfransda iştirak edib."
+      ]
+    }
+  ],
+  "risks": []
+}

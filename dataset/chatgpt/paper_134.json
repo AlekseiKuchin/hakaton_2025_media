@@ -1,0 +1,68 @@
+{
+  "article_id": 134,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251203011039176-20-Sentyabr-Dovlet-Suverenliyi-Gunu-ish-gunu-hesab-edilen-bayram-gunu-olacaq",
+  "title": "20 Sentyabr - Dövlət Suverenliyi Günü iş günü hesab edilən bayram günü olacaq",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Milli Məclisin Regional məsələlər komitəsi",
+        "org_type": "parlament komitəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bununla bağlı təklif layihəsi Milli Məclisin Regional məsələlər komitəsinin bugünkü iclasında müzakirə olunub."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikası",
+        "org_type": "dövlət",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Layihəyə əsasən, Dövlət Suverenliyi Günü Azərbaycan Respublikasının bayramları sırasına daxil edilir."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bununla bağlı təklif layihəsi Milli Məclisin Regional məsələlər komitəsinin bugünkü iclasında müzakirə olunub."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Layihəyə əsasən, Dövlət Suverenliyi Günü Azərbaycan Respublikasının bayramları sırasına daxil edilir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "qanunvericilik təşəbbüsü",
+      "description": "Dövlət Suverenliyi Gününün Azərbaycan Respublikasının bayramları sırasına daxil edilməsi ilə bağlı təklif layihəsi Milli Məclisin Regional məsələlər komitəsinin iclasında müzakirə olunub.",
+      "date": null,
+      "location": "Milli Məclis",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milli Məclisin Regional məsələlər komitəsi",
+        "Azərbaycan Respublikası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "1news.azxəbər verir ki, bununla bağlı təklif layihəsi Milli Məclisin Regional məsələlər komitəsinin bugünkü iclasında müzakirə olunub.",
+        "Layihəyə əsasən, Dövlət Suverenliyi Günü Azərbaycan Respublikasının bayramları sırasına daxil edilir."
+      ]
+    }
+  ],
+  "risks": []
+}

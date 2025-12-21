@@ -1,0 +1,122 @@
+{
+  "article_id": 107,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208105121169-Icbari-tibbi-sigorta-cherchivesinde-en-chox-icra-olunan-emeliyyatlar-achiqlanib",
+  "title": "İcbari tibbi sığorta çərçivəsində ən çox icra olunan əməliyyatlar açıqlanıb",
+  "entities": {
+    "persons": [
+      {
+        "name": "Aynurə Əhmədova",
+        "position": "İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin Marketinq və ictimaiyyətlə əlaqələr departamentinin rəhbəri",
+        "role_in_story": "İcbari tibbi sığorta çərçivəsində icra olunan əməliyyatlar barədə statistikanı açıqlayan rəsmi şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin Marketinq və ictimaiyyətlə əlaqələr departamentinin rəhbəri Aynurə Əhmədova bu gün TƏBİB və Agentlik tərəfindən keçirilən “İctimaiyyətlə əlaqələr və media nümayəndələri üçün təlim”də icbari tibbi sığorta hesabına icra olunan əməliyyatlardan danışıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "İcbari Tibbi Sığorta üzrə Dövlət Agentliyi",
+        "org_type": "Government Agency",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin Marketinq və ictimaiyyətlə əlaqələr departamentinin rəhbəri Aynurə Əhmədova..."
+        ]
+      },
+      {
+        "name": "TƏBİB",
+        "org_type": "Government Agency",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Aynurə Əhmədova bu gün TƏBİB və Agentlik tərəfindən keçirilən “İctimaiyyətlə əlaqələr və media nümayəndələri üçün təlim”də icbari tibbi sığorta hesabına icra olunan əməliyyatlardan danışıb."
+        ]
+      },
+      {
+        "name": "Sabunçu Tibb Mərkəzi",
+        "org_type": "Medical Facility",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Əməliyyatların aparıldığı aparıcı tibb müəssisələri arasında Sabunçu Tibb Mərkəzi, Sumqayıt Tibb Mərkəzi, Yeni Klinika, Mərkəzi Neftçilər Xəstəxanası və Gəncə Şəhər Birləşmiş Xəstəxanası yer alır”"
+        ]
+      },
+      {
+        "name": "Sumqayıt Tibb Mərkəzi",
+        "org_type": "Medical Facility",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Əməliyyatların aparıldığı aparıcı tibb müəssisələri arasında Sabunçu Tibb Mərkəzi, Sumqayıt Tibb Mərkəzi, Yeni Klinika, Mərkəzi Neftçilər Xəstəxanası və Gəncə Şəhər Birləşmiş Xəstəxanası yer alır”"
+        ]
+      },
+      {
+        "name": "Yeni Klinika",
+        "org_type": "Medical Facility",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Əməliyyatların aparıldığı aparıcı tibb müəssisələri arasında Sabunçu Tibb Mərkəzi, Sumqayıt Tibb Mərkəzi, Yeni Klinika, Mərkəzi Neftçilər Xəstəxanası və Gəncə Şəhər Birləşmiş Xəstəxanası yer alır”"
+        ]
+      },
+      {
+        "name": "Mərkəzi Neftçilər Xəstəxanası",
+        "org_type": "Medical Facility",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Əməliyyatların aparıldığı aparıcı tibb müəssisələri arasında Sabunçu Tibb Mərkəzi, Sumqayıt Tibb Mərkəzi, Yeni Klinika, Mərkəzi Neftçilər Xəstəxanası və Gəncə Şəhər Birləşmiş Xəstəxanası yer alır”"
+        ]
+      },
+      {
+        "name": "Gəncə Şəhər Birləşmiş Xəstəxanası",
+        "org_type": "Medical Facility",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Əməliyyatların aparıldığı aparıcı tibb müəssisələri arasında Sabunçu Tibb Mərkəzi, Sumqayıt Tibb Mərkəzi, Yeni Klinika, Mərkəzi Neftçilər Xəstəxanası və Gəncə Şəhər Birləşmiş Xəstəxanası yer alır”"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Sumqayıt",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Sumqayıt Tibb Mərkəzi"
+        ]
+      },
+      {
+        "name": "Gəncə",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Gəncə Şəhər Birləşmiş Xəstəxanası"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Press Conference / Training",
+      "description": "TƏBİB və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi tərəfindən keçirilən təlimdə 2025-ci ilin ilk 11 ayında icra olunan əməliyyatların statistikası açıqlanıb.",
+      "date": "2025-12-08",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Aynurə Əhmədova"
+      ],
+      "participants_organizations": [
+        "İcbari Tibbi Sığorta üzrə Dövlət Agentliyi",
+        "TƏBİB"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Aynurə Əhmədova bu gün TƏBİB və Agentlik tərəfindən keçirilən “İctimaiyyətlə əlaqələr və media nümayəndələri üçün təlim”də icbari tibbi sığorta hesabına icra olunan əməliyyatlardan danışıb."
+      ]
+    }
+  ],
+  "risks": []
+}

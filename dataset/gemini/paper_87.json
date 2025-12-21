@@ -1,0 +1,85 @@
+{
+  "article_id": 87,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251210112609987-Qadin-avtobus-surucusu-sukan-arxasinda-musiqi-dinleyib-Resmi-achiqlama",
+  "title": "Qadın avtobus sürücüsü sükan arxasında musiqi dinləyib? - Rəsmi açıqlama",
+  "entities": {
+    "persons": [
+      {
+        "name": "Əsmər Əliyeva",
+        "position": "Marketinq və İctimaiyyətlə əlaqələr şöbəsinin müdiri",
+        "role_in_story": "“BakuBus” MMC-nin rəsmisi kimi məsələyə aydınlıq gətirib",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu məsələ ilə bağlı “BakuBus” MMC-nin Marketinq və İctimaiyyətlə əlaqələr şöbəsinin müdiri Əsmər Əliyeva 1news.az-ın sorğusuna cavabında bildirib ki, sosial şəbəkələrdə yayılan video sürücünün fəaliyyətinə aidiyyəti olmayan şəkildə hazırlanıb"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "BakuBus MMC",
+        "org_type": "Nəqliyyat şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu məsələ ilə bağlı “BakuBus” MMC-nin Marketinq və İctimaiyyətlə əlaqələr şöbəsinin müdiri Əsmər Əliyeva 1news.az-ın sorğusuna cavabında bildirib"
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "Media qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Əsmər Əliyeva 1news.az-ın sorğusuna cavabında bildirib ki..."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bakıda qadın avtobus sürücüləri vəzifələrinin icrasına başlayıblar"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Official Statement",
+      "description": "“BakuBus” MMC rəsmisi sosial şəbəkələrdə yayılan videonun montaj olduğunu, sürücünün musiqi dinləmədiyini və avtobuslarda musiqi sistemlərinin deaktiv edildiyini açıqlayıb.",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [
+        "Əsmər Əliyeva"
+      ],
+      "participants_organizations": [
+        "BakuBus MMC"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Əsmər Əliyeva 1news.az-ın sorğusuna cavabında bildirib ki, sosial şəbəkələrdə yayılan video sürücünün fəaliyyətinə aidiyyəti olmayan şəkildə hazırlanıb",
+        "Qurum rəsmisi bildirib ki, “BakuBus”ın istismarında olan bütün avtobuslarda təhlükəsizlik tələblərinə uyğun şəkildə radio və musiqi sistemləri deaktiv edilib"
+      ]
+    },
+    {
+      "event_type": "Operational Update",
+      "description": "Qadın sürücülərin 140 və 121E ekspres marşrutlarında fəaliyyətə başlaması.",
+      "date": "24 noyabr",
+      "location": "Bakı",
+      "participants_persons": [],
+      "participants_organizations": [
+        "BakuBus MMC"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Qeyd edək ki, noyabrın 24-dən “BakuBus” MMC-də qadın sürücülər fəaliyyətə başlayıb.",
+        "Qadın sürücülər 140 və 121E ekspres marşrutlarını idarə edirlər."
+      ]
+    }
+  ],
+  "risks": []
+}

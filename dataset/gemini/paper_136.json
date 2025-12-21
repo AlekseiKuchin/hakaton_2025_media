@@ -1,0 +1,49 @@
+{
+  "article_id": 136,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251203124057717-Mesafeden-distant-ish-emek-muqavilesiyle-tenzimlenecek",
+  "title": "Məsafədən (distant) iş əmək müqaviləsiylə tənzimlənəcək",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Milli Məclisin Regional məsələlər komitəsi",
+        "org_type": "Government",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bununla bağlı təklif layihəsi Milli Məclisin Regional məsələlər komitəsinin bugünkü iclasında müzakirə olunub."
+        ]
+      },
+      {
+        "name": "APA",
+        "org_type": "Media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az APA-ya istinadən xəbər verir ki, bununla bağlı təklif layihəsi Milli Məclisin Regional məsələlər komitəsinin bugünkü iclasında müzakirə olunub."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "Legislative Discussion",
+      "description": "Milli Məclisin Regional məsələlər komitəsinin iclasında Əmək Məcəlləsinə 'Məsafədən (distant) iş' anlayışının əlavə edilməsi ilə bağlı təklif layihəsi müzakirə olunub.",
+      "date": "bugünkü iclas",
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milli Məclisin Regional məsələlər komitəsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "bununla bağlı təklif layihəsi Milli Məclisin Regional məsələlər komitəsinin bugünkü iclasında müzakirə olunub."
+      ]
+    }
+  ],
+  "risks": []
+}

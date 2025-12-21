@@ -1,0 +1,52 @@
+{
+  "article_id": 16,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/orxan-memmedov-texnologiya-tehlukesizliyi-guclendirdiyi-qeder-yeni-riskler-de-yaradir",
+  "title": "Orxan Məmmədov: \"Texnologiya təhlükəsizliyi gücləndirdiyi qədər yeni risklər də yaradır\"",
+  "entities": {
+    "persons": [
+      {
+        "name": "Orxan Məmmədov",
+        "position": "İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyinin İdarə Heyətinin sədri",
+        "role_in_story": "Məruzəçi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyinin İdarə Heyətinin sədri Orxan Məmmədov \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyi",
+        "org_type": "dövlət agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyinin İdarə Heyətinin sədri Orxan Məmmədov \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "tədbir",
+      "description": "Sənaye Təhlükəsizliyi Zirvəsi 2025 tədbiri",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "Orxan Məmmədov"
+      ],
+      "participants_organizations": [
+        "İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "xəbər verir ki, bunu İqtisadiyyat Nazirliyi yanında Kiçik və Orta Biznesin İnkişafı Agentliyinin İdarə Heyətinin sədri Orxan Məmmədov \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib."
+      ]
+    }
+  ],
+  "risks": []
+}

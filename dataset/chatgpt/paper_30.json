@@ -1,0 +1,83 @@
+{
+  "article_id": 30,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128446.html",
+  "title": "Prezident İlham Əliyev Donald Trampa təşəkkür edib",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Prezidenti",
+        "role_in_story": "Amerika Birləşmiş Ştatlarının Prezidenti Donald Trampa məktub göndərərək təşəkkürünü bildirən tərəf",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyev Amerika Birləşmiş Ştatlarının Prezidenti Donald Trampa məktub ünvanlayıb.",
+          "Səmimi məktubunuza görə Sizə dərin təşəkkürümü bildirirəm."
+        ]
+      },
+      {
+        "name": "Donald Tramp",
+        "position": "Amerika Birləşmiş Ştatlarının Prezidenti",
+        "role_in_story": "İlham Əliyevin təşəkkür məktubunun ünvanlandığı dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyev Amerika Birləşmiş Ştatlarının Prezidenti Donald Trampa məktub ünvanlayıb.",
+          "Səmimi məktubunuza görə Sizə dərin təşəkkürümü bildirirəm."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Amerika Birləşmiş Ştatları",
+        "org_type": "dövlət",
+        "country": "Amerika Birləşmiş Ştatları",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyev Amerika Birləşmiş Ştatlarının Prezidenti Donald Trampa məktub ünvanlayıb."
+        ]
+      },
+      {
+        "name": "Nobel Sülh Mükafatı",
+        "org_type": "beynəlxalq mükafat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Münaqişələrin həllinə davamlı sadiqliyiniz, dialoqun irəlilədilməsində şəxsi iştirakınız və dünyanın müxtəlif bölgələrində gərginliyin azalmasına verdiyiniz töhfələr qəti inamıma görə, Nobel Sülh Mükafatı da daxil olmaqla, ən yüksək beynəlxalq tanınmaya tam layiqdir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Amerika Birləşmiş Ştatları",
+        "country": "Amerika Birləşmiş Ştatları",
+        "evidence_sentences": [
+          "Prezident İlham Əliyev Amerika Birləşmiş Ştatlarının Prezidenti Donald Trampa məktub ünvanlayıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "diplomatik məktub",
+      "description": "Azərbaycan Prezidenti İlham Əliyev Amerika Birləşmiş Ştatlarının Prezidenti Donald Trampa səmimi məktubuna görə təşəkkürünü ifadə edən məktub ünvanlayıb və onun sülh səylərini yüksək qiymətləndirib.",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "İlham Əliyev",
+        "Donald Tramp"
+      ],
+      "participants_organizations": [
+        "Amerika Birləşmiş Ştatları"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Prezident İlham Əliyev Amerika Birləşmiş Ştatlarının Prezidenti Donald Trampa məktub ünvanlayıb.",
+        "Səmimi məktubunuza görə Sizə dərin təşəkkürümü bildirirəm.",
+        "Münaqişələrin həllinə davamlı sadiqliyiniz, dialoqun irəlilədilməsində şəxsi iştirakınız və dünyanın müxtəlif bölgələrində gərginliyin azalmasına verdiyiniz töhfələr qəti inamıma görə, Nobel Sülh Mükafatı da daxil olmaqla, ən yüksək beynəlxalq tanınmaya tam layiqdir."
+      ]
+    }
+  ],
+  "risks": []
+}

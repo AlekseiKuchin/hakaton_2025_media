@@ -1,0 +1,53 @@
+{
+  "article_id": 116,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251205013322956-Dizayn-ixtisasina-qebulla-bagli-qabiliyyet-imtahanlarinda-deyishiklik-edilib",
+  "title": "Dizayn ixtisasına qəbulla bağlı qabiliyyət imtahanlarında dəyişiklik edilib",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "DİM",
+        "org_type": "dövlət imtahan mərkəzi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu barədə DİM məlumat yayıb.",
+          "Qabiliyyət imtahanlarına hazırlaşmaq və ətraflı məlumat almaq üçün DİM-in nəşrlərini və saytını izləmək tövsiyə olunur."
+        ]
+      },
+      {
+        "name": "“Abituriyent” jurnalı",
+        "org_type": "jurnal",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Subbakalavrlar orta ixtisas təhsili pilləsində aldığı təhsilə uyğun bakalavr ixtisası haqqında məlumatları “Abituriyent” jurnalının xüsusi buraxılışında təqdim olunan “Müvafiq ixtisaslar üzrə subbakalavr dərəcəsini almış şəxslərin ali təhsil müəssisələrinin bakalavriat səviyyəsinə (əsas (baza ali) tibb təhsilinə) qəbulu ilə bağlı ixtisas uyğunluğu cədvəli”ndən öyrənə bilərlər.",
+          "Təsviri sənət istiqamətinin ali və orta ixtisas təhsili müəssisələrinin xüsusi qabiliyyət tələb edən ixtisasları haqqında bütün məlumatlar “Abituriyent” jurnalının xüsusi buraxılışı olan “Təsviri sənət/Memarlıq” adlı vəsaitdə nəşr ediləcək."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "imtahan_qaydalarinda_deyisiklik",
+      "description": "2026/2027-ci tədris ilindən Təsviri sənət istiqamətinin 14-cü komissiyasına aid dizayn ixtisasına qəbul üçün qabiliyyət imtahanlarının nəticələri balla deyil, məqbulla qiymətləndiriləcək və məqbul üçün minimum 6 bal tələb olunacaq.",
+      "date": "2026/2027-ci tədris ilindən etibarən",
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "DİM"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "2026/2027-ci tədris ilindən etibarən Təsviri sənət istiqamətinin 14-cü komissiyasına aid dizayn ixtisasına qəbul olmaq üçün keçirilən qabiliyyət imtahanlarının nəticəsi balla deyil, məqbulla qiymətləndiriləcək.",
+        "Qabiliyyət imtahanından məqbul almaq üçün abituriyentin (subbakalavrın) imtahan nəticəsi 10 ballıq şkala üzrə 6 bal və daha yuxarı olmalıdır.",
+        "İxtisas üzrə müsabiqə abituriyentin V ixtisas qrupu üzrə qəbul (cari ilin məzunları üçün buraxılış) imtahanında topladığı ümumi test balı əsasında aparılacaq."
+      ]
+    }
+  ],
+  "risks": []
+}

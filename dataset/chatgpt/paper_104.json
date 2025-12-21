@@ -1,0 +1,234 @@
+{
+  "article_id": 104,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208110606416-2025-ci-ilin-yanvar-noyabr-aylarinda-icmal-ve-dovlet-budcelerinin-gelirleri-proqnozu-usteleyib",
+  "title": "2025-ci ilin yanvar-noyabr aylarında icmal və dövlət büdcələrinin gəlirləri proqnozu üstələyib",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Maliyyə Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az Maliyyə Nazirliyinə istinadən xəbər verir ki, bu dövrdə xəzinədarlıq orqanları tərəfindən 1 milyon 436 mindən çox ödəniş tapşırığı icra edilib və dövlət büdcəsinin gəlirlərinin icrasında yüksək göstəricilər qeydə alınıb."
+        ]
+      },
+      {
+        "name": "xəzinədarlıq orqanları",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu dövrdə xəzinədarlıq orqanları tərəfindən 1 milyon 436 mindən çox ödəniş tapşırığı icra edilib və dövlət büdcəsinin gəlirlərinin icrasında yüksək göstəricilər qeydə alınıb."
+        ]
+      },
+      {
+        "name": "İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dövlət büdcəsinin gəlirlərində İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin xətti ilə daxilolmalar 15 310,5 milyon manat təşkil edərək proqnozdan 745,5 milyon manat və ya 5,1 faiz çox olub."
+        ]
+      },
+      {
+        "name": "İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti üzrə daxilolmalar 41,6 milyon manat təşkil edərək proqnozdan 10,2 milyon manat və ya 32,5 faiz çox olub."
+        ]
+      },
+      {
+        "name": "Dövlət Neft Fondu",
+        "org_type": "dövlət fondu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dövlət Neft Fondundan transfert isə 13 274,3 milyon manat təşkil edərək proqnoza qarşı 100 faiz icra edilib."
+        ]
+      },
+      {
+        "name": "Dövlət Gömrük Komitəsi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Eyni zamanda, Dövlət Gömrük Komitəsi üzrə daxilolmalar 5 752,2 milyon manat təşkil edərək proqnoza qarşı 96,6 faiz icra olunub."
+        ]
+      },
+      {
+        "name": "dövlət büdcəsindən maliyyələşən təşkilatlar",
+        "org_type": "dövlət təşkilatları",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dövlət büdcəsindən maliyyələşən təşkilatların ödənişli xidmətlərindən daxilolmalar 592,3 milyon manat təşkil edərək proqnoza qarşı 72,7 faiz icra olunub."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az Maliyyə Nazirliyinə istinadən xəbər verir ki, bu dövrdə xəzinədarlıq orqanları tərəfindən 1 milyon 436 mindən çox ödəniş tapşırığı icra edilib."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "büdcə gəlirlərinin proqnozu üstələməsi",
+      "description": "2025-ci ilin yanvar-noyabr aylarında icmal büdcənin gəlirləri 43 855,2 milyon manat təşkil edərək 11 aylıq proqnozu 2 526,0 milyon manat və ya 6,1 faiz üstələyib.",
+      "date": "2025-ci ilin yanvar-noyabr ayları",
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Maliyyə Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Cari ilin yanvar-noyabr ayları ərzində icmal büdcənin gəlirləri 43 855,2 milyon manat təşkil edib ki, bu da 11 aylıq proqnozu 2 526,0 milyon manat və ya 6,1 faiz üstələyib."
+      ]
+    },
+    {
+      "event_type": "büdcə gəlirlərinin proqnozu üstələməsi",
+      "description": "Eyni dövrdə dövlət büdcəsinin gəlirləri 35 625,6 milyon manat təşkil edərək 11 aylıq proqnozu 324,6 milyon manat və ya 0,9 faiz üstələyib.",
+      "date": "2025-ci ilin yanvar-noyabr ayları",
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Maliyyə Nazirliyi",
+        "İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti",
+        "İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti",
+        "Dövlət Neft Fondu",
+        "Dövlət Gömrük Komitəsi",
+        "dövlət büdcəsindən maliyyələşən təşkilatlar"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Eyni dövrdə dövlət büdcəsinin gəlirləri 35 625,6 milyon manat təşkil edib ki, bu da 11 aylıq proqnozu 324,6 milyon manat və ya 0,9 faiz üstələyib."
+      ]
+    },
+    {
+      "event_type": "vergi daxilolmaları üzrə icra",
+      "description": "Dövlət büdcəsinin gəlirlərində Dövlət Vergi Xidmətinin xətti ilə daxilolmalar 15 310,5 milyon manat təşkil edərək proqnozdan 745,5 milyon manat və ya 5,1 faiz çox olub.",
+      "date": "2025-ci ilin yanvar-noyabr ayları",
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dövlət büdcəsinin gəlirlərində İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin xətti ilə daxilolmalar 15 310,5 milyon manat təşkil edərək proqnozdan 745,5 milyon manat və ya 5,1 faiz çox olub."
+      ]
+    },
+    {
+      "event_type": "dövlət əmlakından daxilolmaların artımı",
+      "description": "Əmlak Məsələləri Dövlət Xidməti üzrə daxilolmalar 41,6 milyon manat təşkil edərək proqnozdan 10,2 milyon manat və ya 32,5 faiz çox olub.",
+      "date": "2025-ci ilin yanvar-noyabr ayları",
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti üzrə daxilolmalar 41,6 milyon manat təşkil edərək proqnozdan 10,2 milyon manat və ya 32,5 faiz çox olub."
+      ]
+    },
+    {
+      "event_type": "dövlət fondu transfertinin icrası",
+      "description": "Dövlət Neft Fondundan dövlət büdcəsinə transfert 13 274,3 milyon manat məbləğində olub və proqnoza qarşı 100 faiz icra edilib.",
+      "date": "2025-ci ilin yanvar-noyabr ayları",
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Neft Fondu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dövlət Neft Fondundan transfert isə 13 274,3 milyon manat təşkil edərək proqnoza qarşı 100 faiz icra edilib."
+      ]
+    },
+    {
+      "event_type": "gömrük daxilolmaları üzrə icra",
+      "description": "Dövlət Gömrük Komitəsi üzrə daxilolmalar 5 752,2 milyon manat təşkil edərək proqnoza qarşı 96,6 faiz icra olunub.",
+      "date": "2025-ci ilin yanvar-noyabr ayları",
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Gömrük Komitəsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Eyni zamanda, Dövlət Gömrük Komitəsi üzrə daxilolmalar 5 752,2 milyon manat təşkil edərək proqnoza qarşı 96,6 faiz icra olunub."
+      ]
+    },
+    {
+      "event_type": "ödənişli xidmət gəlirlərinin icrası",
+      "description": "Dövlət büdcəsindən maliyyələşən təşkilatların ödənişli xidmətlərindən daxilolmalar 592,3 milyon manat təşkil edərək proqnoza qarşı 72,7 faiz icra olunub.",
+      "date": "2025-ci ilin yanvar-noyabr ayları",
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "dövlət büdcəsindən maliyyələşən təşkilatlar"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dövlət büdcəsindən maliyyələşən təşkilatların ödənişli xidmətlərindən daxilolmalar 592,3 milyon manat təşkil edərək proqnoza qarşı 72,7 faiz icra olunub."
+      ]
+    },
+    {
+      "event_type": "sair gəlirlərin icrası",
+      "description": "Sair daxilolmalar 654,7 milyon manat təşkil edərək proqnoza qarşı 99,1 faiz icra olunub.",
+      "date": "2025-ci ilin yanvar-noyabr ayları",
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Maliyyə Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Sair daxilolmalar isə 654,7 milyon manat təşkil edərək proqnoza qarşı 99,1 faiz icra olunub."
+      ]
+    },
+    {
+      "event_type": "büdcə xərclərinin icrası",
+      "description": "2025-ci ilin 11 ayı ərzində icmal büdcənin xərcləri 36 784,3 milyon manat məbləğində icra edilib ki, bu da ötən ilin 11 aylıq icra göstəriciləri ilə müqayisədə 1 397,6 milyon manat və ya 3,9 faiz çoxdur.",
+      "date": "2025-ci ilin 11 ayı",
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Maliyyə Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "2025-ci ilin 11 ayı ərzində icmal büdcənin xərcləri 36 784,3 milyon manat məbləğində icra edilib ki, bu da ötən ilin 11 aylıq icra göstəriciləri ilə müqayisədə 1 397,6 milyon manat və ya 3,9 faiz çoxdur."
+      ]
+    },
+    {
+      "event_type": "büdcə xərclərinin icrası",
+      "description": "Həmin dövrdə dövlət büdcəsinin xərcləri 31 414,7 milyon manat məbləğində icra edilib ki, bu da ötən ilin anoloji dövrü ilə müqayisədə 376,6 milyon manat və ya 1,2 faiz çoxdur.",
+      "date": "2025-ci ilin 11 ayı",
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Maliyyə Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Həmin dövrdə dövlət büdcəsinin xərcləri 31 414,7 milyon manat məbləğində icra edilib ki, bu da ötən ilin anoloji dövrü ilə müqayisədə 376,6 milyon manat və ya 1,2 faiz çoxdur."
+      ]
+    }
+  ],
+  "risks": []
+}

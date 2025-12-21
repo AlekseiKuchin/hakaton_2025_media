@@ -1,0 +1,178 @@
+{
+  "article_id": 122,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251204053020603-Sumqayitda-12-min-manatliq-deleduzluq-edilib",
+  "title": "Sumqayıtda 12 min manatlıq dələduzluq edilib",
+  "entities": {
+    "persons": [
+      {
+        "name": "T.Allahyarov",
+        "position": null,
+        "role_in_story": "dələduzluq əməlini törətməkdə şübhəli bilinən və əvvəllər də dələduzluğa görə məhkum olunmuş şəxs",
+        "risk_types": [
+          "fraud",
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Polis əməkdaşları tərəfindən keçirilən tədbirlərlə əməlləri törətməkdə şübhəli bilinən, əvvəllər də dələduzluğa görə məhkum olunmuş 40 yaşlı T.Allahyarov və 49 yaşlı A.Allahyarov müəyyən olunaraq saxlanılıblar."
+        ]
+      },
+      {
+        "name": "A.Allahyarov",
+        "position": null,
+        "role_in_story": "dələduzluq əməlini törətməkdə şübhəli bilinən şəxs",
+        "risk_types": [
+          "fraud",
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Polis əməkdaşları tərəfindən keçirilən tədbirlərlə əməlləri törətməkdə şübhəli bilinən, əvvəllər də dələduzluğa görə məhkum olunmuş 40 yaşlı T.Allahyarov və 49 yaşlı A.Allahyarov müəyyən olunaraq saxlanılıblar."
+        ]
+      },
+      {
+        "name": "M.Əliyev",
+        "position": null,
+        "role_in_story": "vətəndaşın bank kartındakı pul vəsaitini ələ keçirməkdə şübhəli bilinən şəxs",
+        "risk_types": [
+          "fraud",
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Şəhər ərazisində keçirilən digər tədbir nəticəsində isə vətəndaşın bank kartında olan pul vəsaitini ələ keçirməkdə şübhəli bilinən 41 yaşlı M.Əliyev də saxlanılıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "DİN",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az DİN-ə istinadən xəbər verir ki, zərərçəkənlərdən birinin “mebel alqı-satqısı” adı altında, digərinin isə “işə düzəltmək” vədi ilə aldadılaraq ümumilikdə 12 000 pul vəsaitinin ələ keçirilməsi ilə bağlı polisə müraciətlər daxil olub."
+        ]
+      },
+      {
+        "name": "Polis",
+        "org_type": "hüquq-mühafizə orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az DİN-ə istinadən xəbər verir ki, zərərçəkənlərdən birinin “mebel alqı-satqısı” adı altında, digərinin isə “işə düzəltmək” vədi ilə aldadılaraq ümumilikdə 12 000 pul vəsaitinin ələ keçirilməsi ilə bağlı polisə müraciətlər daxil olub.",
+          "Polis əməkdaşları tərəfindən keçirilən tədbirlərlə əməlləri törətməkdə şübhəli bilinən, əvvəllər də dələduzluğa görə məhkum olunmuş 40 yaşlı T.Allahyarov və 49 yaşlı A.Allahyarov müəyyən olunaraq saxlanılıblar."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az DİN-ə istinadən xəbər verir ki, zərərçəkənlərdən birinin “mebel alqı-satqısı” adı altında, digərinin isə “işə düzəltmək” vədi ilə aldadılaraq ümumilikdə 12 000 pul vəsaitinin ələ keçirilməsi ilə bağlı polisə müraciətlər daxil olub."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Sumqayıt şəhəri",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Sumqayıt şəhərində dələduzluq faktları qeydə alınıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "dələduzluq hadisəsi",
+      "description": "Sumqayıtda zərərçəkənlərdən birinin “mebel alqı-satqısı” adı altında, digərinin isə “işə düzəltmək” vədi ilə aldadılması və ümumilikdə 12 000 manat pul vəsaitinin ələ keçirilməsi faktı üzrə T.Allahyarov və A.Allahyarovun saxlanılması",
+      "date": null,
+      "location": "Sumqayıt şəhəri",
+      "participants_persons": [
+        "T.Allahyarov",
+        "A.Allahyarov"
+      ],
+      "participants_organizations": [
+        "DİN",
+        "Polis"
+      ],
+      "related_risk_types": [
+        "fraud",
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Sumqayıt şəhərində dələduzluq faktları qeydə alınıb.",
+        "1news.az DİN-ə istinadən xəbər verir ki, zərərçəkənlərdən birinin “mebel alqı-satqısı” adı altında, digərinin isə “işə düzəltmək” vədi ilə aldadılaraq ümumilikdə 12 000 pul vəsaitinin ələ keçirilməsi ilə bağlı polisə müraciətlər daxil olub.",
+        "Polis əməkdaşları tərəfindən keçirilən tədbirlərlə əməlləri törətməkdə şübhəli bilinən, əvvəllər də dələduzluğa görə məhkum olunmuş 40 yaşlı T.Allahyarov və 49 yaşlı A.Allahyarov müəyyən olunaraq saxlanılıblar.",
+        "Faktlar üzrə araşdırmalar aparılır."
+      ]
+    },
+    {
+      "event_type": "dələduzluq hadisəsi",
+      "description": "Sumqayıt şəhər ərazisində vətəndaşın bank kartında olan pul vəsaitinin ələ keçirilməsi ilə bağlı M.Əliyevin saxlanılması",
+      "date": null,
+      "location": "Sumqayıt şəhəri",
+      "participants_persons": [
+        "M.Əliyev"
+      ],
+      "participants_organizations": [
+        "Polis"
+      ],
+      "related_risk_types": [
+        "fraud",
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Şəhər ərazisində keçirilən digər tədbir nəticəsində isə vətəndaşın bank kartında olan pul vəsaitini ələ keçirməkdə şübhəli bilinən 41 yaşlı M.Əliyev də saxlanılıb.",
+        "Faktlar üzrə araşdırmalar aparılır."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "fraud",
+      "description": "Sumqayıtda vətəndaşların “mebel alqı-satqısı” və “işə düzəltmək” adı ilə, həmçinin bank kartındakı pul vəsaitinin ələ keçirilməsi yolu ilə aldadılması ilə bağlı dələduzluq faktları mövcuddur.",
+      "persons_involved": [
+        "T.Allahyarov",
+        "A.Allahyarov",
+        "M.Əliyev"
+      ],
+      "organizations_involved": [
+        "DİN",
+        "Polis"
+      ],
+      "events_related": [
+        "Sumqayıtda zərərçəkənlərdən birinin “mebel alqı-satqısı” adı altında, digərinin isə “işə düzəltmək” vədi ilə aldadılması və ümumilikdə 12 000 manat pul vəsaitinin ələ keçirilməsi faktı üzrə T.Allahyarov və A.Allahyarovun saxlanılması",
+        "Sumqayıt şəhər ərazisində vətəndaşın bank kartında olan pul vəsaitinin ələ keçirilməsi ilə bağlı M.Əliyevin saxlanılması"
+      ],
+      "evidence_sentences": [
+        "Sumqayıt şəhərində dələduzluq faktları qeydə alınıb.",
+        "1news.az DİN-ə istinadən xəbər verir ki, zərərçəkənlərdən birinin “mebel alqı-satqısı” adı altında, digərinin isə “işə düzəltmək” vədi ilə aldadılaraq ümumilikdə 12 000 pul vəsaitinin ələ keçirilməsi ilə bağlı polisə müraciətlər daxil olub.",
+        "Şəhər ərazisində keçirilən digər tədbir nəticəsində isə vətəndaşın bank kartında olan pul vəsaitini ələ keçirməkdə şübhəli bilinən 41 yaşlı M.Əliyev də saxlanılıb."
+      ]
+    },
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Dələduzluq faktları ilə bağlı T.Allahyarov, A.Allahyarov və M.Əliyev barəsində cinayət işi üzrə araşdırmalar aparılır və onlar polis tərəfindən saxlanılıblar.",
+      "persons_involved": [
+        "T.Allahyarov",
+        "A.Allahyarov",
+        "M.Əliyev"
+      ],
+      "organizations_involved": [
+        "Polis"
+      ],
+      "events_related": [
+        "Sumqayıtda zərərçəkənlərdən birinin “mebel alqı-satqısı” adı altında, digərinin isə “işə düzəltmək” vədi ilə aldadılması və ümumilikdə 12 000 manat pul vəsaitinin ələ keçirilməsi faktı üzrə T.Allahyarov və A.Allahyarovun saxlanılması",
+        "Sumqayıt şəhər ərazisində vətəndaşın bank kartında olan pul vəsaitinin ələ keçirilməsi ilə bağlı M.Əliyevin saxlanılması"
+      ],
+      "evidence_sentences": [
+        "Polis əməkdaşları tərəfindən keçirilən tədbirlərlə əməlləri törətməkdə şübhəli bilinən, əvvəllər də dələduzluğa görə məhkum olunmuş 40 yaşlı T.Allahyarov və 49 yaşlı A.Allahyarov müəyyən olunaraq saxlanılıblar.",
+        "Şəhər ərazisində keçirilən digər tədbir nəticəsində isə vətəndaşın bank kartında olan pul vəsaitini ələ keçirməkdə şübhəli bilinən 41 yaşlı M.Əliyev də saxlanılıb.",
+        "Faktlar üzrə araşdırmalar aparılır."
+      ]
+    }
+  ]
+}

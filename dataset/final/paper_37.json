@@ -1,0 +1,126 @@
+{
+  "article_id": 37,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128408.html",
+  "title": "“Yüksəliş” müsabiqəsinin 2026-cı ildə keçirilməsinə bir milyon manat ayrılıb - SƏRƏNCAM",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Respublikasının Prezidenti",
+        "role_in_story": "Sərəncam imzalayan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trendxəbər verir ki, bununla bağlı Prezident İlham Əliyev Sərəncam imzalayıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Respublikası Prezidentinin ehtiyat fondu",
+        "org_type": "dövlət fondu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Sərəncama əsasən, 2026-cı ildə növbəti “Yüksəliş” müsabiqəsinin keçirilməsi ilə bağlı cari işlərin görülməsi üçün Azərbaycan Respublikasının 2025-ci il dövlət büdcəsində nəzərdə tutulmuş Azərbaycan Respublikası Prezidentinin ehtiyat fondundan Azərbaycan Respublikasının Gənclər və İdman Nazirliyinə 1 000 000 (bir milyon) manat ayrılıb."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikasının Gənclər və İdman Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Sərəncama əsasən, 2026-cı ildə növbəti “Yüksəliş” müsabiqəsinin keçirilməsi ilə bağlı cari işlərin görülməsi üçün Azərbaycan Respublikasının 2025-ci il dövlət büdcəsində nəzərdə tutulmuş Azərbaycan Respublikası Prezidentinin ehtiyat fondundan Azərbaycan Respublikasının Gənclər və İdman Nazirliyinə 1 000 000 (bir milyon) manat ayrılıb."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikasının Maliyyə Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının Maliyyə Nazirliyi bu Sərəncamın 1-ci hissəsində nəzərdə tutulan maliyyələşməni təmin etməlidir."
+        ]
+      },
+      {
+        "name": "Təşkilat Komitəsi",
+        "org_type": "təşkilat komitəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Yüksəliş” müsabiqəsinin təsis edilməsi haqqında” Azərbaycan Respublikasının Prezidentinin 2019-cu il 26 iyul tarixli 1354 nömrəli Sərəncamı ilə yaradılmış Təşkilat Komitəsi bu Sərəncamdan irəli gələn məsələləri həll etməlidir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının 2025-ci il dövlət büdcəsində nəzərdə tutulmuş Azərbaycan Respublikası Prezidentinin ehtiyat fondundan Azərbaycan Respublikasının Gənclər və İdman Nazirliyinə 1 000 000 (bir milyon) manat ayrılıb"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "sərəncam imzalanması və vəsait ayrılması",
+      "description": "Prezident İlham Əliyevin Sərəncamı ilə 2026-cı ildə keçiriləcək növbəti “Yüksəliş” müsabiqəsinin təşkili ilə bağlı cari işlərin görülməsi üçün Azərbaycan Respublikası Prezidentinin ehtiyat fondundan Gənclər və İdman Nazirliyinə 1 000 000 manat ayrılıb və Maliyyə Nazirliyinə bu maliyyələşməni təmin etmək tapşırılıb.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikası Prezidentinin ehtiyat fondu",
+        "Azərbaycan Respublikasının Gənclər və İdman Nazirliyi",
+        "Azərbaycan Respublikasının Maliyyə Nazirliyi",
+        "Təşkilat Komitəsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "“Yüksəliş” müsabiqəsinin 2026-cı ildə keçirilməsinə bir milyon manat ayrılıb.",
+        "Trendxəbər verir ki, bununla bağlı Prezident İlham Əliyev Sərəncam imzalayıb.",
+        "Sərəncama əsasən, 2026-cı ildə növbəti “Yüksəliş” müsabiqəsinin keçirilməsi ilə bağlı cari işlərin görülməsi üçün Azərbaycan Respublikasının 2025-ci il dövlət büdcəsində nəzərdə tutulmuş Azərbaycan Respublikası Prezidentinin ehtiyat fondundan Azərbaycan Respublikasının Gənclər və İdman Nazirliyinə 1 000 000 (bir milyon) manat ayrılıb.",
+        "Azərbaycan Respublikasının Maliyyə Nazirliyi bu Sərəncamın 1-ci hissəsində nəzərdə tutulan maliyyələşməni təmin etməlidir.",
+        "“Yüksəliş” müsabiqəsinin təsis edilməsi haqqında” Azərbaycan Respublikasının Prezidentinin 2019-cu il 26 iyul tarixli 1354 nömrəli Sərəncamı ilə yaradılmış Təşkilat Komitəsi bu Sərəncamdan irəli gələn məsələləri həll etməlidir."
+      ]
+    },
+    {
+      "event_type": "təşkilatın yaradılması",
+      "description": "“Yüksəliş” müsabiqəsinin təsis edilməsi haqqında Azərbaycan Respublikası Prezidentinin 2019-cu il 26 iyul tarixli 1354 nömrəli Sərəncamı ilə müsabiqə üzrə Təşkilat Komitəsi yaradılıb.",
+      "date": "2019-07-26",
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Təşkilat Komitəsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "“Yüksəliş” müsabiqəsinin təsis edilməsi haqqında” Azərbaycan Respublikasının Prezidentinin 2019-cu il 26 iyul tarixli 1354 nömrəli Sərəncamı ilə yaradılmış Təşkilat Komitəsi bu Sərəncamdan irəli gələn məsələləri həll etməlidir."
+      ]
+    },
+    {
+      "event_type": "Maliyyə vəsaitinin ayrılması",
+      "description": "2026-cı ildə 'Yüksəliş' müsabiqəsinin keçirilməsi üçün Prezidentin ehtiyat fondundan 1 milyon manat vəsait ayrılıb.",
+      "date": "2025-ci il büdcəsi",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikasının Gənclər və İdman Nazirliyi",
+        "Azərbaycan Respublikasının Maliyyə Nazirliyi",
+        "Azərbaycan Respublikası Prezidentinin ehtiyat fondu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Sərəncama əsasən, 2026-cı ildə növbəti “Yüksəliş” müsabiqəsinin keçirilməsi ilə bağlı cari işlərin görülməsi üçün... 1 000 000 (bir milyon) manat ayrılıb."
+      ]
+    }
+  ],
+  "risks": []
+}

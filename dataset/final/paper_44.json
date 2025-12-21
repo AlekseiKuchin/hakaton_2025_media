@@ -1,0 +1,119 @@
+{
+  "article_id": 44,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251211090246742-Paytaxtda-sixliq-mushahide-olunan-kuche-ve-prospektler",
+  "title": "Paytaxtda sıxlıq müşahidə olunan küçə və prospektlər",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Daxili İşlər Nazirliyinin Nəqliyyatı İntellektual İdarəetmə Mərkəzi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu barədə Daxili İşlər Nazirliyinin Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) məlumat yayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Paytaxtda sıxlıq müşahidə olunan küçə və prospektlər açıqlanıb."
+        ]
+      },
+      {
+        "name": "Bakı-Sumqayıt şosesi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "1. Bakı-Sumqayıt şosesi, \"20 Yanvar\" metro stansiyası istiqamətində;"
+        ]
+      },
+      {
+        "name": "Alı Mustafayev küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "2. Alı Mustafayev küçəsi, Ziya Bünyadov prospekti istiqamətində;"
+        ]
+      },
+      {
+        "name": "Ziya Bünyadov prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "2. Alı Mustafayev küçəsi, Ziya Bünyadov prospekti istiqamətində;"
+        ]
+      },
+      {
+        "name": "Əbdülvahab Salamzadə küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "3. Əbdülvahab Salamzadə küçəsi, Ziya Bünyadov prospekti istiqamətində;"
+        ]
+      },
+      {
+        "name": "Tbilisi prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "4. Tbilisi prospekti, \"20 Yanvar\" metro stansiyasından mərkəz istiqamətində;"
+        ]
+      },
+      {
+        "name": "Babək prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "5. Babək prospekti, mərkəz istiqamətində;"
+        ]
+      },
+      {
+        "name": "Bakıxanov küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "6. Bakıxanov küçəsi, İnşaatçılar prospekti ilə kəsişmədən \"Dədə Qorqud\" parkı istiqamətində;"
+        ]
+      },
+      {
+        "name": "Xətai prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "7. Xətai prospekti, Heydər Əliyev prospekti istiqamətində;"
+        ]
+      },
+      {
+        "name": "Heydər Əliyev prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "7. Xətai prospekti, Heydər Əliyev prospekti istiqamətində;"
+        ]
+      },
+      {
+        "name": "Mikayıl Müşfiq küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "8. Mikayıl Müşfiq küçəsi, \"Badamdar\" dairəsindən 20 nörməli məktəb-lisey istiqamətində sıxlıq müşahidə olunur."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "məlumatlandırma",
+      "description": "Paytaxtın müxtəlif küçə və prospektlərində sıxlıq müşahidə olunması barədə məlumat",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Daxili İşlər Nazirliyinin Nəqliyyatı İntellektual İdarəetmə Mərkəzi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Paytaxtda sıxlıq müşahidə olunan küçə və prospektlər açıqlanıb.",
+        "1news.azxəbər verir ki, bu barədə Daxili İşlər Nazirliyinin Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) məlumat yayıb."
+      ]
+    }
+  ],
+  "risks": []
+}

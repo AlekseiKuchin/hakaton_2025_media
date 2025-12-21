@@ -1,0 +1,124 @@
+{
+  "article_id": 28,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128459.html",
+  "title": "Sahibə Qafarova Lord Olderdaysla iqtisadi və parlamentlərarası əməkdaşlığı müzakirə edib (FOTO)",
+  "entities": {
+    "persons": [
+      {
+        "name": "Sahibə Qafarova",
+        "position": "Milli Məclisin sədri",
+        "role_in_story": "Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığının ticarət elçisi ilə görüşən və parlamentlərarası əməkdaşlığı müzakirə edən parlament rəhbəri",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Məclisin sədri Sahibə Qafarova dekabrın 10-da ölkəmizdə səfərdə olan Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığının Azərbaycan Respublikası üzrə ticarət elçisi Lord Olderdaysla görüşüb.",
+          "Söhbət zamanı Milli Məclisin sədri Sahibə Qafarova iki ölkənin parlamentləri arasında əlaqələrin inkişafından məmnunluğunu bildirərək, özünün 2022-ci ildə Böyük Britaniyaya rəsmi səfərini xatırladıb"
+        ]
+      },
+      {
+        "name": "Lord Olderdays",
+        "position": "Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığının Azərbaycan Respublikası üzrə ticarət elçisi",
+        "role_in_story": "Azərbaycana səfər edən və əməkdaşlıq məsələlərini müzakirə edən Birləşmiş Krallıq nümayəndəsi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Məclisin sədri Sahibə Qafarova dekabrın 10-da ölkəmizdə səfərdə olan Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığının Azərbaycan Respublikası üzrə ticarət elçisi Lord Olderdaysla görüşüb.",
+          "Görüş üçün təşəkkürünü bildirən Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığının Azərbaycan Respublikası üzrə ticarət elçisi Lord Olderdays iki ölkə arasında müxtəlif sahələrdə əməkdaşlığın inkişafından danışıb"
+        ]
+      },
+      {
+        "name": "İlham Əliyev",
+        "position": "Prezident",
+        "role_in_story": "Birləşmiş Krallığa səfərləri xatırlanan Azərbaycan Prezidenti",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İki ölkə arasındakı münasibətlərin inkişafında yüksək səviyyəli səfərlərin və görüşlərin əhəmiyyəti vurğulanaraq, bu baxımdan Prezident İlham Əliyevin Birləşmiş Krallığa səfərlərinin, Birləşmiş Krallığın Baş naziri Kir Starmerin ötən il COP29-da iştirak üçün ölkəmizə səfərinin ikitərəfli əməkdaşlıq gündəliyi baxımından önəmi diqqətə çatdırılıb."
+        ]
+      },
+      {
+        "name": "Kir Starmer",
+        "position": "Birləşmiş Krallığın Baş naziri",
+        "role_in_story": "COP29-da iştirak üçün Azərbaycana səfər etmiş Birləşmiş Krallıq Baş naziri",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İki ölkə arasındakı münasibətlərin inkişafında yüksək səviyyəli səfərlərin və görüşlərin əhəmiyyəti vurğulanaraq, bu baxımdan Prezident İlham Əliyevin Birləşmiş Krallığa səfərlərinin, Birləşmiş Krallığın Baş naziri Kir Starmerin ötən il COP29-da iştirak üçün ölkəmizə səfərinin ikitərəfli əməkdaşlıq gündəliyi baxımından önəmi diqqətə çatdırılıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Milli Məclis",
+        "org_type": "parlament",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Məclisin sədri Sahibə Qafarova dekabrın 10-da ölkəmizdə səfərdə olan Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığının Azərbaycan Respublikası üzrə ticarət elçisi Lord Olderdaysla görüşüb.",
+          "Bildirilib ki, Milli Məclisin Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığı ilə parlamentlərarası əlaqələr üzrə işçi qrupu ən böyük qruplardan biridir."
+        ]
+      },
+      {
+        "name": "COP29",
+        "org_type": "beynəlxalq konfrans",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Birləşmiş Krallığın Baş naziri Kir Starmerin ötən il COP29-da iştirak üçün ölkəmizə səfərinin ikitərəfli əməkdaşlıq gündəliyi baxımından önəmi diqqətə çatdırılıb.",
+          "Qonaq Azərbaycanın olduqca əlverişli geostrateji mövqeyi, Orta Dəhlizin fəaliyyətindəki əhəmiyyətli rolu, yeni istiqamətlər və sahələr üzrə əməkdaşlıq imkanları, Azərbaycanda keçirilmiş COP29-un əhəmiyyəti barədə fikirlərini bölüşüb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Qonaq Azərbaycanın olduqca əlverişli geostrateji mövqeyi, Orta Dəhlizin fəaliyyətindəki əhəmiyyətli rolu, yeni istiqamətlər və sahələr üzrə əməkdaşlıq imkanları, Azərbaycanda keçirilmiş COP29-un əhəmiyyəti barədə fikirlərini bölüşüb."
+        ]
+      },
+      {
+        "name": "Böyük Britaniya",
+        "country": "Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığı",
+        "evidence_sentences": [
+          "Söhbət zamanı Milli Məclisin sədri Sahibə Qafarova iki ölkənin parlamentləri arasında əlaqələrin inkişafından məmnunluğunu bildirərək, özünün 2022-ci ildə Böyük Britaniyaya rəsmi səfərini xatırladıb"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "görüş",
+      "description": "Milli Məclisin sədri Sahibə Qafarovanın Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığının Azərbaycan üzrə ticarət elçisi Lord Olderdaysla görüşü",
+      "date": "dekabrın 10-u",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Sahibə Qafarova",
+        "Lord Olderdays"
+      ],
+      "participants_organizations": [
+        "Milli Məclis"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Milli Məclisin sədri Sahibə Qafarova dekabrın 10-da ölkəmizdə səfərdə olan Böyük Britaniya və Şimali İrlandiya Birləşmiş Krallığının Azərbaycan Respublikası üzrə ticarət elçisi Lord Olderdaysla görüşüb."
+      ]
+    },
+    {
+      "event_type": "rəsmi səfər",
+      "description": "Sahibə Qafarovanın Böyük Britaniyaya rəsmi səfəri",
+      "date": "2022-ci il",
+      "location": "Böyük Britaniya",
+      "participants_persons": [
+        "Sahibə Qafarova"
+      ],
+      "participants_organizations": [
+        "Milli Məclis"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Söhbət zamanı Milli Məclisin sədri Sahibə Qafarova iki ölkənin parlamentləri arasında əlaqələrin inkişafından məmnunluğunu bildirərək, özünün 2022-ci ildə Böyük Britaniyaya rəsmi səfərini xatırladıb"
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,150 @@
+{
+  "article_id": 26,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128501.html",
+  "title": "Bakıda Azərbaycan və Rusiya XİN-ləri arasında siyasi məsləhətləşmələrin növbəti raundu keçirilib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Samir Şərifov",
+        "position": "Azərbaycan Respublikasının xarici işlər nazirinin müavini",
+        "role_in_story": "Azərbaycan nümayəndə heyətinin rəhbəri kimi siyasi məsləhətləşmələrdə iştirak edib",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Məsləhətləşmələrdə Azərbaycan nümayəndə heyətinə xarici işlər nazirinin müavini Samir Şərifov, Rusiya tərəfinə isə xarici işlər nazirinin müavini Mixail Qaluzin rəhbərlik edib."
+        ]
+      },
+      {
+        "name": "Mixail Qaluzin",
+        "position": "Rusiya Federasiyasının xarici işlər nazirinin müavini",
+        "role_in_story": "Rusiya tərəfinin nümayəndə heyətinə rəhbərlik edib",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Məsləhətləşmələrdə Azərbaycan nümayəndə heyətinə xarici işlər nazirinin müavini Samir Şərifov, Rusiya tərəfinə isə xarici işlər nazirinin müavini Mixail Qaluzin rəhbərlik edib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Respublikasının Xarici İşlər Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "9 dekabr 2025-ci il tarixində Bakı şəhərində Azərbaycan Respublikasının Xarici İşlər Nazirliyi ilə Rusiya Federasiyasının Xarici İşlər Nazirliyi arasında siyasi məsləhətləşmələrin növbəti raundu baş tutub."
+        ]
+      },
+      {
+        "name": "Rusiya Federasiyasının Xarici İşlər Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Rusiya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "9 dekabr 2025-ci il tarixində Bakı şəhərində Azərbaycan Respublikasının Xarici İşlər Nazirliyi ilə Rusiya Federasiyasının Xarici İşlər Nazirliyi arasında siyasi məsləhətləşmələrin növbəti raundu baş tutub."
+        ]
+      },
+      {
+        "name": "Trend",
+        "org_type": "KİV",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trendxəbər verir ki, məlumatı Xarici İşlər Nazirliyi yayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı şəhəri",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "9 dekabr 2025-ci il tarixində Bakı şəhərində Azərbaycan Respublikasının Xarici İşlər Nazirliyi ilə Rusiya Federasiyasının Xarici İşlər Nazirliyi arasında siyasi məsləhətləşmələrin növbəti raundu baş tutub."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Tərəflər Azərbaycan-Rusiya ikitərəfli münasibətlərinin mövcud vəziyyəti, gündəlikdə duran məsələlər, eləcə də qarşılıqlı maraq doğuran beynəlxalq və regional mövzular üzrə geniş fikir mübadiləsi aparıblar."
+        ]
+      },
+      {
+        "name": "Rusiya Federasiyası",
+        "country": "Rusiya",
+        "evidence_sentences": [
+          "Tərəflər Azərbaycan-Rusiya ikitərəfli münasibətlərinin mövcud vəziyyəti, gündəlikdə duran məsələlər, eləcə də qarşılıqlı maraq doğuran beynəlxalq və regional mövzular üzrə geniş fikir mübadiləsi aparıblar."
+        ]
+      },
+      {
+        "name": "Düşənbə",
+        "country": "Tacikistan",
+        "evidence_sentences": [
+          "Bildirilib ki, bu ilin 9 oktyabrında Düşənbədə iki ölkə liderlərinin görüşündə əldə olunan razılaşmalar ikitərəfli siyasi dialoqun əsasını təşkil edir."
+        ]
+      },
+      {
+        "name": "Ermənistan",
+        "country": "Ermənistan",
+        "evidence_sentences": [
+          "Bundan əlavə, regional platformalar çərçivəsində əməkdaşlıq məsələləri nəzərdən keçirilib və Azərbaycanla Ermənistan arasında ikitərəfli normallaşma prosesi barədə Rusiya tərəfinə ətraflı məlumat verilib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "siyasi_məsləhətləşmə",
+      "description": "Bakı şəhərində Azərbaycan və Rusiya Xarici İşlər Nazirlikləri arasında siyasi məsləhətləşmələrin növbəti raundu keçirilib.",
+      "date": "2025-12-09",
+      "location": "Bakı şəhəri",
+      "participants_persons": [
+        "Samir Şərifov",
+        "Mixail Qaluzin"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikasının Xarici İşlər Nazirliyi",
+        "Rusiya Federasiyasının Xarici İşlər Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "9 dekabr 2025-ci il tarixində Bakı şəhərində Azərbaycan Respublikasının Xarici İşlər Nazirliyi ilə Rusiya Federasiyasının Xarici İşlər Nazirliyi arasında siyasi məsləhətləşmələrin növbəti raundu baş tutub.",
+        "Məsləhətləşmələrdə Azərbaycan nümayəndə heyətinə xarici işlər nazirinin müavini Samir Şərifov, Rusiya tərəfinə isə xarici işlər nazirinin müavini Mixail Qaluzin rəhbərlik edib."
+      ]
+    },
+    {
+      "event_type": "diplomatik_görüş",
+      "description": "Düşənbədə iki ölkə liderləri arasında keçirilmiş görüşdə əldə olunan razılaşmalar ikitərəfli siyasi dialoqun əsasını təşkil edir.",
+      "date": "2025-10-09",
+      "location": "Düşənbə",
+      "participants_persons": [],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bildirilib ki, bu ilin 9 oktyabrında Düşənbədə iki ölkə liderlərinin görüşündə əldə olunan razılaşmalar ikitərəfli siyasi dialoqun əsasını təşkil edir."
+      ]
+    },
+    {
+      "event_type": "müzakirə",
+      "description": "Azərbaycan və Rusiya nümayəndələri iqtisadi, ticarət, humanitar və digər sahələrdə əməkdaşlıq perspektivlərini, regional platformalar çərçivəsində əməkdaşlığı və Azərbaycanla Ermənistan arasında ikitərəfli normallaşma prosesini müzakirə ediblər.",
+      "date": "2025-12-09",
+      "location": "Bakı şəhəri",
+      "participants_persons": [
+        "Samir Şərifov",
+        "Mixail Qaluzin"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikasının Xarici İşlər Nazirliyi",
+        "Rusiya Federasiyasının Xarici İşlər Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Tərəflər Azərbaycan-Rusiya ikitərəfli münasibətlərinin mövcud vəziyyəti, gündəlikdə duran məsələlər, eləcə də qarşılıqlı maraq doğuran beynəlxalq və regional mövzular üzrə geniş fikir mübadiləsi aparıblar.",
+        "Siyasi məsləhətləşmələr zamanı iqtisadi, ticarət, humanitar və digər sahələrdə əməkdaşlıq perspektivləri də müzakirə olunub.",
+        "Bundan əlavə, regional platformalar çərçivəsində əməkdaşlıq məsələləri nəzərdən keçirilib və Azərbaycanla Ermənistan arasında ikitərəfli normallaşma prosesi barədə Rusiya tərəfinə ətraflı məlumat verilib."
+      ]
+    }
+  ],
+  "risks": []
+}

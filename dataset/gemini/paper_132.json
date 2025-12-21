@@ -1,0 +1,85 @@
+{
+  "article_id": 132,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251203012906310-Yasamalda-yanginda-helak-olan-Konul-Velibeylinin-qizi-komadan-ayilib",
+  "title": "Yasamalda yanğında həlak olan Könül Vəlibəylinin qızı komadan ayılıb",
+  "entities": {
+    "persons": [
+      {
+        "name": "Ləman Qulamova",
+        "position": null,
+        "role_in_story": "Yanğında xəsarət alan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Noyabrın 21-də Yasamal rayonu, M.Seyidov küçəsində yerləşən yaşayış binasında baş vermiş yanğında xəsarət almış 2000-ci il təvəllüdlü Ləman Qulamovanın vəziyyəti açıqlanıb."
+        ]
+      },
+      {
+        "name": "Könül Vəlibəyli",
+        "position": null,
+        "role_in_story": "Yanğında həlak olan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Yasamalda yanğında həlak olan Könül Vəlibəylinin qızı komadan ayılıb"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Yeni Klinika",
+        "org_type": "Tibbi müəssisə",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu barədə Yeni Klinikadan məlumat verilib.",
+          "Bildirilib ki, onun Yeni Klinikanın Reanimasiya şöbəsində müalicəsi davam etdirilir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Yasamal rayonu, M.Seyidov küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Noyabrın 21-də Yasamal rayonu, M.Seyidov küçəsində yerləşən yaşayış binasında baş vermiş yanğında xəsarət almış..."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Yanğın",
+      "description": "Yaşayış binasında baş vermiş yanğın hadisəsi",
+      "date": "21 noyabr",
+      "location": "Yasamal rayonu, M.Seyidov küçəsi",
+      "participants_persons": [
+        "Ləman Qulamova",
+        "Könül Vəlibəyli"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Noyabrın 21-də Yasamal rayonu, M.Seyidov küçəsində yerləşən yaşayış binasında baş vermiş yanğında xəsarət almış 2000-ci il təvəllüdlü Ləman Qulamovanın vəziyyəti açıqlanıb."
+      ]
+    },
+    {
+      "event_type": "Tibbi vəziyyətin açıqlanması",
+      "description": "Xəstənin komadan ayılması və müalicəsinin davam etdirilməsi",
+      "date": null,
+      "location": "Yeni Klinika",
+      "participants_persons": [
+        "Ləman Qulamova"
+      ],
+      "participants_organizations": [
+        "Yeni Klinika"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Xəstə koma vəziyyətindən çıxıb, süni tənəffüs aparatından ayrılıb, huşu açıqdır və adekvatdır."
+      ]
+    }
+  ],
+  "risks": []
+}

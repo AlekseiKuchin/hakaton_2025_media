@@ -1,0 +1,202 @@
+{
+  "article_id": 123,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251204050254289-Neftchalada-ilk-Baliq-Festivalindan-FOTOREPORTAJ",
+  "title": "Neftçalada ilk Balıq Festivalından FOTOREPORTAJ",
+  "entities": {
+    "persons": [
+      {
+        "name": "Mirhəsən Seyidov",
+        "position": "Neftçala Rayon İcra Hakimiyyətinin başçısı",
+        "role_in_story": "Festivalın açılışında çıxış edən və tədbirin əhəmiyyətini vurğulayan rəsmi şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Açılışda RİH başçısı Mirhəsən Seyidov festivalın Neftçalanın turizm və iqtisadi potensialının tanıdılmasına verdiyi töhfəni vurğulayıb."
+        ]
+      },
+      {
+        "name": "Anar Cəfərov",
+        "position": "Aqrar İnnovasiya Mərkəzinin direktoru",
+        "role_in_story": "Festivalda çıxış edən rəsmi qonaq",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Aqrar İnnovasiya Mərkəzinin direktoru Anar Cəfərov, Balıqçılıq və Akvakultura Mərkəzinin direktoru Ceyhun Əliyev və digər qonaqlar çıxış edərək festival iştirakçlılarına festivalın işlərində uğurlar arzu ediblər."
+        ]
+      },
+      {
+        "name": "Ceyhun Əliyev",
+        "position": "Balıqçılıq və Akvakultura Mərkəzinin direktoru",
+        "role_in_story": "Festivalda çıxış edən rəsmi qonaq",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Aqrar İnnovasiya Mərkəzinin direktoru Anar Cəfərov, Balıqçılıq və Akvakultura Mərkəzinin direktoru Ceyhun Əliyev və digər qonaqlar çıxış edərək festival iştirakçlılarına festivalın işlərində uğurlar arzu ediblər."
+        ]
+      },
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Respublikasının Prezidenti",
+        "role_in_story": "Müvafiq sərəncam verən və bölgəyə səfər etmiş dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının Prezidenti cənab İlham Əliyevin müvafiq sərəncamı ilə Balıqçılıq və Akvakultura Mərkəzinin yaradılması,balıqçılığa dövlət qayğısının artırılması haqqında festival iştirakçılarına məlumat verilib."
+        ]
+      },
+      {
+        "name": "Mehriban Əliyeva",
+        "position": "Birinci vitse-prezident",
+        "role_in_story": "Bölgəyə səfər etmiş dövlət rəsmisi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "O, Azərbaycan Respublikasının Prezidenti cənab İlham Əliyev və Birinci vitse-prezident Mehriban xanım Əliyevanın Neftçala rayonuna səfəri zamanı yeni açılıb istifadəyə verilən “Azerbaijan Fish Farm” MMC-nin Yenikənd Nərə Damazlıq Təsərrüfatında yaradılan şərait haqqında məlumat verərək..."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Neftçala Rayon İcra Hakimiyyəti",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Neftçala Rayon İcra Hakimiyyəti, Aqrar İnnovasiya Mərkəzi və Balıqçılıq və Akvakultura Mərkəzinin, “İODİCO” MMC-nin təşkil etdiyi tədbirə ölkənin müxtəlif bölgələrindən qonaqlar və dövlət rəsmiləri qatılıb."
+        ]
+      },
+      {
+        "name": "Aqrar İnnovasiya Mərkəzi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Neftçala Rayon İcra Hakimiyyəti, Aqrar İnnovasiya Mərkəzi və Balıqçılıq və Akvakultura Mərkəzinin, “İODİCO” MMC-nin təşkil etdiyi tədbirə ölkənin müxtəlif bölgələrindən qonaqlar və dövlət rəsmiləri qatılıb."
+        ]
+      },
+      {
+        "name": "Balıqçılıq və Akvakultura Mərkəzi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının Prezidenti cənab İlham Əliyevin müvafiq sərəncamı ilə Balıqçılıq və Akvakultura Mərkəzinin yaradılması... haqqında festival iştirakçılarına məlumat verilib."
+        ]
+      },
+      {
+        "name": "“İODİCO” MMC",
+        "org_type": "Özəl şirkət",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Neftçala Rayon İcra Hakimiyyəti, Aqrar İnnovasiya Mərkəzi və Balıqçılıq və Akvakultura Mərkəzinin, “İODİCO” MMC-nin təşkil etdiyi tədbirə ölkənin müxtəlif bölgələrindən qonaqlar və dövlət rəsmiləri qatılıb."
+        ]
+      },
+      {
+        "name": "“Azerbaijan Fish Farm” MMC",
+        "org_type": "Özəl şirkət",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "...yeni açılıb istifadəyə verilən “Azerbaijan Fish Farm” MMC-nin Yenikənd Nərə Damazlıq Təsərrüfatında yaradılan şərait haqqında məlumat verərək..."
+        ]
+      },
+      {
+        "name": "Kənd Təsərrüfatı Nazirliyi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "O, sonda festivalın keçirilməsinə dəstək verən Kənd Təsərrüfatı Nazirliyinə... təşəkkürünü bildirib."
+        ]
+      },
+      {
+        "name": "Gənclər və İdman Nazirliyi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "...Gənclər və İdman Nazirliyinə,Mədəniyyət Nazirliyinə və digər dövlət qurumlarına rayon ictimaiyyəti adından təşəkkürünü bildirib."
+        ]
+      },
+      {
+        "name": "Mədəniyyət Nazirliyi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "...Gənclər və İdman Nazirliyinə,Mədəniyyət Nazirliyinə və digər dövlət qurumlarına rayon ictimaiyyəti adından təşəkkürünü bildirib."
+        ]
+      },
+      {
+        "name": "Neftçala Peşə Məktəbi",
+        "org_type": "Təhsil müəssisəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "RİH başçısı Respublikada ilk balıqçılıq peşə təhsilinin də Neftçala Peşə Məktəbində tədris olunması barədə festival iştirakçılarına məlumat verib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Neftçala",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "4 dekabr 2025-ci ildə Neftçala şəhərinin Bayraq Meydanında keçirilən “Balıq və Aqrar Biznes Festivalı” böyük izdihamla baş tutub."
+        ]
+      },
+      {
+        "name": "Bayraq Meydanı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "4 dekabr 2025-ci ildə Neftçala şəhərinin Bayraq Meydanında keçirilən “Balıq və Aqrar Biznes Festivalı” böyük izdihamla baş tutub."
+        ]
+      },
+      {
+        "name": "Yenikənd Nərə Damazlıq Təsərrüfatı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "...“Azerbaijan Fish Farm” MMC-nin Yenikənd Nərə Damazlıq Təsərrüfatında yaradılan şərait haqqında məlumat verərək..."
+        ]
+      },
+      {
+        "name": "Kür çayı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Kür çayında qayıqla gəzinti, kanoe nümayişləri və balıq körpələrinin suya buraxılması festivalın ən yaddaqalan hissələrindən olub."
+        ]
+      },
+      {
+        "name": "Xəzər dənizi",
+        "country": null,
+        "evidence_sentences": [
+          "Ümumilikdə, Xəzər dənizinin, Kür çayının və balıqçılıq təsərrüfatlarının balıq məhsulları və digər aqrar məhsullar satışa çıxarılıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Festival",
+      "description": "Neftçala şəhərində keçirilən “Balıq və Aqrar Biznes Festivalı”, balıqçılıq və aqrar məhsulların sərgisi, kulinariya təqdimatları və əyləncə proqramları ilə qeyd olunub.",
+      "date": "4 dekabr 2025",
+      "location": "Neftçala şəhəri, Bayraq Meydanı",
+      "participants_persons": [
+        "Mirhəsən Seyidov",
+        "Anar Cəfərov",
+        "Ceyhun Əliyev"
+      ],
+      "participants_organizations": [
+        "Neftçala Rayon İcra Hakimiyyəti",
+        "Aqrar İnnovasiya Mərkəzi",
+        "Balıqçılıq və Akvakultura Mərkəzi",
+        "“İODİCO” MMC",
+        "Kənd Təsərrüfatı Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "4 dekabr 2025-ci ildə Neftçala şəhərinin Bayraq Meydanında keçirilən “Balıq və Aqrar Biznes Festivalı” böyük izdihamla baş tutub."
+      ]
+    }
+  ],
+  "risks": []
+}

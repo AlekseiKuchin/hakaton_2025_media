@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Models (большие файлы)
 models/xlm-roberta-ner/
 models/deeppavlov-ner/
@@ -32,3 +33,17 @@ training.log
 
 # Env
 .env
+=======
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+pgdata
+.env
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+>>>>>>> origin/dataset

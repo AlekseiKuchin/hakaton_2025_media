@@ -1,0 +1,103 @@
+{
+  "article_id": 23,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128528.html",
+  "title": "Azərbaycan BMT-nin iki komissiyasına üzv seçilib",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "BMT",
+        "org_type": "Beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "10 dekabr 2025-ci il tarixində Nyu-York şəhərində BMT-də keçirilmiş seçkilərdə Azərbaycan Respublikası BMT-nin Əhali və İnkişaf Komissiyasının (CPD) 2026-2030-cu illər üzrə və Sosial İnkişaf Komissiyasının (CsocD) 2025-2029-cu illər üzrə üzvlüyünə seçilib."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikası",
+        "org_type": "Dövlət",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikası BMT-nin Əhali və İnkişaf Komissiyasının (CPD) 2026-2030-cu illər üzrə və Sosial İnkişaf Komissiyasının (CsocD) 2025-2029-cu illər üzrə üzvlüyünə seçilib."
+        ]
+      },
+      {
+        "name": "BMT-nin Əhali və İnkişaf Komissiyası (CPD)",
+        "org_type": "Komissiya",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikası BMT-nin Əhali və İnkişaf Komissiyasının (CPD) 2026-2030-cu illər üzrə və Sosial İnkişaf Komissiyasının (CsocD) 2025-2029-cu illər üzrə üzvlüyünə seçilib."
+        ]
+      },
+      {
+        "name": "Sosial İnkişaf Komissiyası (CsocD)",
+        "org_type": "Komissiya",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikası BMT-nin Əhali və İnkişaf Komissiyasının (CPD) 2026-2030-cu illər üzrə və Sosial İnkişaf Komissiyasının (CsocD) 2025-2029-cu illər üzrə üzvlüyünə seçilib."
+        ]
+      },
+      {
+        "name": "Xarici İşlər Nazirliyi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trend xəbər verir ki, bu barədə Xarici İşlər Nazirliyi məlumat yayıb."
+        ]
+      },
+      {
+        "name": "ECOSOC",
+        "org_type": "BMT orqanı",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Hər iki komissiya BMT-nin iqtisadi və sosial məsələləri üzrə əsas orqanı olan ECOSOC-un funksional komissiyalarıdır."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Nyu-York",
+        "country": "ABŞ",
+        "evidence_sentences": [
+          "10 dekabr 2025-ci il tarixində Nyu-York şəhərində BMT-də keçirilmiş seçkilərdə Azərbaycan Respublikası BMT-nin Əhali və İnkişaf Komissiyasının (CPD) 2026-2030-cu illər üzrə və Sosial İnkişaf Komissiyasının (CsocD) 2025-2029-cu illər üzrə üzvlüyünə seçilib."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanın BMT Komissiyalarında təmsil olunması ölkəmizin sosial müdafiə islahatları... sahəsindəki prioritetlərinin beynəlxalq müstəvidə təqdim edilməsinə... şərait yaradacaq."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Seçki",
+      "description": "Azərbaycan Respublikasının BMT-nin Əhali və İnkişaf Komissiyasına (CPD) və Sosial İnkişaf Komissiyasına (CsocD) üzv seçilməsi.",
+      "date": "10 dekabr 2025-ci il",
+      "location": "Nyu-York",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Respublikası",
+        "BMT",
+        "BMT-nin Əhali və İnkişaf Komissiyası (CPD)",
+        "Sosial İnkişaf Komissiyası (CsocD)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "10 dekabr 2025-ci il tarixində Nyu-York şəhərində BMT-də keçirilmiş seçkilərdə Azərbaycan Respublikası BMT-nin Əhali və İnkişaf Komissiyasının (CPD) 2026-2030-cu illər üzrə və Sosial İnkişaf Komissiyasının (CsocD) 2025-2029-cu illər üzrə üzvlüyünə seçilib."
+      ]
+    }
+  ],
+  "risks": []
+}

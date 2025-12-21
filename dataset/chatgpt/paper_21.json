@@ -1,0 +1,166 @@
+{
+  "article_id": 21,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128556.html",
+  "title": "Sürücülərin NƏZƏRİNƏ: Bakıda bu yollarda sıxlıq var - SİYAHI (FOTO)",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM)",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trendxəbər verir ki, bu barədə Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) məlumat yayıb."
+        ]
+      },
+      {
+        "name": "Trendxəbər",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trendxəbər verir ki, bu barədə Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) məlumat yayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı-Sumqayıt şosesi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Hal-hazırda yollardakı vəziyyət:1. Bakı-Sumqayıt şosesi, \"20 Yanvar\" metro stansiyası istiqamətində;"
+        ]
+      },
+      {
+        "name": "\"20 Yanvar\" metro stansiyası",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Hal-hazırda yollardakı vəziyyət:1. Bakı-Sumqayıt şosesi, \"20 Yanvar\" metro stansiyası istiqamətində;",
+          "4. Tbilisi prospekti, \"20 Yanvar\" metro stansiyasından mərkəz istiqamətində;"
+        ]
+      },
+      {
+        "name": "Alı Mustafayev küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "2. Alı Mustafayev küçəsi, Ziya Bünyadov prospekti istiqamətində;"
+        ]
+      },
+      {
+        "name": "Ziya Bünyadov prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "2. Alı Mustafayev küçəsi, Ziya Bünyadov prospekti istiqamətində;",
+          "3. Əbdülvahab Salamzadə küçəsi, Ziya Bünyadov prospekti istiqamətində;"
+        ]
+      },
+      {
+        "name": "Əbdülvahab Salamzadə küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "3. Əbdülvahab Salamzadə küçəsi, Ziya Bünyadov prospekti istiqamətində;"
+        ]
+      },
+      {
+        "name": "Tbilisi prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "4. Tbilisi prospekti, \"20 Yanvar\" metro stansiyasından mərkəz istiqamətində;"
+        ]
+      },
+      {
+        "name": "Babək prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "5. Babək prospekti, mərkəz istiqamətində;"
+        ]
+      },
+      {
+        "name": "Bakıxanov küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "6. Bakıxanov küçəsi, İnşaatçılar prospekti ilə kəsişmədən \"Dədə Qorqud\" parkı istiqamətində;"
+        ]
+      },
+      {
+        "name": "İnşaatçılar prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "6. Bakıxanov küçəsi, İnşaatçılar prospekti ilə kəsişmədən \"Dədə Qorqud\" parkı istiqamətində;"
+        ]
+      },
+      {
+        "name": "\"Dədə Qorqud\" parkı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "6. Bakıxanov küçəsi, İnşaatçılar prospekti ilə kəsişmədən \"Dədə Qorqud\" parkı istiqamətində;"
+        ]
+      },
+      {
+        "name": "Xətai prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "7. Xətai prospekti, Heydər Əliyev prospekti istiqamətində;"
+        ]
+      },
+      {
+        "name": "Heydər Əliyev prospekti",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "7. Xətai prospekti, Heydər Əliyev prospekti istiqamətində;"
+        ]
+      },
+      {
+        "name": "Mikayıl Müşfiq küçəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "8. Mikayıl Müşfiq küçəsi, \"Badamdar\" dairəsindən 20 nörməli məktəb-lisey istiqamətində sıxlıq müşahidə olunur."
+        ]
+      },
+      {
+        "name": "\"Badamdar\" dairəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "8. Mikayıl Müşfiq küçəsi, \"Badamdar\" dairəsindən 20 nörməli məktəb-lisey istiqamətində sıxlıq müşahidə olunur."
+        ]
+      },
+      {
+        "name": "20 nömrəli məktəb-lisey",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "8. Mikayıl Müşfiq küçəsi, \"Badamdar\" dairəsindən 20 nörməli məktəb-lisey istiqamətində sıxlıq müşahidə olunur."
+        ]
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Hal-hazırda yollardakı vəziyyət:1. Bakı-Sumqayıt şosesi, \"20 Yanvar\" metro stansiyası istiqamətində;"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "yollarda sıxlıq barədə məlumatlandırma",
+      "description": "Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) Bakıda bir sıra küçə və prospektlərdə nəqliyyat sıxlığı ilə bağlı məlumat yayıb.",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM)",
+        "Trendxəbər"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Trendxəbər verir ki, bu barədə Nəqliyyatı İntellektual İdarəetmə Mərkəzi (NİİM) məlumat yayıb.",
+        "Hal-hazırda yollardakı vəziyyət:1. Bakı-Sumqayıt şosesi, \"20 Yanvar\" metro stansiyası istiqamətində;2. Alı Mustafayev küçəsi, Ziya Bünyadov prospekti istiqamətində;3. Əbdülvahab Salamzadə küçəsi, Ziya Bünyadov prospekti istiqamətində;4. Tbilisi prospekti, \"20 Yanvar\" metro stansiyasından mərkəz istiqamətində;5. Babək prospekti, mərkəz istiqamətində;6. Bakıxanov küçəsi, İnşaatçılar prospekti ilə kəsişmədən \"Dədə Qorqud\" parkı istiqamətində;7. Xətai prospekti, Heydər Əliyev prospekti istiqamətində;8. Mikayıl Müşfiq küçəsi, \"Badamdar\" dairəsindən 20 nörməli məktəb-lisey istiqamətində sıxlıq müşahidə olunur."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,60 @@
+{
+  "article_id": 88,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251210110036669-FHN-yagintili-hava-ile-elaqedar-muraciet-edib",
+  "title": "FHN yağıntılı hava ilə əlaqədar müraciət edib",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Fövqəladə Hallar Nazirliyi",
+        "org_type": "Government",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Fövqəladə Hallar Nazirliyi yağıntılı hava şəraiti ilə əlaqədar əhaliyə müraciət edib.",
+          "Qeyd olunanlarla bağlı Fövqəladə Hallar Nazirliyi əhaliyə müraciət edərək, müvafiq təhlükəsizlik qaydalarına riayət etməyə çağırır."
+        ]
+      },
+      {
+        "name": "Milli Hidrometeorologiya Xidməti",
+        "org_type": "Government",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Hidrometeorologiya Xidmətinin məlumatına görə, hazırda ölkə ərazisində müşahidə olunan yağıntılı hava şəraitinin dekabrın 11-i gündüzədək davam edəcəyi... proqnozlaşdırılır."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Ölkə ərazisi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "hazırda ölkə ərazisində müşahidə olunan yağıntılı hava şəraitinin dekabrın 11-i gündüzədək davam edəcəyi... proqnozlaşdırılır."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Public Warning",
+      "description": "Fövqəladə Hallar Nazirliyi yağıntılı hava şəraiti, sel və daşqın təhlükəsi ilə əlaqədar əhaliyə müraciət edib və təhlükəsizlik qaydalarına riayət etməyə çağırıb.",
+      "date": "dekabrın 11-i",
+      "location": "Ölkə ərazisi",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Fövqəladə Hallar Nazirliyi",
+        "Milli Hidrometeorologiya Xidməti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Fövqəladə Hallar Nazirliyi yağıntılı hava şəraiti ilə əlaqədar əhaliyə müraciət edib.",
+        "Qeyd olunanlarla bağlı Fövqəladə Hallar Nazirliyi əhaliyə müraciət edərək, müvafiq təhlükəsizlik qaydalarına riayət etməyə çağırır."
+      ]
+    }
+  ],
+  "risks": []
+}

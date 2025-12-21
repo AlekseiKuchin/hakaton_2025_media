@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<meta charset="UTF-8">
+
+<link href="/assets/css/common.min.css?23-oct-2025" rel="stylesheet">
+
+<meta name="Author" content="1news.az">
+<meta name="Developer" content="WEBB">
+<meta name="format-detection" content="telephone=no">
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TB0Q4JN0PX"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-TB0Q4JN0PX');
+</script>
+
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/i/favicons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/i/favicons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/i/favicons/favicon-16x16.png">
+<link rel="manifest" href="/assets/i/favicons/site.webmanifest">
+<link rel="mask-icon" href="/assets/i/favicons/safari-pinned-tab.svg" color="#e31f26">
+<link rel="shortcut icon" href="/assets/i/favicons/favicon.ico">
+<meta name="msapplication-TileColor" content="#e31f26">
+<meta name="msapplication-config" content="/assets/i/favicons/browserconfig.xml">
+<meta name="theme-color" content="#ffffff">
+
+<!-- Facebook Pixel Code --><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '526040712135749'); fbq('track', 'PageView');</script><noscript> <img height="1" width="1" src="https://www.facebook.com/tr?id=526040712135749&ev=PageView&noscript=1"/></noscript><!-- End Facebook Pixel Code -->
+
+<script src="https://cdn.gravitec.net/storage/97bcb0c7177f01ebb65ab695c78a475f/client.js" async></script>
+
+<!-- metrix //-->
+<script>
+    window.digitalks=window.digitalks||new function(){var t=this;t._e=[],t._c={},t.config=function(c){var i;t._c=c,t._c.script_id?((i=document.createElement("script")).src="//data.digitalks.az/v1/scripts/"+t._c.script_id+"/track.js?&cb="+Math.random(),i.async=!0,document.head.appendChild(i)):console.error("digitalks: script_id cannot be empty!")};["track","identify"].forEach(function(c){t[c]=function(){t._e.push([c].concat(Array.prototype.slice.call(arguments,0)))}})};
+
+    digitalks.config({
+        script_id: "73d0b6e3-59b4-49de-ab3e-a1040c042b44",
+        page_url: location.href,
+        referrer: document.referrer
+    })
+</script>
+<!-- end of metrix //-->
+    <title>Qar yağacağı ehtimalı var - XƏBƏRDARLIQ | 1news.az | Xəbərlər</title>
+
+    <meta name="Description" content="Bakıda və Abşeron yarımadasında dekabrın 7-si axşamdan 10-u axşamadək arabir yağış yağacağı, bəzi yerlərdə yağışın leysan xarakterli olacağı gözlənilir.
+
+
+
+
+1news.az xəbər ...">
+
+    <meta property="og:title" content="Qar yağacağı ehtimalı var - XƏBƏRDARLIQ">
+    <meta property="og:description" content="Bakıda və Abşeron yarımadasında dekabrın 7-si axşamdan 10-u axşamadək arabir yağış yağacağı, bəzi yerlərdə yağışın leysan xarakterli olacağı gözlənilir.
+
+
+
+
+1news.az xəbər ...">
+    <meta property="og:image" content="https://1news.az/images/2025/12/06/20251206043130822/thumb.jpg?2025-12-06+16%3A43%3A12">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="/az/news/20251206043130822-Qar-yagacagi-ehtimali-var-XEBERDARLIQ">
+    <meta property="fb:pages" content="305995220062">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="canonical" href="https://1news.az/az/news/20251206043130822-Qar-yagacagi-ehtimali-var-XEBERDARLIQ">
+
+    <link href="/assets/css/article.min.css?09-jun-2021" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="blurbg"></div>
+
+<div class="topbanner desktop-banner">
+    <ins><script type="text/javascript">(function () {var rand = Math.floor(Math.random() * 1e9);var adv_918_iad_div = document.createElement("div");adv_918_iad_div.setAttribute("id", "adviad-zoneid-918" +rand);adv_918_iad_div.style.cssText = "display: flex !important; justify-content: center !important;";document.currentScript.parentElement.appendChild(adv_918_iad_div);var adv_918_iad = document.createElement("script");adv_918_iad.setAttribute("zoneid", 918);adv_918_iad.src = "https://newmedia.az/nativebanner/get_ads.js?v=" + new Date().toJSON().slice(0,10).replace(/-/g,'.');adv_918_iad.async = true;document.currentScript.parentNode.appendChild(adv_918_iad);})();</script></ins>
+</div>
+
+<div class="topbanner mobile-banner">
+    <ins><script type="text/javascript">(function () {var rand = Math.floor(Math.random() * 1e9);var adv_927_iad_div = document.createElement("div");adv_927_iad_div.setAttribute("id", "adviad-zoneid-927" +rand);adv_927_iad_div.style.cssText = "display: flex !important; justify-content: center !important;";document.currentScript.parentElement.appendChild(adv_927_iad_div);var adv_927_iad = document.createElement("script");adv_927_iad.setAttribute("zoneid", 927);adv_927_iad.src = "https://newmedia.az/nativebanner/get_ads.js?v=" + new Date().toJSON().slice(0,10).replace(/-/g,'.');adv_927_iad.async = true;document.currentScript.parentNode.appendChild(adv_927_iad);})();</script></ins>
+</div>
+
+<header class="centered" id="page-header">
+    <div class="top">
+        <div class="search">
+            <i class="icon lupa"></i>
+
+            <form action="/az/axtarish/">
+                <input type="text" name="q" id="searchInput" placeholder="Axtarış">
+                <label for="searchInput">Axtarış</label>
+            </form>
+        </div>
+
+        <div class="logo"><a href="/az"><img src="/assets/i/1news-logo.svg" alt="1news.az"></a></div>
+<!--        <div class="logo"><a href="/az"><img src="/assets/i/1news-logo-xaribulbul.png" alt="1news.az"></a></div>-->
+<!--        <div class="logo"><a href="/az"><img src="/assets/i/logo-ny-n.svg" alt="1news.az"></a></div>-->
+<!--        <div class="logo"><a href="/az"><img src="/assets/i/logo-novruz.svg" alt="1news.az"></a></div>-->
+
+        <div class="meta">
+            <div class="socials">
+                <a href="https://www.youtube.com/@1newsTVOnline" rel="noopener" target="_blank"><i
+                            class="icon yt"></i></a>
+                <a href="https://www.facebook.com/1news.azeri/" rel="noopener" target="_blank"><i class="icon fb"></i></a>
+<!--                <a href="https://twitter.com/www_1news_Az" rel="noopener" target="_blank"><i class="icon tw"></i></a>-->
+                <a href="https://t.me/flash1news" rel="noopener" target="_blank"><i class="icon tg"></i></a>
+                <a href="https://www.instagram.com/1news.aze/" rel="noopener" target="_blank"><i class="icon in"></i></a>
+            </div>
+            <div class="lang"><a href="/ru">На русском</a></div>
+
+            <div class="mobileLang"><a href="/ru">RU</a></div>
+
+            <span class="burger-bt">
+                <i class="icon burger"></i>
+            </span>
+        </div>
+    </div>
+
+    <div class="mainNavHolder">
+        <nav class="mainNav"><a href="/az/siyaset/">Siyasət</a><a href="/az/iqtisadiyyat/">İqtisadiyyat</a><a href="/az/cemiyyet/">Cəmiyyət</a><a href="/az/dunya/">Dünya</a><a href="/az/musahibe/">Müsahibə</a><a href="/az/idman/">İdman</a><a href="/az/reportaj/">Reportaj</a><a href="/az/medeniyyet/">Mədəniyyət</a><a href="/az/resmi/">Rəsmi</a></nav>
+
+        <span class="burger-bt">
+            <i class="icon burger"></i>
+        </span>
+    </div>
+
+    <div class="popupNav" id="popupNav">
+        <div class="logo"><a href="/az"><img src="/assets/i/1news-logo.svg" alt="1news.az"></a></div>
+<!--        <div class="logo"><a href="/az"><img src="/assets/i/1news-logo-xaribulbul.png" alt="1news.az"></a></div>-->
+<!--        <div class="logo"><a href="/az"><img src="/assets/i/logo-ny-n.svg" alt="1news.az"></a></div>-->
+<!--        <div class="logo"><a href="/az"><img src="/assets/i/logo-novruz.svg" alt="1news.az"></a></div>-->
+
+        <div class="close-bt"><i class="icon close"></i></div>
+
+        <div class="socials">
+            <a href="https://www.youtube.com/@1newsTVOnline" rel="noopener" target="_blank"><i
+                        class="icon yt"></i></a>
+            <a href="https://www.facebook.com/1news.az/" rel="noopener" target="_blank"><i class="icon fb"></i></a>
+<!--            <a href="https://twitter.com/www_1news_Az" rel="noopener" target="_blank"><i class="icon tw"></i></a>-->
+            <a href="https://t.me/flash1news" rel="noopener" target="_blank"><i class="icon tg"></i></a>
+            <a href="https://www.instagram.com/1news.aze/" rel="noopener" target="_blank"><i class="icon in"></i></a>
+        </div>
+
+        <div class="lang"><a href="/ru">На русском</a></div>
+
+        <div class="mainNav">
+            <div class="importantSections"><a href="/az/resmi/">Rəsmi</a><a href="/az/siyaset/">Siyasət</a><a href="/az/cemiyyet/">Cəmiyyət</a><a href="/az/medeniyyet/">Mədəniyyət</a><a href="/az/koshe/">Köşə</a>                <a href="/az/1news-tv/"><img src="/assets/i/1news-TV-logo.svg?16-jan-2022" alt="1news TV"></a>
+            </div>
+
+            <ul class="level1">
+                <li><a href="/az/musahibe/">Müsahibə</a></li><li><a href="/az/iqtisadiyyat/">İqtisadiyyat</a></li><li><a href="/az/reportaj/">Reportaj</a></li><li><a href="/az/dunya/">Dünya</a><ul class="level1"><li><a href="/az/dunya/ermenistan/">Ermənistan</a></li></ul></li><li><a href="/az/idman/">İdman</a><ul class="level1"><li><a href="/az/idman/futbol/">Futbol</a></li><li><a href="/az/idman/f1/">FORMULA 1</a></li></ul></li>            </ul>
+        </div>
+
+        <nav class="secondaryNav"><a href="/az/reklam/">Saytda reklam</a><a href="/az/istifade-qaydalari/">Materiallardan istifadə qaydaları</a><a href="/az/haqqimizda/">Haqqımızda</a></nav>
+    </div>
+</header>
+<section class="centered mainContainer">
+    <div class="leftColumn">
+
+        <article class="mainArticle">
+            <a href="/az/cemiyyet/" class="sectionTitle">Cəmiyyət</a><h1 class="title">Qar yağacağı ehtimalı var - XƏBƏRDARLIQ</h1><div class="authorNDate"><span class="author"></span><span class="date">16:31 - 06 / 12 / 2025</span></div><div class="content"><div class="thumb"><img src="/images/2025/12/06/20251206043130822/thumb.jpg?2025-12-06+16%3A43%3A12" alt="Qar yağacağı ehtimalı var - XƏBƏRDARLIQ">
+            <div class="leftColumnBanner" style="margin: 24px auto 0;"></div>
+
+            <div class="leftColumnMobileBanner" style="margin: 24px auto 0;"></div>
+
+            </div><p><strong>Bakıda və Abşeron yarımadasında dekabrın 7-si axşamdan 10-u axşamadək arabir yağış yağacağı, bəzi yerlərdə yağışın leysan xarakterli olacağı gözlənilir.</strong>
+
+<ul>
+</ul>
+
+<p><strong>1news.az</strong> xəbər verir ki, bu barədə Milli Hidrometeorologiya Xidmətinin məlumatında deyilir.                <div class="AdviadNativeVideo" style="max-width: 720px;"></div>
+                <script type="text/javascript">(function () {window._ttzi = 172; var adv_172_iad = document.createElement("script");adv_172_iad.src = "https://newmedia.az/nativevideo/get_ads.js?v=" + new Date().toJSON().slice(0,10).replace(/-/g,'.');adv_172_iad.async = true;(document.body || document.head || document.documentElement).appendChild(adv_172_iad);adv_172_iad.onload = function(){adv_172_iad.parentNode.removeChild(adv_172_iad);}})();</script>
+                
+
+<p>Məlumata əsasən, Azərbaycanın rayonlarında isə dekabrın 7-si səhər qərb rayonlarından başlayaraq 11-i axşamadək bəzi yerlərdə hava şəraitinin fasilələrlə yağıntılı olacağı gözlənilir. Ayrı-ayrı yerlərdə (Naxçıvan MR, Qarabağ və Şərqi-Zəngəzur, Balakən-Şəki, Qazax-Gəncə, Quba-Qusar, Mərkəzi Aran, Lənkəran-Astara) yağıntının leysan xarakterli intensiv olacağı, dağlıq ərazilərdə qar yağacağı ehtimalı var.
+
+<p>Yağıntılarla əlaqədar çaylarda sululuğun artacağı, bəzi dağ çaylarından qısamüddətli sel keçəcəyi ehtimal olunur.
+<div style="clear:both;"></div></div><div class="articleBottom"><div class="authors"></div><div class="socials"><span>Paylaş:</span><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2F1news.az%2Faz%2Fnews%2F20251206043130822-Qar-yagacagi-ehtimali-var-XEBERDARLIQ" rel="noopener" aria-label="Facebook" target="_blank" class="fb"></a><a href="https://x.com/intent/post?text=Qar+ya%C4%9Faca%C4%9F%C4%B1+ehtimal%C4%B1+var+-+X%C6%8FB%C6%8FRDARLIQ&url=https%3A%2F%2F1news.az%2Faz%2Fnews%2F20251206043130822-Qar-yagacagi-ehtimali-var-XEBERDARLIQ" rel="noopener" target="_blank" aria-label="Twitter" class="tw"></a><a href="https://api.whatsapp.com/send?text=https%3A%2F%2F1news.az%2Faz%2Fnews%2F20251206043130822-Qar-yagacagi-ehtimali-var-XEBERDARLIQ" rel="noopener" aria-label="Whatsapp" target="_blank" class="wa"></a><a href="https://telegram.me/share/url?url=https%3A%2F%2F1news.az%2Faz%2Fnews%2F20251206043130822-Qar-yagacagi-ehtimali-var-XEBERDARLIQ" rel="noopener" aria-label="Telegram" target="_blank" class="tg"></a></div><div class="views"><i></i>576</div></div>
+        </article>
+
+        <div class="mobileBanner">
+            <ins>
+                <script type="text/javascript">(function() {
+                        var rand = Math.floor(Math.random() * 1e9);
+                        var adv_928_iad_div = document.createElement("div");
+                        adv_928_iad_div.setAttribute("id", "adviad-zoneid-928" + rand);
+                        adv_928_iad_div.style.cssText = "display: flex !important; justify-content: center !important;";
+                        document.currentScript.parentElement.appendChild(adv_928_iad_div);
+                        var adv_928_iad = document.createElement("script");
+                        adv_928_iad.setAttribute("zoneid", 928);
+                        adv_928_iad.src = "https://newmedia.az/nativebanner/get_ads.js?v=" + new Date().toJSON().slice(0, 10).replace(/-/g, '.');
+                        adv_928_iad.async = true;
+                        document.currentScript.parentNode.appendChild(adv_928_iad);
+                    })();</script>
+            </ins>
+        </div>
+
+        <div class="aktualnieNovosti hasbottomborder">
+            <h2 class="title">Aktual</h2>
+
+            <div class="newsHolder">
+                <div class="news"><a href="/az/cemiyyet/" class="sectionTitle">Cəmiyyət</a><h3 class="title"><a href="/az/news/20251206032936450-Prezident-Ilham-Eliyev-BEE-nin-bir-sira-shirketlerinin-rehberlerini-qebul-edib-YENILENIB" class="title">Prezident İlham Əliyev BƏƏ-nin bir sıra şirkətlərinin rəhbərlərini qəbul edib - YENİLƏNİB</a></h3></div><div class="news"><a href="/az/cemiyyet/" class="sectionTitle">Cəmiyyət</a><h3 class="title"><a href="/az/news/20251206052504946-Hikmet-Haciyev-ve-Armen-Qriqoryan-Qeterde-panel-muzakiresinde-ishtirak-edibler-FOTO" class="title">Hikmət Hacıyev və Armen Qriqoryan Qətərdə panel müzakirəsində iştirak ediblər - FOTO</a></h3></div><div class="news"><a href="/az/resmi/" class="sectionTitle">Rəsmi</a><h3 class="title"><a href="/az/news/20251206035837900-Donald-Tramp-Azerbaycan-Prezidentine-mektub-gonderdi-Size-bir-daha-teshekkur-edirem" class="title">Donald Tramp Azərbaycan Prezidentinə məktub göndərdi: Sizə bir daha təşəkkür edirəm</a></h3></div><div class="news"><a href="/az/cemiyyet/" class="sectionTitle">Cəmiyyət</a><h3 class="title"><a href="/az/news/20251206122223419-Hikmet-Haciyev-Qeterin-dovlet-naziri-ile-Baki-ve-Doha-arasinda-munasibetleri-muzakire-edib" class="title">Hikmət Hacıyev Qətərin dövlət naziri ilə Bakı və Doha arasında münasibətləri müzakirə edib</a></h3></div>            </div>
+        </div>
+
+        <div class="mobileBanner">
+            <ins>
+                <script type="text/javascript">(function() {
+                        var rand = Math.floor(Math.random() * 1e9);
+                        var adv_928_iad_div = document.createElement("div");
+                        adv_928_iad_div.setAttribute("id", "adviad-zoneid-928" + rand);
+                        adv_928_iad_div.style.cssText = "display: flex !important; justify-content: center !important;";
+                        document.currentScript.parentElement.appendChild(adv_928_iad_div);
+                        var adv_928_iad = document.createElement("script");
+                        adv_928_iad.setAttribute("zoneid", 928);
+                        adv_928_iad.src = "https://newmedia.az/nativebanner/get_ads.js?v=" + new Date().toJSON().slice(0, 10).replace(/-/g, '.');
+                        adv_928_iad.async = true;
+                        document.currentScript.parentNode.appendChild(adv_928_iad);
+                    })();</script>
+            </ins>
+        </div>
+
+        <div class="fourNews">
+            <h2 class="title">Cəmiyyət</h2><div class="newsHolder"><div class="news"><a href="/az/news/20251206060453942-BEE-Prezidenti-Azerbaycanla-butun-sahelerde-emekdashligi-genishlendirmek-barede-tapshiriq-verib"><figure><img src="/images/2025/12/06/20251206060453942/thumb.jpg?2025-12-06+18%3A06%3A09" loading="lazy" alt=""></figure></a><h3 class="title"><a href="/az/news/20251206060453942-BEE-Prezidenti-Azerbaycanla-butun-sahelerde-emekdashligi-genishlendirmek-barede-tapshiriq-verib">BƏƏ Prezidenti Azərbaycanla bütün sahələrdə əməkdaşlığı genişləndirmək barədə tapşırıq verib</a></h3></div><div class="news"><a href="/az/news/20251206032936450-Prezident-Ilham-Eliyev-BEE-nin-bir-sira-shirketlerinin-rehberlerini-qebul-edib-YENILENIB"><figure><img src="/images/2025/12/06/20251206032936450/thumb.jpg?2025-12-06+18%3A04%3A26" loading="lazy" alt=""></figure></a><h3 class="title"><a href="/az/news/20251206032936450-Prezident-Ilham-Eliyev-BEE-nin-bir-sira-shirketlerinin-rehberlerini-qebul-edib-YENILENIB">Prezident İlham Əliyev BƏƏ-nin bir sıra şirkətlərinin rəhbərlərini qəbul edib - YENİLƏNİB</a></h3></div><div class="news"><a href="/az/news/20251206052504946-Hikmet-Haciyev-ve-Armen-Qriqoryan-Qeterde-panel-muzakiresinde-ishtirak-edibler-FOTO"><figure><img src="/images/2025/12/06/20251206052504946/thumb.jpg?2025-12-06+17%3A27%3A19" loading="lazy" alt=""></figure></a><h3 class="title"><a href="/az/news/20251206052504946-Hikmet-Haciyev-ve-Armen-Qriqoryan-Qeterde-panel-muzakiresinde-ishtirak-edibler-FOTO">Hikmət Hacıyev və Armen Qriqoryan Qətərdə panel müzakirəsində iştirak ediblər - FOTO</a></h3></div><div class="news"><a href="/az/news/20251206050104710-Oten-gun-Baki-ve-rayonlarda-64-odlu-silah-sursat-ashkar-edilib"><figure><img src="/images/2025/12/06/20251206050104710/thumb.jpg?2025-12-06+17%3A02%3A14" loading="lazy" alt=""></figure></a><h3 class="title"><a href="/az/news/20251206050104710-Oten-gun-Baki-ve-rayonlarda-64-odlu-silah-sursat-ashkar-edilib">Ötən gün Bakı və rayonlarda 64 odlu silah-sursat aşkar edilib</a></h3></div></div>        </div>
+
+        <div class="mobileBanner">
+            <ins>
+                <script type="text/javascript">(function() {
+                        var rand = Math.floor(Math.random() * 1e9);
+                        var adv_928_iad_div = document.createElement("div");
+                        adv_928_iad_div.setAttribute("id", "adviad-zoneid-928" + rand);
+                        adv_928_iad_div.style.cssText = "display: flex !important; justify-content: center !important;";
+                        document.currentScript.parentElement.appendChild(adv_928_iad_div);
+                        var adv_928_iad = document.createElement("script");
+                        adv_928_iad.setAttribute("zoneid", 928);
+                        adv_928_iad.src = "https://newmedia.az/nativebanner/get_ads.js?v=" + new Date().toJSON().slice(0, 10).replace(/-/g, '.');
+                        adv_928_iad.async = true;
+                        document.currentScript.parentNode.appendChild(adv_928_iad);
+                    })();</script>
+            </ins>
+        </div>
+
+        <div class="fiveNews hasbottomborder">
+            <h2 class="title">Redaktorun seçimi</h2>
+
+            <div class="newsHolder">
+                <div class="news"><a href="/az/news/20251203011118620-Nazir-muellimle-bagli-paylashima-sherh-yazdi-sehvini-duzeltdi-FOTO"><figure><img src="/images/2025/12/03/20251203011118620/thumb.jpg?2025-12-03+13%3A30%3A29" loading="lazy" alt=""></figure></a><h3 class="title"><a href="/az/news/20251203011118620-Nazir-muellimle-bagli-paylashima-sherh-yazdi-sehvini-duzeltdi-FOTO">Nazir müəllimlə bağlı paylaşıma şərh yazdı, səhvini düzəltdi - FOTO</a></h3></div><div class="news"><a href="/az/news/20251118024139480-Rahatligini-karyerasina-feda-eden-gemichi-xanim-Kapitan-komekchisi-kimi-ilk-seferim-chox-chetin-idi-MUSAHIBE"><figure><img src="/images/2025/11/18/20251118024139480/thumb.jpg?2025-11-19+12%3A00%3A05" loading="lazy" alt=""></figure></a><h3 class="title"><a href="/az/news/20251118024139480-Rahatligini-karyerasina-feda-eden-gemichi-xanim-Kapitan-komekchisi-kimi-ilk-seferim-chox-chetin-idi-MUSAHIBE">Rahatlığını karyerasına fəda edən gəmiçi xanım: “Kapitan köməkçisi kimi ilk səfərim çox çətin idi” – MÜSAHİBƏ</a></h3></div><div class="news"><a href="/az/news/20251113040203884-Ilham-Eliyev-yeni-icra-bashchilarina-chox-muhum-tapshiriqlar-verdi-DEPUTAT"><figure><img src="/images/2025/11/13/20251113040203884/thumb.jpg?2025-11-14+13%3A28%3A20" loading="lazy" alt=""></figure></a><h3 class="title"><a href="/az/news/20251113040203884-Ilham-Eliyev-yeni-icra-bashchilarina-chox-muhum-tapshiriqlar-verdi-DEPUTAT">“İlham Əliyev yeni icra başçılarına çox mühüm tapşırıqlar verdi” - DEPUTAT</a></h3></div><div class="news"><a href="/az/news/20251112011503259-Prezidentin-Naxchivana-selahiyyetli-numayende-teyin-etdiyi-Ceyhun-Celilov-kimdir-DOSYE"><figure><img src="/images/2025/11/12/20251112011503259/thumb.jpg?2025-11-12+13%3A18%3A11" loading="lazy" alt=""></figure></a><h3 class="title"><a href="/az/news/20251112011503259-Prezidentin-Naxchivana-selahiyyetli-numayende-teyin-etdiyi-Ceyhun-Celilov-kimdir-DOSYE">Prezidentin Naxçıvana səlahiyyətli nümayəndə təyin etdiyi Ceyhun Cəlilov kimdir? - DOSYE</a></h3></div><div class="news"><a href="/az/news/20251105053327720-Magarada-yashayan-aileler-sular-altinda-qalan-Hesenkeyf-ve-Baki-ile-oxsharligi-olan-sheherden-REPORTAJ"><figure><img src="/images/2025/11/05/20251105053327720/thumb.jpg?2025-11-06+14%3A12%3A34" loading="lazy" alt=""></figure></a><h3 class="title"><a href="/az/news/20251105053327720-Magarada-yashayan-aileler-sular-altinda-qalan-Hesenkeyf-ve-Baki-ile-oxsharligi-olan-sheherden-REPORTAJ">Mağarada yaşayan ailələr, sular altında qalan Həsənkeyf və Bakı ilə oxşarlığı olan şəhərdən REPORTAJ</a></h3></div>            </div>
+        </div>
+
+        <div class="mobileBanner">
+            <ins>
+                <script type="text/javascript">(function() {
+                        var rand = Math.floor(Math.random() * 1e9);
+                        var adv_928_iad_div = document.createElement("div");
+                        adv_928_iad_div.setAttribute("id", "adviad-zoneid-928" + rand);
+                        adv_928_iad_div.style.cssText = "display: flex !important; justify-content: center !important;";
+                        document.currentScript.parentElement.appendChild(adv_928_iad_div);
+                        var adv_928_iad = document.createElement("script");
+                        adv_928_iad.setAttribute("zoneid", 928);
+                        adv_928_iad.src = "https://newmedia.az/nativebanner/get_ads.js?v=" + new Date().toJSON().slice(0, 10).replace(/-/g, '.');
+                        adv_928_iad.async = true;
+                        document.currentScript.parentNode.appendChild(adv_928_iad);
+                    })();</script>
+            </ins>
+        </div>
+
+        <div class="fourNews mobileOneBigThumb">
+            <h2 class="title">Sizin üçün xəbərlər</h2>
+
+            <div class="newsHolder">
+                <div class="news"><a href="/az/news/20251202022713682-Celilabadda-ovchuluq-teserrufatinda-yangin-sondurulub-YENILENIB"><figure><img src="/images/2025/12/02/20251202022713682/thumb.jpg?2025-12-02+17%3A43%3A25" loading="lazy" alt=""></figure></a><h3 class="title"><a href="/az/news/20251202022713682-Celilabadda-ovchuluq-teserrufatinda-yangin-sondurulub-YENILENIB">Cəlilabadda ovçuluq təsərrüfatında yanğın söndürülüb - YENİLƏNİB</a></h3></div><div class="news"><a href="/az/news/20251202125305615-Bakida-Azerbaycan-Turkiye-Yuksek-Seviyyeli-Herbi-Dialoq-Iclasi-kechirilib"><figure><img src="/images/2025/12/02/20251202125305615/thumb.jpg?2025-12-02+15%3A04%3A16" loading="lazy" alt=""></figure></a><h3 class="title"><a href="/az/news/20251202125305615-Bakida-Azerbaycan-Turkiye-Yuksek-Seviyyeli-Herbi-Dialoq-Iclasi-kechirilib">Bakıda Azərbaycan-Türkiyə Yüksək Səviyyəli Hərbi Dialoq İclası keçirilib</a></h3></div><div class="news"><a href="/az/news/20251201092555562-Lachinin-ermeni-ishgalindan-azad-olunmasindan-5-il-otur"><figure><img src="/images/2025/12/01/20251201092555562/thumb.jpg?2025-12-01+09%3A41%3A24" loading="lazy" alt=""></figure></a><h3 class="title"><a href="/az/news/20251201092555562-Lachinin-ermeni-ishgalindan-azad-olunmasindan-5-il-otur">Laçının erməni işğalından azad olunmasından 5 il ötür</a></h3></div><div class="news"><a href="/az/news/20251203011118620-Nazir-muellimle-bagli-paylashima-sherh-yazdi-sehvini-duzeltdi-FOTO"><figure><img src="/images/2025/12/03/20251203011118620/thumb.jpg?2025-12-03+13%3A30%3A29" loading="lazy" alt=""></figure></a><h3 class="title"><a href="/az/news/20251203011118620-Nazir-muellimle-bagli-paylashima-sherh-yazdi-sehvini-duzeltdi-FOTO">Nazir müəllimlə bağlı paylaşıma şərh yazdı, səhvini düzəltdi - FOTO</a></h3></div>            </div>
+        </div>
+    </div>
+
+    <div class="rightColumn">
+        <div class="rightColumnFirstBanner">
+    <ins><script type="text/javascript">(function () {var rand = Math.floor(Math.random() * 1e9);var adv_921_iad_div = document.createElement("div");adv_921_iad_div.setAttribute("id", "adviad-zoneid-921" +rand);adv_921_iad_div.style.cssText = "display: flex !important; justify-content: center !important;";document.currentScript.parentElement.appendChild(adv_921_iad_div);var adv_921_iad = document.createElement("script");adv_921_iad.setAttribute("zoneid", 921);adv_921_iad.src = "https://newmedia.az/nativebanner/get_ads.js?v=" + new Date().toJSON().slice(0,10).replace(/-/g,'.');adv_921_iad.async = true;document.currentScript.parentNode.appendChild(adv_921_iad);})();</script></ins>
+</div>
+
+<article class="latestNews tablet-portrait-up-show">
+    <h2 class="title">Son xəbərlər</h2>
+
+    <div class="newsHolder">
+        <div class="news"><h3 class="title"><a href="/az/news/20251207070430232-NARGIS-Neshriyyat-evinin-Winter-in-Azerbaijan-adli-sergisinin-resmi-achilishi-bash-tutdu-FOTO" target="_blank">NARGIS Nəşriyyat evinin «Winter in Azerbaijan» adlı sərgisinin rəsmi açılışı baş tutdu - FOTO</h3></a><span class="date">07 / 12 / 2025, 15:00</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206060654313-Ilham-Eliyev-Azerbaycan-BEE-emekdashligi-daha-genish-region-uchun-muhum-ehemiyyet-kesb-edir" target="_blank">İlham Əliyev: Azərbaycan-BƏƏ əməkdaşlığı daha geniş region üçün mühüm əhəmiyyət kəsb edir</h3></a><span class="date">06 / 12 / 2025, 18:06</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206060453942-BEE-Prezidenti-Azerbaycanla-butun-sahelerde-emekdashligi-genishlendirmek-barede-tapshiriq-verib" target="_blank">BƏƏ Prezidenti Azərbaycanla bütün sahələrdə əməkdaşlığı genişləndirmək barədə tapşırıq verib</h3></a><span class="date">06 / 12 / 2025, 18:04</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206032936450-Prezident-Ilham-Eliyev-BEE-nin-bir-sira-shirketlerinin-rehberlerini-qebul-edib-YENILENIB" class="bold" target="_blank">Prezident İlham Əliyev BƏƏ-nin bir sıra şirkətlərinin rəhbərlərini qəbul edib - YENİLƏNİB</h3></a><span class="date">06 / 12 / 2025, 17:51</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206052504946-Hikmet-Haciyev-ve-Armen-Qriqoryan-Qeterde-panel-muzakiresinde-ishtirak-edibler-FOTO" class="bold" target="_blank">Hikmət Hacıyev və Armen Qriqoryan Qətərdə panel müzakirəsində iştirak ediblər - FOTO</h3></a><span class="date">06 / 12 / 2025, 17:25</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206050104710-Oten-gun-Baki-ve-rayonlarda-64-odlu-silah-sursat-ashkar-edilib" target="_blank">Ötən gün Bakı və rayonlarda 64 odlu silah-sursat aşkar edilib</h3></a><span class="date">06 / 12 / 2025, 17:01</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206043130822-Qar-yagacagi-ehtimali-var-XEBERDARLIQ" target="_blank">Qar yağacağı ehtimalı var - XƏBƏRDARLIQ</h3></a><span class="date">06 / 12 / 2025, 16:31</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206035837900-Donald-Tramp-Azerbaycan-Prezidentine-mektub-gonderdi-Size-bir-daha-teshekkur-edirem" class="bold" target="_blank">Donald Tramp Azərbaycan Prezidentinə məktub göndərdi: Sizə bir daha təşəkkür edirəm</h3></a><span class="date">06 / 12 / 2025, 15:58</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206034136706-Hikmet-Haciyev-Cenubi-Qafqaz-regionu-sulh-gundeliyinin-iqtisadi-faydalari-uchun-beynelxalq-desteye-ehtiyac-duyur" target="_blank">Hikmət Hacıyev: Cənubi Qafqaz regionu sülh gündəliyinin iqtisadi faydaları üçün beynəlxalq dəstəyə ehtiyac duyur</h3></a><span class="date">06 / 12 / 2025, 15:41</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206033132934-Bakida-avtomobilden-6500-manat-ogurlanib" target="_blank">Bakıda avtomobildən 6500 manat oğurlanıb</h3></a><span class="date">06 / 12 / 2025, 15:31</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206025107147-Market-ve-temir-sexinden-ogurluq-eden-shexsler-saxlaniliblar" target="_blank">Market və təmir sexindən oğurluq edən şəxslər saxlanılıblar</h3></a><span class="date">06 / 12 / 2025, 14:51</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206020631333-Naxchivan-MR-de-demir-yollarinin-tikinti-berpa-ishlerinden-goruntuler-VIDEO" target="_blank">Naxçıvan MR-də dəmir yollarının tikinti-bərpa işlərindən görüntülər - VİDEO</h3></a><span class="date">06 / 12 / 2025, 14:06</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206020207787-Oten-gun-10-nefer-deleduzluga-gore-saxlanilib" target="_blank">Ötən gün 10 nəfər dələduzluğa görə saxlanılıb</h3></a><span class="date">06 / 12 / 2025, 14:02</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206014842104-Hikmet-Haciyev-Qeter-Emirinin-milli-tehlukesizlik-uzre-mushaviri-ile-gorushub" target="_blank">Hikmət Hacıyev Qətər Əmirinin milli təhlükəsizlik üzrə müşaviri ilə görüşüb</h3></a><span class="date">06 / 12 / 2025, 13:48</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206014603917-Ehtiyat-zabit-hazirligi-kursu-na-qebul-elan-edilib" target="_blank">“Ehtiyat zabit hazırlığı kursu”na qəbul elan edilib</h3></a><span class="date">06 / 12 / 2025, 13:30</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206125409169-Azerbaycanda-aktiv-EDV-odeyicilerinin-sayi-10-e-yaxin-artib" target="_blank">Azərbaycanda aktiv ƏDV ödəyicilərinin sayı 10 %-ə yaxın artıb</h3></a><span class="date">06 / 12 / 2025, 12:57</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206125119267-Sabah-hava-nece-olacaq-PROQNOZ" target="_blank">Sabah hava necə olacaq? - PROQNOZ</h3></a><span class="date">06 / 12 / 2025, 12:51</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206122223419-Hikmet-Haciyev-Qeterin-dovlet-naziri-ile-Baki-ve-Doha-arasinda-munasibetleri-muzakire-edib" target="_blank">Hikmət Hacıyev Qətərin dövlət naziri ilə Bakı və Doha arasında münasibətləri müzakirə edib</h3></a><span class="date">06 / 12 / 2025, 12:22</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206110428472-Avanturist-cehdler-reallashmayan-xulyalar-ve-miskin-insanlar-Kamaleddin-Qafarov" target="_blank">Avantürist cəhdlər, reallaşmayan xülyalar və miskin insanlar - Kamaləddin Qafarov</h3></a><span class="date">06 / 12 / 2025, 12:21</span></div><div class="news"><h3 class="title"><a href="/az/news/20251206121042810-Turk-Dunyasinin-Animasiya-Irsi-Bakida-numayish-olunur" target="_blank">Türk Dünyasının Animasiya İrsi Bakıda nümayiş olunur</h3></a><span class="date">06 / 12 / 2025, 12:10</span></div>    </div>
+
+    <a href="/az/lenta/" class="allnews">Bütün xəbərlər</a>
+</article>
+
+<div class="rightColumnSecondBanner">
+    <ins><script type="text/javascript">(function () {var rand = Math.floor(Math.random() * 1e9);var adv_922_iad_div = document.createElement("div");adv_922_iad_div.setAttribute("id", "adviad-zoneid-922" +rand);adv_922_iad_div.style.cssText = "display: flex !important; justify-content: center !important;";document.currentScript.parentElement.appendChild(adv_922_iad_div);var adv_922_iad = document.createElement("script");adv_922_iad.setAttribute("zoneid", 922);adv_922_iad.src = "https://newmedia.az/nativebanner/get_ads.js?v=" + new Date().toJSON().slice(0,10).replace(/-/g,'.');adv_922_iad.async = true;document.currentScript.parentNode.appendChild(adv_922_iad);})();</script></ins>
+</div>    </div>
+</section>
+
+<div class="centered">
+    <footer id="page-footer">
+        <nav class="footmenu">
+            <a href="/az/reklam/">Saytda reklam</a>
+            <a href="/az/istifade-qaydalari/">Materiallardan istifadə qaydaları</a>
+            <a href="/az/haqqimizda/">Haqqımızda</a>
+        </nav>
+
+        <div class="copyright">
+            Materiallardan istifadə edərkən <a href="https://1news.az/az">1news.az</a> saytına mütləq istinad olunmalıdır.<br><br>
+            &copy; Copyright 2007-2025. "The First News" İnformasiya Agentliyi<br>
+            Bütün hüquqlar qorunur<br>
+
+            <div class="liveinternet" style="padding-top: 8px;">
+                                    <!--LiveInternet counter--><a href="https://www.liveinternet.ru/click" rel="noopener"
+                                                  target="_blank"><img id="licntD2AB" width="88" height="31" style="border:0"
+                                                                       title="LiveInternet: number of pageviews for 24 hours, of visitors for 24 hours and for today is shown"
+                                                                       src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAEALAAAAAABAAEAAAIBTAA7"
+                                                                       alt=""/></a><script>(function(d,s){d.getElementById("licntD2AB").src=
+                        "https://counter.yadro.ru/hit?t14.4;r"+escape(d.referrer)+
+                        ((typeof(s)=="undefined")?"":";s"+s.width+"*"+s.height+"*"+
+                            (s.colorDepth?s.colorDepth:s.pixelDepth))+";u"+escape(d.URL)+
+                        ";h"+escape(d.title.substring(0,150))+";"+Math.random()})
+                    (document,screen)</script><!--/LiveInternet-->
+                                </div>
+        </div>
+    </footer>
+</div>
+
+<div class="bgBanners">
+    <div class="bgLeftBanner">
+        <!--Add this code to left banner div-->
+        <div id="bg_adviad_left" class="bg_adviad_both" style="z-index: 999999"></div>
+    </div>
+    <div class="bgRightBanner">
+        <!--Add this code to right banner div-->
+        <div id="bg_adviad_right" class="bg_adviad_both" style="z-index: 999999"><script type="text/javascript">(function () {var adv_936_iad = document.createElement("script");adv_936_iad.setAttribute("zoneid", 936);adv_936_iad.src = "https://newmedia.az/nativebanner/get_ads.js?v=" + new Date().toJSON().slice(0,10).replace(/-/g,'.');adv_936_iad.async = true;document.currentScript.parentNode.appendChild(adv_936_iad);})();</script></div>
+    </div>
+</div>
+
+<!--<script src="//www.gstatic.com/firebasejs/3.6.8/firebase.js"></script>-->
+<script src="/assets/js/app.js?22-jun-2021v2" async></script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9598875760165894" crossorigin="anonymous"></script>
+
+
+<!-- azercell fullscreen //-->
+<ins data-revive-zoneid="428" data-revive-id="144e1bb6fa796840b2323709bbb2f595"></ins>
+<script async src="//ads2.imv.az/www/delivery/asyncjs.php"></script>
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Qar yağacağı ehtimalı var - XƏBƏRDARLIQ",
+            "image": [
+                "https://1news.az/images/2025/12/06/20251206043130822/thumb.jpg"    ],
+    "datePublished": "2025-12-06T16:31:00+04:00",
+            "dateModified": "2025-12-06T16:43:12+04:00"
+        }
+</script>
+
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+        {
+        "@type": "ListItem",
+        "position": 1,
+            "name": "Cəmiyyət",
+            "item": "https://1news.az/az/cemiyyet/"
+        },{
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Qar yağacağı ehtimalı var - XƏBƏRDARLIQ"
+        }]
+    }
+</script>
+
+</body>
+</html>

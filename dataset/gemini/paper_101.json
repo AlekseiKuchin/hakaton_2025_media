@@ -1,0 +1,101 @@
+{
+  "article_id": 101,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208032852260-Mehkumun-anasi-cezachekme-muessisesine-telefon-kechirmeye-cehd-etdi",
+  "title": "Məhkumun anası cəzaçəkmə müəssisəsinə telefon keçirməyə cəhd etdi",
+  "entities": {
+    "persons": [
+      {
+        "name": "Məhkumun anası",
+        "position": null,
+        "role_in_story": "Məhkumla görüşə gələn və qadağan olunmuş əşya keçirməyə cəhd edən şəxs",
+        "risk_types": [
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Bildirilib ki, məhkumla qısamüddətli görüşə gəlmiş anasının üzərinə və əşyalarına baxış keçirilən zaman ona məxsus əl çantasının gizli saxlanc yerində gizlədilmiş, daxilində danışıq kartı olan 1 ədəd “Samsung” markalı mobil telefon aparatı aşkar olunub."
+        ]
+      },
+      {
+        "name": "Məhkum",
+        "position": null,
+        "role_in_story": "Cəzaçəkmə müəssisəsində saxlanılan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bildirilib ki, məhkumla qısamüddətli görüşə gəlmiş anasının üzərinə və əşyalarına baxış keçirilən zaman ona məxsus əl çantasının gizli saxlanc yerində gizlədilmiş... mobil telefon aparatı aşkar olunub."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Ədliyyə Nazirliyi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Ədliyyə Nazirliyinin Penitensiar xidmətinin əməliyyat aparatının əməliyyat-axtarış tədbirləri nəticəsində 11 saylı cəzaçəkmə müəssisəsinə mobil telefon keçirilməsinin qarşısı alınıb."
+        ]
+      },
+      {
+        "name": "Penitensiar xidmət",
+        "org_type": "Hüquq-mühafizə orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Ədliyyə Nazirliyinin Penitensiar xidmətinin əməliyyat aparatının əməliyyat-axtarış tədbirləri nəticəsində 11 saylı cəzaçəkmə müəssisəsinə mobil telefon keçirilməsinin qarşısı alınıb."
+        ]
+      },
+      {
+        "name": "11 saylı cəzaçəkmə müəssisəsi",
+        "org_type": "Həbsxana",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "11 saylı cəzaçəkmə müəssisəsinə mobil telefon keçirilməsinin qarşısı alınıb."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "Qadağan olunmuş əşyanın keçirilməsinə cəhd",
+      "description": "Məhkumun anası görüş zamanı əl çantasında gizlədilmiş mobil telefonu cəzaçəkmə müəssisəsinə keçirməyə cəhd edib.",
+      "date": null,
+      "location": "11 saylı cəzaçəkmə müəssisəsi",
+      "participants_persons": [
+        "Məhkumun anası",
+        "Məhkum"
+      ],
+      "participants_organizations": [
+        "Penitensiar xidmət",
+        "11 saylı cəzaçəkmə müəssisəsi"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Bildirilib ki, məhkumla qısamüddətli görüşə gəlmiş anasının üzərinə və əşyalarına baxış keçirilən zaman ona məxsus əl çantasının gizli saxlanc yerində gizlədilmiş, daxilində danışıq kartı olan 1 ədəd “Samsung” markalı mobil telefon aparatı aşkar olunub."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Cəzaçəkmə müəssisəsinə qadağan olunmuş əşya keçirmə cəhdi ilə bağlı araşdırma aparılır.",
+      "persons_involved": [
+        "Məhkumun anası"
+      ],
+      "organizations_involved": [],
+      "events_related": [
+        "Qadağan olunmuş əşyanın keçirilməsinə cəhd"
+      ],
+      "evidence_sentences": [
+        "Faktla bağlı araşdırma aparılır.",
+        "Cəzaçəkmə müəssisələrində və ya istintaq təcridxanalarında saxlanılan şəxslərə qadağan olunmuş əşyaların verilməsi və ya ötürülməsinin cinayət məsuliyyətinə səbəb olduğu bir daha vətəndaşların diqqətinə çatdırılır."
+      ]
+    }
+  ]
+}

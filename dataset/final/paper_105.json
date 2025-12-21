@@ -1,0 +1,130 @@
+{
+  "article_id": 105,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208110149688-Milli-Meclisde-Azerbaycan-dili-ile-bagli-konfrans-kechirilir",
+  "title": "Milli Məclisdə Azərbaycan dili ilə bağlı konfrans keçirilir",
+  "entities": {
+    "persons": [
+      {
+        "name": "Emin Əmrullayev",
+        "position": "Elm və təhsil naziri",
+        "role_in_story": "Milli Məclisdə keçirilən konfransın iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "konfransda elm və təhsil naziri Emin Əmrullayev... iştirak edir."
+        ]
+      },
+      {
+        "name": "İsa Həbibbəyli",
+        "position": "AMEA-nın Prezidenti, akademik",
+        "role_in_story": "Milli Məclisdə keçirilən konfransın iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "konfransda... AMEA-nın Prezidenti, akademik İsa Həbibbəyli... iştirak edir."
+        ]
+      },
+      {
+        "name": "Anar Rzayev",
+        "position": "Azərbaycan Yazıçılar Birliyinin (AYB) sədri, Xalq yazıçısı",
+        "role_in_story": "Milli Məclisdə keçirilən konfransın iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "konfransda... Azərbaycan Yazıçılar Birliyinin (AYB) sədri, Xalq yazıçısı Anar Rzayev... iştirak edir."
+        ]
+      },
+      {
+        "name": "İsmət Səttarov",
+        "position": "Audiovizual Şuranın sədri",
+        "role_in_story": "Milli Məclisdə keçirilən konfransın iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "konfransda... Audiovizual Şuranın sədri İsmət Səttarov... iştirak edir."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Milli Məclis",
+        "org_type": "Parlament",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Məclisdə “Azərbaycan dilinin dövlət dili kimi inkişaf strategiyası: Mövcud vəziyyət və perspektivlər” mövzusuna həsr edilən konfrans keçirilir."
+        ]
+      },
+      {
+        "name": "AMEA",
+        "org_type": "Elm müəssisəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "AMEA-nın Prezidenti, akademik İsa Həbibbəyli"
+        ]
+      },
+      {
+        "name": "Azərbaycan Yazıçılar Birliyi (AYB)",
+        "org_type": "Yaradıcılıq ittifaqı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Yazıçılar Birliyinin (AYB) sədri, Xalq yazıçısı Anar Rzayev"
+        ]
+      },
+      {
+        "name": "Audiovizual Şura",
+        "org_type": "Tənzimləyici qurum",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Audiovizual Şuranın sədri İsmət Səttarov"
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "Media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Milli Məclis",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Milli Məclisdə “Azərbaycan dilinin dövlət dili kimi inkişaf strategiyası: Mövcud vəziyyət və perspektivlər” mövzusuna həsr edilən konfrans keçirilir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "konfrans",
+      "description": "Milli Məclisdə “Azərbaycan dilinin dövlət dili kimi inkişaf strategiyası: Mövcud vəziyyət və perspektivlər” mövzusuna həsr edilən konfrans.",
+      "date": null,
+      "location": "Milli Məclis",
+      "participants_persons": [
+        "Emin Əmrullayev",
+        "İsa Həbibbəyli",
+        "Anar Rzayev",
+        "İsmət Səttarov"
+      ],
+      "participants_organizations": [
+        "Milli Məclis",
+        "AMEA",
+        "Azərbaycan Yazıçılar Birliyi",
+        "Audiovizual Şura"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Milli Məclisdə “Azərbaycan dilinin dövlət dili kimi inkişaf strategiyası: Mövcud vəziyyət və perspektivlər” mövzusuna həsr edilən konfrans keçirilir.",
+        "Konfransda elm və təhsil naziri Emin Əmrullayev, AMEA-nın Prezidenti, akademik İsa Həbibbəyli, Azərbaycan Yazıçılar Birliyinin (AYB) sədri, Xalq yazıçısı Anar Rzayev, Audiovizual Şuranın sədri İsmət Səttarov, deputatlar və digər rəsmilər iştirak edir."
+      ]
+    }
+  ],
+  "risks": []
+}

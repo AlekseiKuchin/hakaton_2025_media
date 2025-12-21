@@ -1,0 +1,137 @@
+{
+  "article_id": 31,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128449.html",
+  "title": "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri ilə görüşüb (FOTO)",
+  "entities": {
+    "persons": [
+      {
+        "name": "Leyla Əliyeva",
+        "position": "Heydər Əliyev Fondunun vitse-prezidenti",
+        "role_in_story": "Türkmənistanda keçirilən beynəlxalq konfrans çərçivəsində Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri ilə görüşən tərəf",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva Türkmənistanda keçirilən “Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusundakı beynəlxalq konfrans çərçivəsində dekabrın 10-da Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva ilə görüşüb."
+        ]
+      },
+      {
+        "name": "Saida Mirziyoyeva",
+        "position": "Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri",
+        "role_in_story": "Türkmənistanda keçirilən beynəlxalq konfrans çərçivəsində Leyla Əliyeva ilə görüşən tərəf",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva Türkmənistanda keçirilən “Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusundakı beynəlxalq konfrans çərçivəsində dekabrın 10-da Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva ilə görüşüb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Heydər Əliyev Fondu",
+        "org_type": "fond",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva Türkmənistanda keçirilən “Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusundakı beynəlxalq konfrans çərçivəsində dekabrın 10-da Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva ilə görüşüb.",
+          "Trendxəbər verir ki, görüş zamanı Azərbaycanla Özbəkistan arasında qarşılıqlı münasibətlər, o cümlədən Heydər Əliyev Fondu ilə Özbəkistanın “Zamin” Beynəlxalq İctimai Fondunun birgə əməkdaşlığının dövlətlərimizin yüksək səviyyəli əlaqələrinə verdiyi töhfə vurğulanıb."
+        ]
+      },
+      {
+        "name": "Özbəkistan Respublikası Prezidenti Administrasiyası",
+        "org_type": "dövlət administrasiyası",
+        "country": "Özbəkistan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva Türkmənistanda keçirilən “Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusundakı beynəlxalq konfrans çərçivəsində dekabrın 10-da Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva ilə görüşüb."
+        ]
+      },
+      {
+        "name": "“Zamin” Beynəlxalq İctimai Fondu",
+        "org_type": "beynəlxalq ictimai fond",
+        "country": "Özbəkistan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trendxəbər verir ki, görüş zamanı Azərbaycanla Özbəkistan arasında qarşılıqlı münasibətlər, o cümlədən Heydər Əliyev Fondu ilə Özbəkistanın “Zamin” Beynəlxalq İctimai Fondunun birgə əməkdaşlığının dövlətlərimizin yüksək səviyyəli əlaqələrinə verdiyi töhfə vurğulanıb."
+        ]
+      },
+      {
+        "name": "Trend",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trendxəbər verir ki, görüş zamanı Azərbaycanla Özbəkistan arasında qarşılıqlı münasibətlər, o cümlədən Heydər Əliyev Fondu ilə Özbəkistanın “Zamin” Beynəlxalq İctimai Fondunun birgə əməkdaşlığının dövlətlərimizin yüksək səviyyəli əlaqələrinə verdiyi töhfə vurğulanıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Türkmənistan",
+        "country": "Türkmənistan",
+        "evidence_sentences": [
+          "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva Türkmənistanda keçirilən “Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusundakı beynəlxalq konfrans çərçivəsində dekabrın 10-da Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva ilə görüşüb.",
+          "Türkmənistanda keçirilən beynəlxalq konfransın qadınların siyasi və iqtisadi həyata fəal cəlb olunmaları, çoxtərəfli dialoqun və tərəfdaşlığın genişləndirilməsi baxımından əhəmiyyəti diqqətə çatdırılıb."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Trendxəbər verir ki, görüş zamanı Azərbaycanla Özbəkistan arasında qarşılıqlı münasibətlər, o cümlədən Heydər Əliyev Fondu ilə Özbəkistanın “Zamin” Beynəlxalq İctimai Fondunun birgə əməkdaşlığının dövlətlərimizin yüksək səviyyəli əlaqələrinə verdiyi töhfə vurğulanıb."
+        ]
+      },
+      {
+        "name": "Özbəkistan",
+        "country": "Özbəkistan",
+        "evidence_sentences": [
+          "Trendxəbər verir ki, görüş zamanı Azərbaycanla Özbəkistan arasında qarşılıqlı münasibətlər, o cümlədən Heydər Əliyev Fondu ilə Özbəkistanın “Zamin” Beynəlxalq İctimai Fondunun birgə əməkdaşlığının dövlətlərimizin yüksək səviyyəli əlaqələrinə verdiyi töhfə vurğulanıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "görüş",
+      "description": "Türkmənistanda keçirilən “Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusundakı beynəlxalq konfrans çərçivəsində Leyla Əliyeva ilə Saida Mirziyoyeva arasında görüş keçirilib.",
+      "date": "dekabrın 10-da",
+      "location": "Türkmənistan",
+      "participants_persons": [
+        "Leyla Əliyeva",
+        "Saida Mirziyoyeva"
+      ],
+      "participants_organizations": [
+        "Heydər Əliyev Fondu",
+        "Özbəkistan Respublikası Prezidenti Administrasiyası",
+        "“Zamin” Beynəlxalq İctimai Fondu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva Türkmənistanda keçirilən “Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusundakı beynəlxalq konfrans çərçivəsində dekabrın 10-da Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva ilə görüşüb.",
+        "Trendxəbər verir ki, görüş zamanı Azərbaycanla Özbəkistan arasında qarşılıqlı münasibətlər, o cümlədən Heydər Əliyev Fondu ilə Özbəkistanın “Zamin” Beynəlxalq İctimai Fondunun birgə əməkdaşlığının dövlətlərimizin yüksək səviyyəli əlaqələrinə verdiyi töhfə vurğulanıb.",
+        "Türkmənistanda keçirilən beynəlxalq konfransın qadınların siyasi və iqtisadi həyata fəal cəlb olunmaları, çoxtərəfli dialoqun və tərəfdaşlığın genişləndirilməsi baxımından əhəmiyyəti diqqətə çatdırılıb."
+      ]
+    },
+    {
+      "event_type": "Rəsmi görüş",
+      "description": "Leyla Əliyeva və Saida Mirziyoyeva arasında Türkmənistanda keçirilən beynəlxalq konfrans çərçivəsində görüş baş tutub, əməkdaşlıq məsələləri müzakirə edilib.",
+      "date": "10 dekabr",
+      "location": "Türkmənistan",
+      "participants_persons": [
+        "Leyla Əliyeva",
+        "Saida Mirziyoyeva"
+      ],
+      "participants_organizations": [
+        "Heydər Əliyev Fondu",
+        "Özbəkistan Respublikası Prezidenti Administrasiyası",
+        "“Zamin” Beynəlxalq İctimai Fondu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva... dekabrın 10-da Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva ilə görüşüb.",
+        "Görüş zamanı Azərbaycanla Özbəkistan arasında qarşılıqlı münasibətlər... vurğulanıb."
+      ]
+    }
+  ],
+  "risks": []
+}

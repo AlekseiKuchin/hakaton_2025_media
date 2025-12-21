@@ -1,0 +1,132 @@
+{
+  "article_id": 135,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251203010050127-Ozunu-vezifeli-shexs-kimi-qeleme-verib-deleduzluq-eden-shexs-saxlanildi",
+  "title": "Özünü vəzifəli şəxs kimi qələmə verib dələduzluq edən şəxs saxlanıldı",
+  "entities": {
+    "persons": [
+      {
+        "name": "Qadir Piriyev",
+        "position": null,
+        "role_in_story": "Özünü vəzifəli şəxs kimi təqdim edərək dələduzluq etməkdə və vətəndaşların pulunu mənimsəməkdə ittiham olunan, əvvəllər məhkum olunmuş şəxs",
+        "risk_types": [
+          "fraud",
+          "legal_proceedings",
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "Ağsu RPŞ-nin keçirdiyi tədbirlərlə dələduzluqla vətəndaşların maddi vəsaitini ələ keçirən, əvvəllər də dəfələrlə məhkum olunmuş 36 yaşlı Qadir Piriyev saxlanılıb.",
+          "Bildirilib ki, o özünü vəzifəli şəxs kimi təqdim edərək müxtəlif vədlərlə zərərçəkmişlərdən bank kartına pul göndərməsini tələb edib.",
+          "Q. Piriyev barəsində toplanmış materiallar baxılması üçün məhkəməyə göndərilib və o, 23 sutka inzibati qaydada həbs olunub."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Ağsu RPŞ",
+        "org_type": "Polis şöbəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Ağsu RPŞ-nin keçirdiyi tədbirlərlə dələduzluqla vətəndaşların maddi vəsaitini ələ keçirən, əvvəllər də dəfələrlə məhkum olunmuş 36 yaşlı Qadir Piriyev saxlanılıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Ağsu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Ağsuda özünü vəzifəli şəxs kimi qələmə verərək dələduzluq edən şəxs saxlanılıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "fraud",
+      "description": "Ağsuda Qadir Piriyev özünü vəzifəli şəxs kimi təqdim edərək müxtəlif vədlərlə zərərçəkmişlərdən bank kartına pul göndərməsini tələb edib və vətəndaşların maddi vəsaitini ələ keçirib.",
+      "date": null,
+      "location": "Ağsu",
+      "participants_persons": [
+        "Qadir Piriyev"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [
+        "fraud"
+      ],
+      "evidence_sentences": [
+        "Ağsuda özünü vəzifəli şəxs kimi qələmə verərək dələduzluq edən şəxs saxlanılıb.",
+        "o özünü vəzifəli şəxs kimi təqdim edərək müxtəlif vədlərlə zərərçəkmişlərdən bank kartına pul göndərməsini tələb edib."
+      ]
+    },
+    {
+      "event_type": "legal_proceedings",
+      "description": "Qadir Piriyev Ağsu RPŞ tərəfindən saxlanılıb, barəsində toplanmış materiallar məhkəməyə göndərilib və o, 23 sutka inzibati qaydada həbs olunub.",
+      "date": null,
+      "location": "Ağsu",
+      "participants_persons": [
+        "Qadir Piriyev"
+      ],
+      "participants_organizations": [
+        "Ağsu RPŞ"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Ağsu RPŞ-nin keçirdiyi tədbirlərlə... Qadir Piriyev saxlanılıb.",
+        "Q. Piriyev barəsində toplanmış materiallar baxılması üçün məhkəməyə göndərilib və o, 23 sutka inzibati qaydada həbs olunub."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "fraud",
+      "description": "Qadir Piriyev özünü vəzifəli şəxs kimi təqdim edərək müxtəlif vədlərlə vətəndaşlardan bank kartına pul göndərmələrini tələb edib və dələduzluq yolu ilə onların vəsaitini ələ keçirib.",
+      "persons_involved": [
+        "Qadir Piriyev"
+      ],
+      "organizations_involved": [],
+      "events_related": [
+        "dələduzluq"
+      ],
+      "evidence_sentences": [
+        "o özünü vəzifəli şəxs kimi təqdim edərək müxtəlif vədlərlə zərərçəkmişlərdən bank kartına pul göndərməsini tələb edib.",
+        "Ağsu RPŞ-nin keçirdiyi tədbirlərlə dələduzluqla vətəndaşların maddi vəsaitini ələ keçirən... Qadir Piriyev saxlanılıb."
+      ]
+    },
+    {
+      "risk_type": "criminal_ties",
+      "description": "Qadir Piriyevin əvvəllər də dəfələrlə məhkum olunduğu qeyd edilir.",
+      "persons_involved": [
+        "Qadir Piriyev"
+      ],
+      "organizations_involved": [],
+      "events_related": [],
+      "evidence_sentences": [
+        "əvvəllər də dəfələrlə məhkum olunmuş 36 yaşlı Qadir Piriyev saxlanılıb."
+      ]
+    },
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Qadir Piriyev Ağsu RPŞ tərəfindən saxlanılıb, barəsindəki materiallar məhkəməyə göndərilib və o, 23 sutka inzibati qaydada həbs olunub.",
+      "persons_involved": [
+        "Qadir Piriyev"
+      ],
+      "organizations_involved": [
+        "Ağsu RPŞ"
+      ],
+      "events_related": [
+        "saxlanılma",
+        "inzibati həbs"
+      ],
+      "evidence_sentences": [
+        "Q. Piriyev barəsində toplanmış materiallar baxılması üçün məhkəməyə göndərilib və o, 23 sutka inzibati qaydada həbs olunub.",
+        "Ağsu RPŞ-nin keçirdiyi tədbirlərlə... Qadir Piriyev saxlanılıb."
+      ]
+    }
+  ]
+}

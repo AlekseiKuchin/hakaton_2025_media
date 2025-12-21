@@ -1,0 +1,197 @@
+{
+  "article_id": 39,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128319.html",
+  "title": "Mövcud münasibətlər Azərbaycanın Avropaya inteqrasiya xəttinə tam uyğun gəlir - Kamaləddin Qafarov",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Respublikasının Prezidenti",
+        "role_in_story": "Slovakiyaya rəsmi səfər edən, Slovakiya ilə strateji tərəfdaşlıq və enerji təhlükəsizliyi barədə bəyanatlar verən dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının Prezidenti İlham Əliyevin Slovakiyaya rəsmi səfəri iki ölkə arasında strateji tərəfdaşlığın artıq konseptual mərhələdən çıxaraq praktik və dayanıqlı əməkdaşlıq modelinə çevrildiyini bir daha nümayiş etdirdi.",
+          "Onun fikrincə, Prezidentlər İlham Əliyev və Peter Pelleqrininin mətbuata bəyanatları göstərdi ki, tərəflər münasibətləri sadəcə diplomatik etiketi qorumaq üçün deyil, real geosiyasi maraqların uzlaşdığı, qarşılıqlı etimadın maksimum səviyyədə formalaşdığı bir müstəvidə inkişaf etdirirlər.",
+          "Prezident İlham Əliyevin “Slovakiya və Azərbaycan, sözün əsl mənasında, dost ölkələrdir və strateji tərəfdaşlardır” fikri təsadüfi bəyanat deyil, son illərdə imzalanan sənədlərin və həyata keçirilən layihələrin məntiqi nəticəsidir.",
+          "Bu kontekstdə Prezident İlham Əliyevin enerji təhlükəsizliyi haqqında verdiyi bəyanat xüsusi əhəmiyyət daşıyır: Azərbaycanın qaz ixrac etdiyi ölkələrin sayının 14-ə çatması, həmçinin boru kəmərləri ilə qaz ixracında birinci yerə çıxması artıq ölkəmizin qlobal enerji xəritəsində aparıcı oyunçuya çevrildiyini sübut edir."
+        ]
+      },
+      {
+        "name": "Kamaləddin Qafarov",
+        "position": "Milli Məclisin deputatı",
+        "role_in_story": "Prezident İlham Əliyevin Slovakiyaya səfərinin və Azərbaycan-Slovakiya strateji tərəfdaşlığının əhəmiyyətini şərh edən millət vəkili",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu sözləriTrend-ə Milli Məclisin deputatı Kamaləddin Qafarov deyib.",
+          "Fikirlərini davam etdirən millət vəkili daha sonra bildirib ki, Slovakiya Prezidenti Peter Pelleqrininin səsləndirdiyi fikirlər qarşılıqlı siyasi iradənin təkcə Bakıda deyil, eyni zamanda, Bratislavada da prioritet səviyyədə olduğunu nümayiş etdirdi"
+        ]
+      },
+      {
+        "name": "Peter Pelleqrini",
+        "position": "Slovakiya Prezidenti",
+        "role_in_story": "Azərbaycan Prezidenti ilə birgə mətbuata bəyanatlar verən, Azərbaycanı regionda strateji tərəfdaş adlandıran dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Onun fikrincə, Prezidentlər İlham Əliyev və Peter Pelleqrininin mətbuata bəyanatları göstərdi ki, tərəflər münasibətləri sadəcə diplomatik etiketi qorumaq üçün deyil, real geosiyasi maraqların uzlaşdığı, qarşılıqlı etimadın maksimum səviyyədə formalaşdığı bir müstəvidə inkişaf etdirirlər.",
+          "Fikirlərini davam etdirən millət vəkili daha sonra bildirib ki, Slovakiya Prezidenti Peter Pelleqrininin səsləndirdiyi fikirlər qarşılıqlı siyasi iradənin təkcə Bakıda deyil, eyni zamanda, Bratislavada da prioritet səviyyədə olduğunu nümayiş etdirdi:",
+          "“Prezident Pelleqrininin “Slovakiya Azərbaycanı regionda strateji əhəmiyyətə malik tərəfdaş hesab edir” sözləri Azərbaycanın Avropanın enerji təhlükəsizliyində oynadığı rolun yüksək qiymətləndirilməsinin göstəricisidir."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Respublikası",
+        "org_type": "dövlət",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının Prezidenti İlham Əliyevin Slovakiyaya rəsmi səfəri iki ölkə arasında strateji tərəfdaşlığın artıq konseptual mərhələdən çıxaraq praktik və dayanıqlı əməkdaşlıq modelinə çevrildiyini bir daha nümayiş etdirdi."
+        ]
+      },
+      {
+        "name": "Slovakiya",
+        "org_type": "dövlət",
+        "country": "Slovakiya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının Prezidenti İlham Əliyevin Slovakiyaya rəsmi səfəri iki ölkə arasında strateji tərəfdaşlığın artıq konseptual mərhələdən çıxaraq praktik və dayanıqlı əməkdaşlıq modelinə çevrildiyini bir daha nümayiş etdirdi.",
+          "Bu, həm Azərbaycanın Avropaya inteqrasiya xəttinə, həm də Slovakiyanın Cənubi Qafqaz regionunda etibarlı tərəfdaş axtarışına tam uyğun gəlir”."
+        ]
+      },
+      {
+        "name": "Milli Məclis",
+        "org_type": "parlament",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu sözləriTrend-ə Milli Məclisin deputatı Kamaləddin Qafarov deyib."
+        ]
+      },
+      {
+        "name": "Trend",
+        "org_type": "informasiya agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu sözləriTrend-ə Milli Məclisin deputatı Kamaləddin Qafarov deyib."
+        ]
+      },
+      {
+        "name": "Avropa",
+        "org_type": "beynəlxalq region / siyasi məkan",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu, həm Azərbaycanın Avropaya inteqrasiya xəttinə, həm də Slovakiyanın Cənubi Qafqaz regionunda etibarlı tərəfdaş axtarışına tam uyğun gəlir”.",
+          "“Prezident Pelleqrininin “Slovakiya Azərbaycanı regionda strateji əhəmiyyətə malik tərəfdaş hesab edir” sözləri Azərbaycanın Avropanın enerji təhlükəsizliyində oynadığı rolun yüksək qiymətləndirilməsinin göstəricisidir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bu, həm Azərbaycanın Avropaya inteqrasiya xəttinə, həm də Slovakiyanın Cənubi Qafqaz regionunda etibarlı tərəfdaş axtarışına tam uyğun gəlir”."
+        ]
+      },
+      {
+        "name": "Slovakiya",
+        "country": "Slovakiya",
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının Prezidenti İlham Əliyevin Slovakiyaya rəsmi səfəri iki ölkə arasında strateji tərəfdaşlığın artıq konseptual mərhələdən çıxaraq praktik və dayanıqlı əməkdaşlıq modelinə çevrildiyini bir daha nümayiş etdirdi."
+        ]
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Fikirlərini davam etdirən millət vəkili daha sonra bildirib ki, Slovakiya Prezidenti Peter Pelleqrininin səsləndirdiyi fikirlər qarşılıqlı siyasi iradənin təkcə Bakıda deyil, eyni zamanda, Bratislavada da prioritet səviyyədə olduğunu nümayiş etdirdi:"
+        ]
+      },
+      {
+        "name": "Bratislava",
+        "country": "Slovakiya",
+        "evidence_sentences": [
+          "Fikirlərini davam etdirən millət vəkili daha sonra bildirib ki, Slovakiya Prezidenti Peter Pelleqrininin səsləndirdiyi fikirlər qarşılıqlı siyasi iradənin təkcə Bakıda deyil, eyni zamanda, Bratislavada da prioritet səviyyədə olduğunu nümayiş etdirdi:"
+        ]
+      },
+      {
+        "name": "Cənubi Qafqaz regionu",
+        "country": null,
+        "evidence_sentences": [
+          "Bu, həm Azərbaycanın Avropaya inteqrasiya xəttinə, həm də Slovakiyanın Cənubi Qafqaz regionunda etibarlı tərəfdaş axtarışına tam uyğun gəlir”."
+        ]
+      },
+      {
+        "name": "Avropa",
+        "country": null,
+        "evidence_sentences": [
+          "Bu, həm Azərbaycanın Avropaya inteqrasiya xəttinə, həm də Slovakiyanın Cənubi Qafqaz regionunda etibarlı tərəfdaş axtarışına tam uyğun gəlir”.",
+          "“Prezident Pelleqrininin “Slovakiya Azərbaycanı regionda strateji əhəmiyyətə malik tərəfdaş hesab edir” sözləri Azərbaycanın Avropanın enerji təhlükəsizliyində oynadığı rolun yüksək qiymətləndirilməsinin göstəricisidir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "rəsmi_səfər",
+      "description": "Azərbaycan Prezidenti İlham Əliyevin Slovakiyaya rəsmi səfəri nəticəsində iki ölkə arasında strateji tərəfdaşlıq praktik və dayanıqlı əməkdaşlıq modelinə çevrilmiş şəkildə nümayiş etdirildi.",
+      "date": null,
+      "location": "Slovakiya",
+      "participants_persons": [
+        "İlham Əliyev",
+        "Peter Pelleqrini"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikası",
+        "Slovakiya"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan Respublikasının Prezidenti İlham Əliyevin Slovakiyaya rəsmi səfəri iki ölkə arasında strateji tərəfdaşlığın artıq konseptual mərhələdən çıxaraq praktik və dayanıqlı əməkdaşlıq modelinə çevrildiyini bir daha nümayiş etdirdi.",
+        "Onun fikrincə, Prezidentlər İlham Əliyev və Peter Pelleqrininin mətbuata bəyanatları göstərdi ki, tərəflər münasibətləri sadəcə diplomatik etiketi qorumaq üçün deyil, real geosiyasi maraqların uzlaşdığı, qarşılıqlı etimadın maksimum səviyyədə formalaşdığı bir müstəvidə inkişaf etdirirlər."
+      ]
+    },
+    {
+      "event_type": "saziş_imzalanması",
+      "description": "Ötən il imzalanmış Strateji Tərəfdaşlıq haqqında Birgə Bəyannamə Azərbaycan və Slovakiya arasında siyasi, iqtisadi, enerji və təhlükəsizlik sahələrində əlaqələri ən yüksək səviyyəyə qaldırdı.",
+      "date": null,
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Respublikası",
+        "Slovakiya"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Xüsusilə ötən il imzalanmış Strateji Tərəfdaşlıq haqqında Birgə Bəyannamə əlaqələri yalnız siyasi deyil, iqtisadi, enerji və təhlükəsizlik müstəvilərində də ən yüksək səviyyəyə qaldırdı.",
+        "Prezident İlham Əliyevin vurğuladığı kimi, bu sənəddən sonra əməkdaşlığın bütün istiqamətlərində dinamika kəskin şəkildə artdı və bu gün tərəflər sözdə deyil, əməldə strateji tərəfdaşlıq nümayiş etdirirlər."
+      ]
+    },
+    {
+      "event_type": "enerji_əməkdaşlığı_və_qaz_ixracı",
+      "description": "Azərbaycanın qaz ixrac etdiyi ölkələrin sayının 14-ə çatması və boru kəmərləri ilə qaz ixracında birinci yerə çıxması fonunda Slovakiyaya və onun qonşularına qaz tədarükünün artırılması perspektivi Avropanın enerji təhlükəsizliyinə töhfə verən strateji xətt kimi qiymətləndirilir.",
+      "date": null,
+      "location": "Avropa",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikası",
+        "Slovakiya",
+        "Avropa"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bu kontekstdə Prezident İlham Əliyevin enerji təhlükəsizliyi haqqında verdiyi bəyanat xüsusi əhəmiyyət daşıyır: Azərbaycanın qaz ixrac etdiyi ölkələrin sayının 14-ə çatması, həmçinin boru kəmərləri ilə qaz ixracında birinci yerə çıxması artıq ölkəmizin qlobal enerji xəritəsində aparıcı oyunçuya çevrildiyini sübut edir.",
+        "Yeni yataqların işə düşməsi ilə Slovakiyaya və onun qonşularına qaz tədarükünün artırılması perspektivi Azərbaycanın Avropa üçün yalnız bu günün deyil, həm də yaxın onilliklərin etibarlı enerji tərəfdaşı olaraq qalacağını göstərir.",
+        "Bu səfər bir daha sübut etdi ki, Bakı–Bratislava xətti təkcə siyasi dialoq deyil, Avropanın enerji təhlükəsizliyinə və regional sabitliyə real töhfə verən strateji xəttdir və Azərbaycan bu əməkdaşlığın mərkəzində duran əsas aparıcı qüvvədir” ."
+      ]
+    }
+  ],
+  "risks": []
+}

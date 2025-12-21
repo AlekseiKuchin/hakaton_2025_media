@@ -1,0 +1,166 @@
+{
+  "article_id": 100,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208034010404-Turizm-shirketlerinin-Qarabag-ve-SHerqi-Zengezura-tanishliq-seferleri-teshkil-edilib",
+  "title": "Turizm şirkətlərinin Qarabağ və Şərqi Zəngəzura tanışlıq səfərləri təşkil edilib",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Dövlət Turizm Agentliyi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az Dövlət Turizm Agentliyinə istinadən xəbər verir ki, səfər... həyata keçirilib."
+        ]
+      },
+      {
+        "name": "Azərbaycan Turizm Bürosu (ATB)",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Səfər Azərbaycan Turizm Bürosu (ATB)... təşkilatçılığı ilə azad olunmuş ərazilərin turizm potensialını və mövcud infrastruktur imkanlarını tanıtmaq məqsədilə həyata keçirilib."
+        ]
+      },
+      {
+        "name": "Xankəndi Hoteller Kompleksi",
+        "org_type": "Biznes",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Səfər... Xankəndi Hoteller Kompleksi... təşkilatçılığı ilə... həyata keçirilib."
+        ]
+      },
+      {
+        "name": "Azərbaycan Turizm Agentlikləri Assosiasiyası (ATAA)",
+        "org_type": "Assosiasiya",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Səfər... Azərbaycan Turizm Agentlikləri Assosiasiyası (ATAA)... təşkilatçılığı ilə... həyata keçirilib."
+        ]
+      },
+      {
+        "name": "Azərbaycan Dəmir Yolları (ADY)",
+        "org_type": "Dövlət şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Səfər... \"Azərbaycan Dəmir Yolları\" (ADY)... təşkilatçılığı ilə... həyata keçirilib.",
+          "İştirakçılar Qarabağ regionuna ADY-nin yeni açılmış Bakı–Ağdam–Bakı marşrutu üzrə sərnişin qatarı ilə yola düşüblər."
+        ]
+      },
+      {
+        "name": "Şuşa Şəhər Dövlət Qoruğu",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Səfər... Şuşa Şəhər Dövlət Qoruğunun təşkilatçılığı ilə... həyata keçirilib."
+        ]
+      },
+      {
+        "name": "Qarabağ Regional Turizm İdarəsi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Həmçinin dekabrın 6-8-də Dövlət Turizm Agentliyinin Qarabağ Regional Turizm İdarəsi tərəfindən turizm şirkətləri və blogerlər üçün... infotur keçirilib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Qarabağ",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dekabrın 6-7-də Qarabağın turizm potensialını... tanıtmaq məqsədilə... tanışlıq səfəri təşkil olunub."
+        ]
+      },
+      {
+        "name": "Xankəndi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Xankəndi və Şuşa şəhərlərini əhatə edən tanışlıq səfəri təşkil olunub."
+        ]
+      },
+      {
+        "name": "Şuşa",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Xankəndi və Şuşa şəhərlərini əhatə edən tanışlıq səfəri təşkil olunub."
+        ]
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "İştirakçılar Qarabağ regionuna ADY-nin yeni açılmış Bakı–Ağdam–Bakı marşrutu üzrə sərnişin qatarı ilə yola düşüblər."
+        ]
+      },
+      {
+        "name": "Ağdam",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "İştirakçılar Qarabağ regionuna ADY-nin yeni açılmış Bakı–Ağdam–Bakı marşrutu üzrə sərnişin qatarı ilə yola düşüblər."
+        ]
+      },
+      {
+        "name": "Laçın",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Şuşa, Xankəndi, Laçın və Zəngilan istiqamətlərinə infotur keçirilib."
+        ]
+      },
+      {
+        "name": "Zəngilan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Şuşa, Xankəndi, Laçın və Zəngilan istiqamətlərinə infotur keçirilib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Tanışlıq səfəri",
+      "description": "40 yerli turizm şirkətinin nümayəndələri üçün Xankəndi və Şuşa şəhərlərini əhatə edən tanışlıq səfəri təşkil olunub.",
+      "date": "6-7 dekabr",
+      "location": "Xankəndi, Şuşa",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Turizm Agentliyi",
+        "Azərbaycan Turizm Bürosu (ATB)",
+        "Xankəndi Hoteller Kompleksi",
+        "Azərbaycan Turizm Agentlikləri Assosiasiyası (ATAA)",
+        "Azərbaycan Dəmir Yolları (ADY)",
+        "Şuşa Şəhər Dövlət Qoruğu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dekabrın 6-7-də Qarabağın turizm potensialını... tanıtmaq məqsədilə 40 yerli turizm şirkətinin nümayəndələri üçün Xankəndi və Şuşa şəhərlərini əhatə edən tanışlıq səfəri təşkil olunub."
+      ]
+    },
+    {
+      "event_type": "İnfotur",
+      "description": "Turizm şirkətləri və blogerlər üçün Şuşa, Xankəndi, Laçın və Zəngilan istiqamətlərinə infotur keçirilib.",
+      "date": "6-8 dekabr",
+      "location": "Şuşa, Xankəndi, Laçın, Zəngilan",
+      "participants_persons": [
+        "blogerlər"
+      ],
+      "participants_organizations": [
+        "Qarabağ Regional Turizm İdarəsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Həmçinin dekabrın 6-8-də Dövlət Turizm Agentliyinin Qarabağ Regional Turizm İdarəsi tərəfindən turizm şirkətləri və blogerlər üçün Şuşa, Xankəndi, Laçın və Zəngilan istiqamətlərinə infotur keçirilib."
+      ]
+    }
+  ],
+  "risks": []
+}

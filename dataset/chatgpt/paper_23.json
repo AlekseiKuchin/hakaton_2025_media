@@ -1,0 +1,136 @@
+{
+  "article_id": 23,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128528.html",
+  "title": "Azərbaycan BMT-nin iki komissiyasına üzv seçilib",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Azərbaycan Respublikası",
+        "org_type": "dövlət",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "10 dekabr 2025-ci il tarixində Nyu-York şəhərində BMT-də keçirilmiş seçkilərdə Azərbaycan Respublikası BMT-nin Əhali və İnkişaf Komissiyasının (CPD) 2026-2030-cu illər üzrə və Sosial İnkişaf Komissiyasının (CsocD) 2025-2029-cu illər üzrə üzvlüyünə seçilib.",
+          "Hal-hazırda Azərbaycan BMT ECOSOC-un 2025-2027-ci illər üzrə üzvləri sırasındadır.",
+          "Azərbaycanın BMT Komissiyalarında təmsil olunması ölkəmizin sosial müdafiə islahatları, dövlət xidmətlərinin innovasiyası, yoxsulluğun aradan qaldırılması və əhalinin rifahının yüksəldilməsi sahəsindəki prioritetlərinin beynəlxalq müstəvidə təqdim edilməsinə, həmçinin BMT ilə əməkdaşlıq imkanlarının gücləndirilməsinə şərait yaradacaq."
+        ]
+      },
+      {
+        "name": "Birləşmiş Millətlər Təşkilatı",
+        "org_type": "beynəlxalq təşkilat",
+        "country": "Beynəlxalq",
+        "risk_types": [],
+        "evidence_sentences": [
+          "10 dekabr 2025-ci il tarixində Nyu-York şəhərində BMT-də keçirilmiş seçkilərdə Azərbaycan Respublikası BMT-nin Əhali və İnkişaf Komissiyasının (CPD) 2026-2030-cu illər üzrə və Sosial İnkişaf Komissiyasının (CsocD) 2025-2029-cu illər üzrə üzvlüyünə seçilib.",
+          "Hər iki komissiya BMT-nin iqtisadi və sosial məsələləri üzrə əsas orqanı olan ECOSOC-un funksional komissiyalarıdır.",
+          "Hal-hazırda Azərbaycan BMT ECOSOC-un 2025-2027-ci illər üzrə üzvləri sırasındadır.",
+          "Azərbaycanın BMT Komissiyalarında təmsil olunması ölkəmizin sosial müdafiə islahatları, dövlət xidmətlərinin innovasiyası, yoxsulluğun aradan qaldırılması və əhalinin rifahının yüksəldilməsi sahəsindəki prioritetlərinin beynəlxalq müstəvidə təqdim edilməsinə, həmçinin BMT ilə əməkdaşlıq imkanlarının gücləndirilməsinə şərait yaradacaq."
+        ]
+      },
+      {
+        "name": "BMT-nin Əhali və İnkişaf Komissiyası",
+        "org_type": "BMT komissiyası",
+        "country": "Beynəlxalq",
+        "risk_types": [],
+        "evidence_sentences": [
+          "10 dekabr 2025-ci il tarixində Nyu-York şəhərində BMT-də keçirilmiş seçkilərdə Azərbaycan Respublikası BMT-nin Əhali və İnkişaf Komissiyasının (CPD) 2026-2030-cu illər üzrə və Sosial İnkişaf Komissiyasının (CsocD) 2025-2029-cu illər üzrə üzvlüyünə seçilib.",
+          "CPD əhali dinamikası, demoqrafik dəyişikliklər, miqrasiya və urbanizasiya, eləcə də dayanıqlı inkişafla bağlı beynəlxalq yanaşmaların formalaşdırılmasına cavabdehdir."
+        ]
+      },
+      {
+        "name": "Sosial İnkişaf Komissiyası",
+        "org_type": "BMT komissiyası",
+        "country": "Beynəlxalq",
+        "risk_types": [],
+        "evidence_sentences": [
+          "10 dekabr 2025-ci il tarixində Nyu-York şəhərində BMT-də keçirilmiş seçkilərdə Azərbaycan Respublikası BMT-nin Əhali və İnkişaf Komissiyasının (CPD) 2026-2030-cu illər üzrə və Sosial İnkişaf Komissiyasının (CsocD) 2025-2029-cu illər üzrə üzvlüyünə seçilib.",
+          "CsocD isə sosial siyasət, sosial müdafiə sistemləri, həssas qrupların hüquqları və rifahın artırılması üzrə fəaliyyət göstərir."
+        ]
+      },
+      {
+        "name": "ECOSOC",
+        "org_type": "BMT orqanı",
+        "country": "Beynəlxalq",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Hər iki komissiya BMT-nin iqtisadi və sosial məsələləri üzrə əsas orqanı olan ECOSOC-un funksional komissiyalarıdır.",
+          "Hal-hazırda Azərbaycan BMT ECOSOC-un 2025-2027-ci illər üzrə üzvləri sırasındadır."
+        ]
+      },
+      {
+        "name": "Xarici İşlər Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trendxəbər verir ki, bu barədə Xarici İşlər Nazirliyi məlumat yayıb."
+        ]
+      },
+      {
+        "name": "Trend",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trendxəbər verir ki, bu barədə Xarici İşlər Nazirliyi məlumat yayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Nyu-York şəhəri",
+        "country": "ABŞ",
+        "evidence_sentences": [
+          "10 dekabr 2025-ci il tarixində Nyu-York şəhərində BMT-də keçirilmiş seçkilərdə Azərbaycan Respublikası BMT-nin Əhali və İnkişaf Komissiyasının (CPD) 2026-2030-cu illər üzrə və Sosial İnkişaf Komissiyasının (CsocD) 2025-2029-cu illər üzrə üzvlüyünə seçilib."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Hal-hazırda Azərbaycan BMT ECOSOC-un 2025-2027-ci illər üzrə üzvləri sırasındadır.",
+          "Azərbaycanın BMT Komissiyalarında təmsil olunması ölkəmizin sosial müdafiə islahatları, dövlət xidmətlərinin innovasiyası, yoxsulluğun aradan qaldırılması və əhalinin rifahının yüksəldilməsi sahəsindəki prioritetlərinin beynəlxalq müstəvidə təqdim edilməsinə, həmçinin BMT ilə əməkdaşlıq imkanlarının gücləndirilməsinə şərait yaradacaq."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "seçki",
+      "description": "Azərbaycan Respublikası BMT-nin Əhali və İnkişaf Komissiyasının (CPD) 2026-2030-cu illər üzrə üzvlüyünə seçilib.",
+      "date": "2025-12-10",
+      "location": "Nyu-York şəhəri",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Respublikası",
+        "Birləşmiş Millətlər Təşkilatı",
+        "BMT-nin Əhali və İnkişaf Komissiyası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "10 dekabr 2025-ci il tarixində Nyu-York şəhərində BMT-də keçirilmiş seçkilərdə Azərbaycan Respublikası BMT-nin Əhali və İnkişaf Komissiyasının (CPD) 2026-2030-cu illər üzrə və Sosial İnkişaf Komissiyasının (CsocD) 2025-2029-cu illər üzrə üzvlüyünə seçilib."
+      ]
+    },
+    {
+      "event_type": "seçki",
+      "description": "Azərbaycan Respublikası BMT-nin Sosial İnkişaf Komissiyasının (CsocD) 2025-2029-cu illər üzrə üzvlüyünə seçilib.",
+      "date": "2025-12-10",
+      "location": "Nyu-York şəhəri",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Respublikası",
+        "Birləşmiş Millətlər Təşkilatı",
+        "Sosial İnkişaf Komissiyası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "10 dekabr 2025-ci il tarixində Nyu-York şəhərində BMT-də keçirilmiş seçkilərdə Azərbaycan Respublikası BMT-nin Əhali və İnkişaf Komissiyasının (CPD) 2026-2030-cu illər üzrə və Sosial İnkişaf Komissiyasının (CsocD) 2025-2029-cu illər üzrə üzvlüyünə seçilib."
+      ]
+    }
+  ],
+  "risks": []
+}

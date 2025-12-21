@@ -1,0 +1,133 @@
+{
+  "article_id": 127,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251204090935523-Bu-gun-dehshetli-Guneshli-yatagi-faciesinden-10-il-otur",
+  "title": "Bu gün dəhşətli “Günəşli yatağı” faciəsindən 10 il ötür",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Prezident",
+        "role_in_story": "Hadisə ilə əlaqədar matəm günü elan edən dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Hadisə ilə əlaqədar olaraq Azərbaycan Respublikası Prezident İlham Əliyevin qərarı ilə Azərbaycanda 6 dekabr matəm günü elan olunub."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Fövqəladə Hallar Nazirliyi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qəza baş verəndən qısa müddət sonra Fövqəladə Hallar Nazirliyinin \"Günəşli\" yatağında növbədə olan \"Vixr-9\" yanğınsöndürən gəmisi... əməliyyata başlayıb."
+        ]
+      },
+      {
+        "name": "SOCAR",
+        "org_type": "Dövlət şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "SOCAR-ın rəsmi açıqlamasında bildirilib ki, su altındakı 10 saylı platformanın qaz kəməri qasırğa səbəbindən zədələnib və nəticədə yanğın baş verib.",
+          "6 dekabr tarixində səhər radələrində Dövlət Neft Şirkətinin yaydığı məlumatda qeyd edilib ki, xilasetmə işləri fasiləsiz olaraq davam edir."
+        ]
+      },
+      {
+        "name": "AZAL",
+        "org_type": "Aviasiya şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "FHN-in həmin xilasedicilərinin bir qrupu AZAL-a məxsus helikopterlə... özülə çıxıb."
+        ]
+      },
+      {
+        "name": "Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi QSC",
+        "org_type": "Dövlət şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "...digər qrupu isə \"Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi\" QSC-yə məxsus \"Müslüm Maqomayev\" gəmisi ilə özülə çıxıb..."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "\"Günəşli\" yatağı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bu gün \"Günəşli\" yatağında baş verən faciədən on il ötür."
+        ]
+      },
+      {
+        "name": "10 saylı Dərin Dəniz Özülü",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Faciə neft yatağının 10 saylı Dərin Dəniz Özülündə baş verib."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Hadisə ilə əlaqədar olaraq Azərbaycan Respublikası Prezident İlham Əliyevin qərarı ilə Azərbaycanda 6 dekabr matəm günü elan olunub."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Yanğın və qəza",
+      "description": "\"Günəşli\" yatağının 10 saylı Dərin Dəniz Özülündə qasırğa səbəbindən qaz kəmərinin zədələnməsi nəticəsində yanğın baş verib, 63 nəfər zərər çəkib, 16 nəfər həlak olub, 16 nəfər itkin düşüb.",
+      "date": "2015-12-04",
+      "location": "\"Günəşli\" yatağı, 10 saylı Dərin Dəniz Özülü",
+      "participants_persons": [],
+      "participants_organizations": [
+        "SOCAR"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Yanğın 2015-ci ilin 4 dekabrında baş verib.",
+        "Faciə neft yatağının 10 saylı Dərin Dəniz Özülündə baş verib.",
+        "Nəticədə 63 nəfər zərər çəkib. Onlardan 16-sı həlak olub, 16-sı itkin düşüb."
+      ]
+    },
+    {
+      "event_type": "Xilasetmə əməliyyatı",
+      "description": "FHN, AZAL və Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi tərəfindən gəmilər və helikopterlərlə işçilərin təxliyə edilməsi və yanğının söndürülməsi əməliyyatı aparılıb.",
+      "date": "2015-12-04",
+      "location": "\"Günəşli\" yatağı",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Fövqəladə Hallar Nazirliyi",
+        "AZAL",
+        "Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi QSC"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Qəza baş verəndən qısa müddət sonra Fövqəladə Hallar Nazirliyinin... gəmiləri özülə yaxınlaşaraq dərhal əməliyyata başlayıb.",
+        "5 dekabr tarixində ikinci xilasetmə qayığındakı işçilərin təxliyə edilməsi əməliyyatı həyata keçirilib."
+      ]
+    },
+    {
+      "event_type": "Matəm elan edilməsi",
+      "description": "Prezident İlham Əliyevin qərarı ilə faciə ilə əlaqədar ölkədə matəm günü elan olunub.",
+      "date": "2015-12-06",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Hadisə ilə əlaqədar olaraq Azərbaycan Respublikası Prezident İlham Əliyevin qərarı ilə Azərbaycanda 6 dekabr matəm günü elan olunub."
+      ]
+    }
+  ],
+  "risks": []
+}

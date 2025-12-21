@@ -1,0 +1,271 @@
+{
+  "article_id": 40,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128299.html",
+  "title": "Azərbaycan və Özbəkistan arasında 2026-cı il üçün hərbi əməkdaşlıq planı imzalanıb",
+  "entities": {
+    "persons": [
+      {
+        "name": "Zakir Həsənov",
+        "position": "Azərbaycan Respublikasının müdafiə naziri, general-polkovnik",
+        "role_in_story": "Özbəkistan nümayəndə heyəti ilə görüş keçirib, hərbi əməkdaşlıq barədə fikirlərini bildirib",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dekabrın 10-da Azərbaycan Respublikasının müdafiə naziri general-polkovnik Zakir Həsənov ölkəmizdə rəsmi səfərdə olan Özbəkistan Respublikasının Prezidenti yanında Təhlükəsizlik Şurasının katibi Viktor Mahmudov və müdafiə naziri general-leytenant Şuhrat Xalmuxamedovun rəhbərlik etdiyi nümayəndə heyəti ilə görüşüb.",
+          "İki ölkənin nümayəndə heyəti arasında keçirilən görüşdə general-polkovnik Z.Həsənov Azərbaycan ilə Özbəkistan arasında həyata keçirilən ikitərəfli hərbi əməkdaşlığın dostluq və qardaşlıq münasibətləri üzərində qurulduğunu vurğulayıb."
+        ]
+      },
+      {
+        "name": "Viktor Mahmudov",
+        "position": "Özbəkistan Respublikasının Prezidenti yanında Təhlükəsizlik Şurasının katibi",
+        "role_in_story": "Özbəkistan nümayəndə heyətinə rəhbərlik edən rəsmi şəxs kimi Azərbaycana rəsmi səfər edib və görüşlərdə iştirak edib",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dekabrın 10-da Azərbaycan Respublikasının müdafiə naziri general-polkovnik Zakir Həsənov ölkəmizdə rəsmi səfərdə olan Özbəkistan Respublikasının Prezidenti yanında Təhlükəsizlik Şurasının katibi Viktor Mahmudov və müdafiə naziri general-leytenant Şuhrat Xalmuxamedovun rəhbərlik etdiyi nümayəndə heyəti ilə görüşüb."
+        ]
+      },
+      {
+        "name": "Şuhrat Xalmuxamedov",
+        "position": "Özbəkistan Respublikasının müdafiə naziri, general-leytenant",
+        "role_in_story": "Özbəkistan nümayəndə heyətinin rəhbərlərindən biri kimi Azərbaycana rəsmi səfərdə olub və hərbi əməkdaşlıq mövzusunda görüşlərdə iştirak edib",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dekabrın 10-da Azərbaycan Respublikasının müdafiə naziri general-polkovnik Zakir Həsənov ölkəmizdə rəsmi səfərdə olan Özbəkistan Respublikasının Prezidenti yanında Təhlükəsizlik Şurasının katibi Viktor Mahmudov və müdafiə naziri general-leytenant Şuhrat Xalmuxamedovun rəhbərlik etdiyi nümayəndə heyəti ilə görüşüb.",
+          "Özbəkistan nümayəndə heyətinin rəhbərləri ölkələrimiz arasında hərbi sahədə əməkdaşlığın hər iki ordunun inkişafına və daha da güclənməsinə xidmət etdiyini qeyd ediblər."
+        ]
+      },
+      {
+        "name": "Heydər Əliyev",
+        "position": "Ümummilli Lider",
+        "role_in_story": "Özbəkistan nümayəndə heyəti tərəfindən Fəxri xiyabanda məzarı ziyarət olunub",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bildirilib ki, əvvəlcə qonaqlar Fəxri xiyabana gələrək Ümummilli Lider Heydər Əliyevin və görkəmli oftalmoloq-alim, akademik Zərifə xanım Əliyevanın məzarlarını ziyarət edib, əklil və gül dəstələri qoyaraq xatirələrinə dərin ehtiram nümayiş etdiriblər."
+        ]
+      },
+      {
+        "name": "Zərifə xanım Əliyeva",
+        "position": "görkəmli oftalmoloq-alim, akademik",
+        "role_in_story": "Özbəkistan nümayəndə heyəti tərəfindən Fəxri xiyabanda məzarı ziyarət olunub",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bildirilib ki, əvvəlcə qonaqlar Fəxri xiyabana gələrək Ümummilli Lider Heydər Əliyevin və görkəmli oftalmoloq-alim, akademik Zərifə xanım Əliyevanın məzarlarını ziyarət edib, əklil və gül dəstələri qoyaraq xatirələrinə dərin ehtiram nümayiş etdiriblər."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Müdafiə Nazirliyi",
+        "org_type": "dövlət hərbi qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trendxəbər verir ki, bu barədə Müdafiə Nazirliyi məlumat yayıb.",
+          "Müdafiə Nazirliyində təşkil edilən rəsmi qarşılanma mərasimi zamanı fəxri qarovul dəstəsinin önündən keçiddən sonra Azərbaycan və Özbəkistan respublikalarının Dövlət himnləri səsləndirilib, protokola uyğun olaraq “Şərəf kitabı” imzalanıb."
+        ]
+      },
+      {
+        "name": "Özbəkistan Respublikası Müdafiə Nazirliyi",
+        "org_type": "dövlət hərbi qurumu",
+        "country": "Özbəkistan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Görüşün sonunda Özbəkistan Respublikası Müdafiə Nazirliyi və Azərbaycan Respublikası Müdafiə Nazirliyi arasında 2026-cı il üçün ikitərəfli hərbi əməkdaşlıq planı imzalanıb."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikası Müdafiə Nazirliyi",
+        "org_type": "dövlət hərbi qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Görüşün sonunda Özbəkistan Respublikası Müdafiə Nazirliyi və Azərbaycan Respublikası Müdafiə Nazirliyi arasında 2026-cı il üçün ikitərəfli hərbi əməkdaşlıq planı imzalanıb."
+        ]
+      },
+      {
+        "name": "Azərbaycan Ordusunun Baş Qərargahı",
+        "org_type": "hərbi qurum",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Ölkəmizə rəsmi səfər çərçivəsində Özbəkistan nümayəndə heyəti, həmçinin Azərbaycan Ordusunun Baş Qərargahında tabelikdəki baş idarə və idarələrin əsas fəaliyyət istiqamətləri ilə tanış olub, qonaqları maraqlandıran suallar cavablandırılıb."
+        ]
+      },
+      {
+        "name": "Təhlükəsizlik Şurası",
+        "org_type": "dövlət təhlükəsizlik qurumu",
+        "country": "Özbəkistan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dekabrın 10-da Azərbaycan Respublikasının müdafiə naziri general-polkovnik Zakir Həsənov ölkəmizdə rəsmi səfərdə olan Özbəkistan Respublikasının Prezidenti yanında Təhlükəsizlik Şurasının katibi Viktor Mahmudov və müdafiə naziri general-leytenant Şuhrat Xalmuxamedovun rəhbərlik etdiyi nümayəndə heyəti ilə görüşüb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dekabrın 10-da Azərbaycan Respublikasının müdafiə naziri general-polkovnik Zakir Həsənov ölkəmizdə rəsmi səfərdə olan Özbəkistan Respublikasının Prezidenti yanında Təhlükəsizlik Şurasının katibi Viktor Mahmudov və müdafiə naziri general-leytenant Şuhrat Xalmuxamedovun rəhbərlik etdiyi nümayəndə heyəti ilə görüşüb."
+        ]
+      },
+      {
+        "name": "Özbəkistan",
+        "country": "Özbəkistan",
+        "evidence_sentences": [
+          "Dekabrın 10-da Azərbaycan Respublikasının müdafiə naziri general-polkovnik Zakir Həsənov ölkəmizdə rəsmi səfərdə olan Özbəkistan Respublikasının Prezidenti yanında Təhlükəsizlik Şurasının katibi Viktor Mahmudov və müdafiə naziri general-leytenant Şuhrat Xalmuxamedovun rəhbərlik etdiyi nümayəndə heyəti ilə görüşüb."
+        ]
+      },
+      {
+        "name": "Fəxri xiyaban",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bildirilib ki, əvvəlcə qonaqlar Fəxri xiyabana gələrək Ümummilli Lider Heydər Əliyevin və görkəmli oftalmoloq-alim, akademik Zərifə xanım Əliyevanın məzarlarını ziyarət edib, əklil və gül dəstələri qoyaraq xatirələrinə dərin ehtiram nümayiş etdiriblər."
+        ]
+      },
+      {
+        "name": "Zəfər parkı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Sonra nümayəndə heyəti Zəfər parkını ziyarət edib, Zəfər abidəsinin önünə əklil qoyub."
+        ]
+      },
+      {
+        "name": "Zəfər abidəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Sonra nümayəndə heyəti Zəfər parkını ziyarət edib, Zəfər abidəsinin önünə əklil qoyub."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "rəsmi_səfər_və_görüş",
+      "description": "Özbəkistan nümayəndə heyəti Azərbaycana rəsmi səfər edib və müdafiə naziri Zakir Həsənovla görüş keçirilib.",
+      "date": "Dekabrın 10-da",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Zakir Həsənov",
+        "Viktor Mahmudov",
+        "Şuhrat Xalmuxamedov"
+      ],
+      "participants_organizations": [
+        "Müdafiə Nazirliyi",
+        "Təhlükəsizlik Şurası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dekabrın 10-da Azərbaycan Respublikasının müdafiə naziri general-polkovnik Zakir Həsənov ölkəmizdə rəsmi səfərdə olan Özbəkistan Respublikasının Prezidenti yanında Təhlükəsizlik Şurasının katibi Viktor Mahmudov və müdafiə naziri general-leytenant Şuhrat Xalmuxamedovun rəhbərlik etdiyi nümayəndə heyəti ilə görüşüb."
+      ]
+    },
+    {
+      "event_type": "ziyarət",
+      "description": "Özbəkistan nümayəndə heyəti Fəxri xiyabanda Heydər Əliyev və Zərifə xanım Əliyevanın məzarlarını ziyarət edib.",
+      "date": null,
+      "location": "Fəxri xiyaban",
+      "participants_persons": [
+        "Viktor Mahmudov",
+        "Şuhrat Xalmuxamedov",
+        "Heydər Əliyev",
+        "Zərifə xanım Əliyeva"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bildirilib ki, əvvəlcə qonaqlar Fəxri xiyabana gələrək Ümummilli Lider Heydər Əliyevin və görkəmli oftalmoloq-alim, akademik Zərifə xanım Əliyevanın məzarlarını ziyarət edib, əklil və gül dəstələri qoyaraq xatirələrinə dərin ehtiram nümayiş etdiriblər."
+      ]
+    },
+    {
+      "event_type": "ziyarət",
+      "description": "Nümayəndə heyəti Zəfər parkını və Zəfər abidəsini ziyarət edib, abidənin önünə əklil qoyub.",
+      "date": null,
+      "location": "Zəfər parkı",
+      "participants_persons": [
+        "Viktor Mahmudov",
+        "Şuhrat Xalmuxamedov"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Sonra nümayəndə heyəti Zəfər parkını ziyarət edib, Zəfər abidəsinin önünə əklil qoyub."
+      ]
+    },
+    {
+      "event_type": "rəsmi_qarşılanma_mərasimi",
+      "description": "Müdafiə Nazirliyində rəsmi qarşılanma mərasimi keçirilib, dövlət himnləri səsləndirilib və \"Şərəf kitabı\" imzalanıb.",
+      "date": null,
+      "location": "Müdafiə Nazirliyi",
+      "participants_persons": [
+        "Zakir Həsənov",
+        "Viktor Mahmudov",
+        "Şuhrat Xalmuxamedov"
+      ],
+      "participants_organizations": [
+        "Müdafiə Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Müdafiə Nazirliyində təşkil edilən rəsmi qarşılanma mərasimi zamanı fəxri qarovul dəstəsinin önündən keçiddən sonra Azərbaycan və Özbəkistan respublikalarının Dövlət himnləri səsləndirilib, protokola uyğun olaraq “Şərəf kitabı” imzalanıb."
+      ]
+    },
+    {
+      "event_type": "müzakirə",
+      "description": "Azərbaycan və Özbəkistan nümayəndə heyətləri hərbi, hərbi-texniki, hərbi təhsil və müdafiə sahəsində əməkdaşlıq məsələlərini müzakirə ediblər.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Zakir Həsənov",
+        "Viktor Mahmudov",
+        "Şuhrat Xalmuxamedov"
+      ],
+      "participants_organizations": [
+        "Müdafiə Nazirliyi",
+        "Özbəkistan Respublikası Müdafiə Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "İki ölkənin nümayəndə heyəti arasında keçirilən görüşdə general-polkovnik Z.Həsənov Azərbaycan ilə Özbəkistan arasında həyata keçirilən ikitərəfli hərbi əməkdaşlığın dostluq və qardaşlıq münasibətləri üzərində qurulduğunu vurğulayıb.",
+        "Görüşdə Azərbaycan-Özbəkistan arasında hərbi, hərbi-texniki, hərbi təhsil sahələrində əməkdaşlıq, eləcə də müdafiə sahəsində qarşılıqlı maraq doğuran bir sıra məsələlərə dair ətraflı fikir mübadiləsi aparılıb."
+      ]
+    },
+    {
+      "event_type": "saziş_imzalanması",
+      "description": "Azərbaycan Respublikası Müdafiə Nazirliyi və Özbəkistan Respublikası Müdafiə Nazirliyi arasında 2026-cı il üçün ikitərəfli hərbi əməkdaşlıq planı imzalanıb.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Zakir Həsənov",
+        "Şuhrat Xalmuxamedov"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikası Müdafiə Nazirliyi",
+        "Özbəkistan Respublikası Müdafiə Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Görüşün sonunda Özbəkistan Respublikası Müdafiə Nazirliyi və Azərbaycan Respublikası Müdafiə Nazirliyi arasında 2026-cı il üçün ikitərəfli hərbi əməkdaşlıq planı imzalanıb."
+      ]
+    },
+    {
+      "event_type": "tanışlıq_səfəri",
+      "description": "Özbəkistan nümayəndə heyəti Azərbaycan Ordusunun Baş Qərargahında baş idarə və idarələrin əsas fəaliyyət istiqamətləri ilə tanış olub.",
+      "date": null,
+      "location": "Azərbaycan Ordusunun Baş Qərargahı",
+      "participants_persons": [
+        "Viktor Mahmudov",
+        "Şuhrat Xalmuxamedov"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Ordusunun Baş Qərargahı"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Ölkəmizə rəsmi səfər çərçivəsində Özbəkistan nümayəndə heyəti, həmçinin Azərbaycan Ordusunun Baş Qərargahında tabelikdəki baş idarə və idarələrin əsas fəaliyyət istiqamətləri ilə tanış olub, qonaqları maraqlandıran suallar cavablandırılıb."
+      ]
+    }
+  ],
+  "risks": []
+}

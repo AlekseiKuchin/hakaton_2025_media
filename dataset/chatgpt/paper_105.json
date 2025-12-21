@@ -1,0 +1,130 @@
+{
+  "article_id": 105,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208110149688-Milli-Meclisde-Azerbaycan-dili-ile-bagli-konfrans-kechirilir",
+  "title": "Milli Məclisdə Azərbaycan dili ilə bağlı konfrans keçirilir",
+  "entities": {
+    "persons": [
+      {
+        "name": "Emin Əmrullayev",
+        "position": "elm və təhsil naziri",
+        "role_in_story": "Azərbaycan dilinə həsr olunan konfransın iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, konfransda elm və təhsil naziri Emin Əmrullayev, AMEA-nın Prezidenti, akademik İsa Həbibbəyli, Azərbaycan Yazıçılar Birliyinin (AYB) sədri, Xalq yazıçısı Anar Rzayev, Audiovizual Şuranın sədri İsmət Səttarov, deputatlar və digər rəsmilər iştirak edir."
+        ]
+      },
+      {
+        "name": "İsa Həbibbəyli",
+        "position": "AMEA-nın Prezidenti, akademik",
+        "role_in_story": "Azərbaycan dilinə həsr olunan konfransın iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, konfransda elm və təhsil naziri Emin Əmrullayev, AMEA-nın Prezidenti, akademik İsa Həbibbəyli, Azərbaycan Yazıçılar Birliyinin (AYB) sədri, Xalq yazıçısı Anar Rzayev, Audiovizual Şuranın sədri İsmət Səttarov, deputatlar və digər rəsmilər iştirak edir."
+        ]
+      },
+      {
+        "name": "Anar Rzayev",
+        "position": "Azərbaycan Yazıçılar Birliyinin sədri, Xalq yazıçısı",
+        "role_in_story": "Azərbaycan dilinə həsr olunan konfransın iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, konfransda elm və təhsil naziri Emin Əmrullayev, AMEA-nın Prezidenti, akademik İsa Həbibbəyli, Azərbaycan Yazıçılar Birliyinin (AYB) sədri, Xalq yazıçısı Anar Rzayev, Audiovizual Şuranın sədri İsmət Səttarov, deputatlar və digər rəsmilər iştirak edir."
+        ]
+      },
+      {
+        "name": "İsmət Səttarov",
+        "position": "Audiovizual Şuranın sədri",
+        "role_in_story": "Azərbaycan dilinə həsr olunan konfransın iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, konfransda elm və təhsil naziri Emin Əmrullayev, AMEA-nın Prezidenti, akademik İsa Həbibbəyli, Azərbaycan Yazıçılar Birliyinin (AYB) sədri, Xalq yazıçısı Anar Rzayev, Audiovizual Şuranın sədri İsmət Səttarov, deputatlar və digər rəsmilər iştirak edir."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Milli Məclis",
+        "org_type": "parlament",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Məclisdə “Azərbaycan dilinin dövlət dili kimi inkişaf strategiyası: Mövcud vəziyyət və perspektivlər” mövzusuna həsr edilən konfrans keçirilir."
+        ]
+      },
+      {
+        "name": "AMEA",
+        "org_type": "elm müəssisəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, konfransda elm və təhsil naziri Emin Əmrullayev, AMEA-nın Prezidenti, akademik İsa Həbibbəyli, Azərbaycan Yazıçılar Birliyinin (AYB) sədri, Xalq yazıçısı Anar Rzayev, Audiovizual Şuranın sədri İsmət Səttarov, deputatlar və digər rəsmilər iştirak edir."
+        ]
+      },
+      {
+        "name": "Azərbaycan Yazıçılar Birliyi",
+        "org_type": "yaradıcılıq ittifaqı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, konfransda elm və təhsil naziri Emin Əmrullayev, AMEA-nın Prezidenti, akademik İsa Həbibbəyli, Azərbaycan Yazıçılar Birliyinin (AYB) sədri, Xalq yazıçısı Anar Rzayev, Audiovizual Şuranın sədri İsmət Səttarov, deputatlar və digər rəsmilər iştirak edir."
+        ]
+      },
+      {
+        "name": "Audiovizual Şura",
+        "org_type": "tənzimləyici qurum",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, konfransda elm və təhsil naziri Emin Əmrullayev, AMEA-nın Prezidenti, akademik İsa Həbibbəyli, Azərbaycan Yazıçılar Birliyinin (AYB) sədri, Xalq yazıçısı Anar Rzayev, Audiovizual Şuranın sədri İsmət Səttarov, deputatlar və digər rəsmilər iştirak edir."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, konfransda elm və təhsil naziri Emin Əmrullayev, AMEA-nın Prezidenti, akademik İsa Həbibbəyli, Azərbaycan Yazıçılar Birliyinin (AYB) sədri, Xalq yazıçısı Anar Rzayev, Audiovizual Şuranın sədri İsmət Səttarov, deputatlar və digər rəsmilər iştirak edir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Milli Məclis",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Milli Məclisdə “Azərbaycan dilinin dövlət dili kimi inkişaf strategiyası: Mövcud vəziyyət və perspektivlər” mövzusuna həsr edilən konfrans keçirilir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "konfrans",
+      "description": "Milli Məclisdə “Azərbaycan dilinin dövlət dili kimi inkişaf strategiyası: Mövcud vəziyyət və perspektivlər” mövzusuna həsr edilən konfrans keçirilir.",
+      "date": null,
+      "location": "Milli Məclis",
+      "participants_persons": [
+        "Emin Əmrullayev",
+        "İsa Həbibbəyli",
+        "Anar Rzayev",
+        "İsmət Səttarov"
+      ],
+      "participants_organizations": [
+        "Milli Məclis",
+        "AMEA",
+        "Azərbaycan Yazıçılar Birliyi",
+        "Audiovizual Şura"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Milli Məclisdə “Azərbaycan dilinin dövlət dili kimi inkişaf strategiyası: Mövcud vəziyyət və perspektivlər” mövzusuna həsr edilən konfrans keçirilir.",
+        "1news.azxəbər verir ki, konfransda elm və təhsil naziri Emin Əmrullayev, AMEA-nın Prezidenti, akademik İsa Həbibbəyli, Azərbaycan Yazıçılar Birliyinin (AYB) sədri, Xalq yazıçısı Anar Rzayev, Audiovizual Şuranın sədri İsmət Səttarov, deputatlar və digər rəsmilər iştirak edir."
+      ]
+    }
+  ],
+  "risks": []
+}

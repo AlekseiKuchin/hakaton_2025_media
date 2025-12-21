@@ -1,0 +1,62 @@
+{
+  "article_id": 130,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251203073911488-ADNSU-senaye-terefdashlari-ile-telebelerin-bacariqlarini-artirir-FOTO",
+  "title": "ADNSU sənaye tərəfdaşları ilə tələbələrin bacarıqlarını artırır - FOTO",
+  "entities": {
+    "persons": [
+      {
+        "name": "Günel Həsənova",
+        "position": "İctimai əlaqələr şöbəsinin müdir müavini",
+        "role_in_story": "Təlimçi, natiq",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu dəfə auditoriyada hasilat şirkətinin İctimai əlaqələr şöbəsinin müdir müavini Günel Həsənova çıxış edərək natiqlik və kommunikasiya üzrə yumşaq bacarıqların əhəmiyyəti barədə danışıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Dövlət Neft və Sənaye Universiteti (ADNSU)",
+        "org_type": "Universitet",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Dövlət Neft və Sənaye Universiteti ilə “Balakhani Operating Company LTD” arasında bu ilin əvvəli imzalanan Anlaşma Memorandumuna əsasən tərəflər tələbələrin sənayeyə yararlı bacarıqlarının inkişaf etdirilməsi məqsədilə növbəti təlimini təşkil edib."
+        ]
+      },
+      {
+        "name": "Balakhani Operating Company LTD",
+        "org_type": "Şirkət",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Dövlət Neft və Sənaye Universiteti ilə “Balakhani Operating Company LTD” arasında bu ilin əvvəli imzalanan Anlaşma Memorandumuna əsasən tərəflər tələbələrin sənayeyə yararlı bacarıqlarının inkişaf etdirilməsi məqsədilə növbəti təlimini təşkil edib."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "Təlim",
+      "description": "Tələbələrin sənayeyə yararlı bacarıqlarının inkişaf etdirilməsi məqsədilə təşkil edilən təlim və seminar.",
+      "date": null,
+      "location": "Azərbaycan Dövlət Neft və Sənaye Universiteti",
+      "participants_persons": [
+        "Günel Həsənova"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Dövlət Neft və Sənaye Universiteti (ADNSU)",
+        "Balakhani Operating Company LTD"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan Dövlət Neft və Sənaye Universiteti ilə “Balakhani Operating Company LTD” arasında bu ilin əvvəli imzalanan Anlaşma Memorandumuna əsasən tərəflər tələbələrin sənayeyə yararlı bacarıqlarının inkişaf etdirilməsi məqsədilə növbəti təlimini təşkil edib."
+      ]
+    }
+  ],
+  "risks": []
+}

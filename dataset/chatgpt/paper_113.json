@@ -1,0 +1,181 @@
+{
+  "article_id": 113,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251206111136708-Kartof-yukunde-gizledilen-kulli-miqdarda-dermanin-olkeye-getirilmesi-qarshisi-alinib",
+  "title": "Kartof yükündə gizlədilən külli miqdarda dərmanın ölkəyə gətirilməsi qarşısı alınıb",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Dövlət Gömrük Komitəsi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az xəbər verir ki, bu barədə Dövlət Gömrük Komitəsi məlumat yayıb.",
+          "Dövlət Gömrük Komitəsindən bildirilib ki, dərman vasitələrinin qanunsuz yolla gömrük sərhədindən keçirilməsi insanların həyat və sağlamlığı üçün böyük təhlükə yarada bilər və bu cür qanunsuz hərəkətlər yolverilməzdir, onların qarşısı ən ciddi şəkildə alınmaqla bu əməlləri törədən şəxslər müvafiq məsuliyyətə cəlb ediləcəklər."
+        ]
+      },
+      {
+        "name": "Dövlət Gömrük Komitəsinin Əməliyyat-İstintaq Baş İdarəsinin Hədəf Mərkəzi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dövlət Gömrük Komitəsinin Əməliyyat-İstintaq Baş İdarəsinin Hədəf Mərkəzi tərəfindən tətbiq olunan müasir risk analizləri, rəqəmsal hədəfləmə alqoritmləri və real-vaxt nəzarət sistemləri hesabına xüsusilə külli miqdarda dərman vasitələrinin qaçaqmalçılıq yolu ilə ölkə ərazisinə gətirilməsi cəhdinin qarşısı alınıb.",
+          "Bildirilib ki, Hədəf Mərkəzinin analitik platforması tərəfindən Türkiyə Respublikasından Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması, yük məlumatlarında uyğunsuzluqlar aşkar olunub və Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürülüb."
+        ]
+      },
+      {
+        "name": "Tovuz Gömrük İdarəsi",
+        "org_type": "gömrük idarəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bildirilib ki, Hədəf Mərkəzinin analitik platforması tərəfindən Türkiyə Respublikasından Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması, yük məlumatlarında uyğunsuzluqlar aşkar olunub və Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürülüb."
+        ]
+      },
+      {
+        "name": "Qırmızı Körpü gömrük postu",
+        "org_type": "gömrük postu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bildirilib ki, Hədəf Mərkəzinin analitik platforması tərəfindən Türkiyə Respublikasından Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması, yük məlumatlarında uyğunsuzluqlar aşkar olunub və Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürülüb."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az xəbər verir ki, bu barədə Dövlət Gömrük Komitəsi məlumat yayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Türkiyə Respublikası",
+        "country": "Türkiyə Respublikası",
+        "evidence_sentences": [
+          "Bildirilib ki, Hədəf Mərkəzinin analitik platforması tərəfindən Türkiyə Respublikasından Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması, yük məlumatlarında uyğunsuzluqlar aşkar olunub və Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürülüb."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dövlət Gömrük Komitəsinin Əməliyyat-İstintaq Baş İdarəsinin Hədəf Mərkəzi tərəfindən tətbiq olunan müasir risk analizləri, rəqəmsal hədəfləmə alqoritmləri və real-vaxt nəzarət sistemləri hesabına xüsusilə külli miqdarda dərman vasitələrinin qaçaqmalçılıq yolu ilə ölkə ərazisinə gətirilməsi cəhdinin qarşısı alınıb.",
+          "Bildirilib ki, Hədəf Mərkəzinin analitik platforması tərəfindən Türkiyə Respublikasından Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması, yük məlumatlarında uyğunsuzluqlar aşkar olunub və Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürülüb."
+        ]
+      },
+      {
+        "name": "Tovuz",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bildirilib ki, Hədəf Mərkəzinin analitik platforması tərəfindən Türkiyə Respublikasından Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması, yük məlumatlarında uyğunsuzluqlar aşkar olunub və Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürülüb."
+        ]
+      },
+      {
+        "name": "Qırmızı Körpü",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bildirilib ki, Hədəf Mərkəzinin analitik platforması tərəfindən Türkiyə Respublikasından Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması, yük məlumatlarında uyğunsuzluqlar aşkar olunub və Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürülüb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Dərman qaçaqmalçılığı cəhdinin aşkarlanması və nəzarətə götürülməsi",
+      "description": "Hədəf Mərkəzinin analitik platforması Türkiyədən Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşmasını və yük məlumatlarında uyğunsuzluqları aşkarlayaraq nəqliyyat vasitəsini Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürüb.",
+      "date": null,
+      "location": "Qırmızı Körpü, Tovuz, Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Gömrük Komitəsi",
+        "Dövlət Gömrük Komitəsinin Əməliyyat-İstintaq Baş İdarəsinin Hədəf Mərkəzi",
+        "Tovuz Gömrük İdarəsi",
+        "Qırmızı Körpü gömrük postu"
+      ],
+      "related_risk_types": [
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "Dövlət Gömrük Komitəsinin Əməliyyat-İstintaq Baş İdarəsinin Hədəf Mərkəzi tərəfindən tətbiq olunan müasir risk analizləri, rəqəmsal hədəfləmə alqoritmləri və real-vaxt nəzarət sistemləri hesabına xüsusilə külli miqdarda dərman vasitələrinin qaçaqmalçılıq yolu ilə ölkə ərazisinə gətirilməsi cəhdinin qarşısı alınıb.",
+        "Bildirilib ki, Hədəf Mərkəzinin analitik platforması tərəfindən Türkiyə Respublikasından Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması, yük məlumatlarında uyğunsuzluqlar aşkar olunub və Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürülüb."
+      ]
+    },
+    {
+      "event_type": "Külli miqdarda dərman vasitəsinin müsadirə olunması",
+      "description": "Koordinasiyalı tədbirlər çərçivəsində nəqliyyat vasitəsinin yeri müəyyən edilib, yük yerinə qanunsuz müdaxilə faktı aşkarlanıb, mobil qrup tərəfindən “kartof” yükünün içərisində gizlədilən karton qutular saxlanılıb və ümumilikdə 90 adda 22 min ədəd dərman preparatı aşkarlanıb.",
+      "date": null,
+      "location": "Qırmızı Körpü, Tovuz, Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Gömrük Komitəsi",
+        "Tovuz Gömrük İdarəsi",
+        "Qırmızı Körpü gömrük postu"
+      ],
+      "related_risk_types": [
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "Aparılan koordinasiyalı tədbirlər nəticəsində nəqliyyat vasitəsinin yeri müəyyənləşdirilib və ilkin baxış zamanı yük yerinə qanunsuz müdaxilə faktı aşkarlanıb.",
+        "Mobil qrup tərəfindən həyata keçirilən gömrük nəzarəti tədbirləri zamanı “kartof” yükünün içərisində gizlədilən və qaçaqmalçılar tərəfindən nəqliyyat vasitəsindən boşaldılmağa cəhd göstərilən karton qutular saxlanılıb.",
+        "Karton qutulara keçirilən baxış zamanı, ümumilikdə 90 adda 22 min ədəd dərman preparatı aşkar edilib."
+      ]
+    },
+    {
+      "event_type": "Araşdırmanın başlanması",
+      "description": "Aşkar edilmiş dərman qaçaqmalçılığı faktı ilə bağlı hüquq-mühafizə orqanları tərəfindən araşdırma aparılır.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Gömrük Komitəsi"
+      ],
+      "related_risk_types": [
+        "legal_proceedings",
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "Faktla bağlı araşdırma aparılır.",
+        "Dövlət Gömrük Komitəsindən bildirilib ki, dərman vasitələrinin qanunsuz yolla gömrük sərhədindən keçirilməsi insanların həyat və sağlamlığı üçün böyük təhlükə yarada bilər və bu cür qanunsuz hərəkətlər yolverilməzdir, onların qarşısı ən ciddi şəkildə alınmaqla bu əməlləri törədən şəxslər müvafiq məsuliyyətə cəlb ediləcəklər."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "criminal_ties",
+      "description": "Türkiyədən Azərbaycana “kartof” yükündə gizlədilmiş külli miqdarda dərman vasitələrinin qaçaqmalçılıq yolu ilə ölkə ərazisinə gətirilməsinə cəhd edilməsi və bu dərmanların nəqliyyat vasitəsindən boşaldılmasına çalışılması cinayət xarakterli fəaliyyətə işarə edir.",
+      "persons_involved": [],
+      "organizations_involved": [],
+      "events_related": [
+        "Dərman qaçaqmalçılığı cəhdinin aşkarlanması və nəzarətə götürülməsi",
+        "Külli miqdarda dərman vasitəsinin müsadirə olunması",
+        "Araşdırmanın başlanması"
+      ],
+      "evidence_sentences": [
+        "Dövlət Gömrük Komitəsinin Əməliyyat-İstintaq Baş İdarəsinin Hədəf Mərkəzi tərəfindən tətbiq olunan müasir risk analizləri, rəqəmsal hədəfləmə alqoritmləri və real-vaxt nəzarət sistemləri hesabına xüsusilə külli miqdarda dərman vasitələrinin qaçaqmalçılıq yolu ilə ölkə ərazisinə gətirilməsi cəhdinin qarşısı alınıb.",
+        "Mobil qrup tərəfindən həyata keçirilən gömrük nəzarəti tədbirləri zamanı “kartof” yükünün içərisində gizlədilən və qaçaqmalçılar tərəfindən nəqliyyat vasitəsindən boşaldılmağa cəhd göstərilən karton qutular saxlanılıb."
+      ]
+    },
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Aşkar olunmuş dərman qaçaqmalçılığı faktı üzrə araşdırmanın aparılması bu işlə bağlı hüquqi prosedurların və mümkün cinayət işinin başlanacağı riskini göstərir.",
+      "persons_involved": [],
+      "organizations_involved": [],
+      "events_related": [
+        "Araşdırmanın başlanması"
+      ],
+      "evidence_sentences": [
+        "Faktla bağlı araşdırma aparılır.",
+        "Dövlət Gömrük Komitəsindən bildirilib ki, dərman vasitələrinin qanunsuz yolla gömrük sərhədindən keçirilməsi insanların həyat və sağlamlığı üçün böyük təhlükə yarada bilər və bu cür qanunsuz hərəkətlər yolverilməzdir, onların qarşısı ən ciddi şəkildə alınmaqla bu əməlləri törədən şəxslər müvafiq məsuliyyətə cəlb ediləcəklər."
+      ]
+    }
+  ]
+}

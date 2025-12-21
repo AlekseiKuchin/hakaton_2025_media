@@ -1,0 +1,79 @@
+{
+  "article_id": 92,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251209022822565-Yash-heddine-gore-dovlet-qulluguna-xitam-verilenlere-birdefelik-haqq-odenilecek",
+  "title": "Yaş həddinə görə dövlət qulluğuna xitam verilənlərə birdəfəlik haqq ödəniləcək",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Milli Məclis",
+        "org_type": "parlament",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış “Dövlət qulluğu haqqında” qanuna təklif edilən dəyişiklikdə əksini tapıb."
+        ]
+      },
+      {
+        "name": "Milli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsi",
+        "org_type": "parlament komitəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış “Dövlət qulluğu haqqında” qanuna təklif edilən dəyişiklikdə əksini tapıb."
+        ]
+      },
+      {
+        "name": "Milli Məclisin Mədəniyyət komitəsi",
+        "org_type": "parlament komitəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış “Dövlət qulluğu haqqında” qanuna təklif edilən dəyişiklikdə əksini tapıb."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az-ınAPA-ya istinadən xəbərinə görə, bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış..."
+        ]
+      },
+      {
+        "name": "APA",
+        "org_type": "xəbər agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az-ınAPA-ya istinadən xəbərinə görə, bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış..."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "qanun layihəsinin müzakirəsi",
+      "description": "Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin birgə iclasında “Dövlət qulluğu haqqında” qanuna, Vergi Məcəlləsinə və “Sosial sığorta haqqında” qanuna təklif edilən dəyişikliklər müzakirə edilib. Dəyişikliklər yaş həddinə görə dövlət qulluğuna xitam verilənlərə birdəfəlik haqqın ödənilməsini nəzərdə tutur.",
+      "date": "5 dekabr",
+      "location": "Milli Məclis",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milli Məclis",
+        "Milli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsi",
+        "Milli Məclisin Mədəniyyət komitəsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış “Dövlət qulluğu haqqında” qanuna təklif edilən dəyişiklikdə əksini tapıb.",
+        "Vergi Məcəlləsi və “Sosial sığorta haqqında” haqqında qanuna da müvafiq dəyişikliklər təklif olunub."
+      ]
+    }
+  ],
+  "risks": []
+}

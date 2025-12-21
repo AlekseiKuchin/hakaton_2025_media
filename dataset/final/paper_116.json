@@ -1,0 +1,43 @@
+{
+  "article_id": 116,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251205013322956-Dizayn-ixtisasina-qebulla-bagli-qabiliyyet-imtahanlarinda-deyishiklik-edilib",
+  "title": "Dizayn ixtisasına qəbulla bağlı qabiliyyət imtahanlarında dəyişiklik edilib",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "DİM",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu barədə DİM məlumat yayıb.",
+          "Qabiliyyət imtahanlarına hazırlaşmaq və ətraflı məlumat almaq üçün DİM-in nəşrlərini və saytını izləmək tövsiyə olunur."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "Change in exam rules",
+      "description": "2026/2027-ci tədris ilindən etibarən Təsviri sənət istiqamətinin dizayn ixtisasına qəbul üçün qabiliyyət imtahanlarının nəticəsi balla deyil, məqbulla qiymətləndiriləcək. Məqbul almaq üçün nəticə 10 ballıq şkala üzrə 6 bal və daha yuxarı olmalıdır.",
+      "date": "2026/2027-ci tədris ilindən etibarən",
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "DİM"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "2026/2027-ci tədris ilindən etibarən Təsviri sənət istiqamətinin 14-cü komissiyasına aid dizayn ixtisasına qəbul olmaq üçün keçirilən qabiliyyət imtahanlarının nəticəsi balla deyil, məqbulla qiymətləndiriləcək.",
+        "Qabiliyyət imtahanından məqbul almaq üçün abituriyentin (subbakalavrın) imtahan nəticəsi 10 ballıq şkala üzrə 6 bal və daha yuxarı olmalıdır.",
+        "bu barədə DİM məlumat yayıb."
+      ]
+    }
+  ],
+  "risks": []
+}

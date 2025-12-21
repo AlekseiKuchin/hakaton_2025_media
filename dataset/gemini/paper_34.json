@@ -1,0 +1,121 @@
+{
+  "article_id": 34,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128423.html",
+  "title": "Azərbaycan və Özbəkistan arasında hərbi-texniki sahədə əlaqələrin möhkəmləndirilməsi müzakirə edilib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Ramil Usubov",
+        "position": "Azərbaycan Respublikası Təhlükəsizlik Şurasının katibi",
+        "role_in_story": "Görüşün iştirakçısı, Azərbaycan tərəfinin nümayəndəsi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dekabrın 10-da Azərbaycan Respublikası Təhlükəsizlik Şurasının katibi Ramil Usubov ölkəmizdə səfərdə olan Özbəkistan Respublikası Prezidenti yanında Təhlükəsizlik Şurasının katibi Viktor Mahmudovla görüşüb."
+        ]
+      },
+      {
+        "name": "Viktor Mahmudov",
+        "position": "Özbəkistan Respublikası Prezidenti yanında Təhlükəsizlik Şurasının katibi",
+        "role_in_story": "Görüşün iştirakçısı, Özbəkistan tərəfinin nümayəndəsi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dekabrın 10-da Azərbaycan Respublikası Təhlükəsizlik Şurasının katibi Ramil Usubov ölkəmizdə səfərdə olan Özbəkistan Respublikası Prezidenti yanında Təhlükəsizlik Şurasının katibi Viktor Mahmudovla görüşüb."
+        ]
+      },
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Respublikası Prezidenti",
+        "role_in_story": "Siyasi iradəsi vurğulanan dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "dövlətlərimizin başçıları Prezident İlham Əliyevin və cənab Şavkat Mirziyoyevin siyasi iradələrinə uyğun olaraq, iki qardaş ölkə arasında strateji tərəfdaşlığın... inkişaf etdiyi diqqətə çatdırılıb."
+        ]
+      },
+      {
+        "name": "Şavkat Mirziyoyev",
+        "position": "Özbəkistan Respublikası Prezidenti",
+        "role_in_story": "Siyasi iradəsi vurğulanan dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "dövlətlərimizin başçıları Prezident İlham Əliyevin və cənab Şavkat Mirziyoyevin siyasi iradələrinə uyğun olaraq, iki qardaş ölkə arasında strateji tərəfdaşlığın... inkişaf etdiyi diqqətə çatdırılıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Respublikası Təhlükəsizlik Şurası",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dekabrın 10-da Azərbaycan Respublikası Təhlükəsizlik Şurasının katibi Ramil Usubov...",
+          "Bu barədə Trend-ə Təhlükəsizlik Şurasından məlumat verilib."
+        ]
+      },
+      {
+        "name": "Özbəkistan Respublikası Prezidenti yanında Təhlükəsizlik Şurası",
+        "org_type": "Dövlət qurumu",
+        "country": "Özbəkistan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "...ölkəmizdə səfərdə olan Özbəkistan Respublikası Prezidenti yanında Təhlükəsizlik Şurasının katibi Viktor Mahmudovla görüşüb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dekabrın 10-da Azərbaycan Respublikası Təhlükəsizlik Şurasının katibi Ramil Usubov ölkəmizdə səfərdə olan..."
+        ]
+      },
+      {
+        "name": "Özbəkistan",
+        "country": "Özbəkistan",
+        "evidence_sentences": [
+          "...Özbəkistan Respublikası Prezidenti yanında Təhlükəsizlik Şurasının katibi Viktor Mahmudovla görüşüb."
+        ]
+      },
+      {
+        "name": "Cənubi Qafqaz",
+        "country": null,
+        "evidence_sentences": [
+          "...bunun da təkcə Cənubi Qafqazda deyil, bütövlükdə Mərkəzi Asiyada sabitliyin və təhlükəsizliyin qorunması istiqamətində yeni imkanlar açacağına əminlik ifadə edilib."
+        ]
+      },
+      {
+        "name": "Mərkəzi Asiya",
+        "country": null,
+        "evidence_sentences": [
+          "...bunun da təkcə Cənubi Qafqazda deyil, bütövlükdə Mərkəzi Asiyada sabitliyin və təhlükəsizliyin qorunması istiqamətində yeni imkanlar açacağına əminlik ifadə edilib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Rəsmi görüş",
+      "description": "Azərbaycan və Özbəkistan Təhlükəsizlik Şurası katiblərinin görüşü və hərbi-texniki əməkdaşlığın müzakirəsi.",
+      "date": "10 dekabr",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Ramil Usubov",
+        "Viktor Mahmudov"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikası Təhlükəsizlik Şurası",
+        "Özbəkistan Respublikası Prezidenti yanında Təhlükəsizlik Şurası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dekabrın 10-da Azərbaycan Respublikası Təhlükəsizlik Şurasının katibi Ramil Usubov ölkəmizdə səfərdə olan Özbəkistan Respublikası Prezidenti yanında Təhlükəsizlik Şurasının katibi Viktor Mahmudovla görüşüb.",
+        "Söhbət zamanı hərbi və hərbi-texniki sahədə əlaqələrın daha da möhkəmləndirilməsinin... vacibliyi... diqqətə çatdırılıb."
+      ]
+    }
+  ],
+  "risks": []
+}

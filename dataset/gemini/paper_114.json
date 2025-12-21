@@ -1,0 +1,140 @@
+{
+  "article_id": 114,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251205021248753-Hikmet-Haciyev-NATO-nun-Cenubi-Qafqazdaki-Ofisinin-rehberi-ile-gorushub",
+  "title": "Hikmət Hacıyev NATO-nun Cənubi Qafqazdakı Ofisinin rəhbəri ilə görüşüb",
+  "entities": {
+    "persons": [
+      {
+        "name": "Hikmət Hacıyev",
+        "position": "Prezidentin köməkçisi – Prezident Administrasiyasının Xarici siyasət məsələləri şöbəsinin müdiri",
+        "role_in_story": "NATO rəsmisi ilə görüşən Azərbaycan rəsmisi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezidentin köməkçisi – Prezident Administrasiyasının Xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev NATO-nun Cənubi Qafqazdakı Ofisinin rəhbəri Aleksandr Vinnikovla görüşüb."
+        ]
+      },
+      {
+        "name": "Aleksandr Vinnikov",
+        "position": "NATO-nun Cənubi Qafqazdakı Ofisinin rəhbəri",
+        "role_in_story": "Bakıya səfər edən və görüşlər keçirən NATO rəsmisi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "NATO-nun Cənubi Qafqazdakı Ofisinin rəhbəri Aleksandr Vinnikovla görüşüb.",
+          "Aleksandr Vinnikov Azərbaycan Prezidentin köməkçisi Hikmət Hacıyevlə səmərəli müzakirələr aparıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "NATO",
+        "org_type": "Beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "NATO-Azərbaycan münasibətlərinin daha da inkişaf etdirilməsi, eləcə də qarşılıqlı maraq doğuran regional təhlükəsizlik məsələləri ilə bağlı müzakirələri davam etdirmək üçün Bakıya gəlib."
+        ]
+      },
+      {
+        "name": "İsveçin Azərbaycandakı səfirliyi",
+        "org_type": "Diplomatik nümayəndəlik",
+        "country": "İsveç",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu barədə İsveçin Azərbaycandakı səfirliyi məlumat yayıb.",
+          "Səfər 2025-2026-cı illər üçün Azərbaycanda NATO-nun əlaqə mərkəzi kimi fəaliyyət göstərən Slovakiya və İsveçin Bakıdakı səfirliklərinin dəstəyi ilə təşkil olunub."
+        ]
+      },
+      {
+        "name": "Slovakiya səfirliyi",
+        "org_type": "Diplomatik nümayəndəlik",
+        "country": "Slovakiya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Səfər 2025-2026-cı illər üçün Azərbaycanda NATO-nun əlaqə mərkəzi kimi fəaliyyət göstərən Slovakiya və İsveçin Bakıdakı səfirliklərinin dəstəyi ilə təşkil olunub."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Aleksandr Vinnikov... Bakıya gəlib."
+        ]
+      },
+      {
+        "name": "Tbilisi",
+        "country": "Gürcüstan",
+        "evidence_sentences": [
+          "NATO-nun Cənubi Qafqazdakı Ofisinin (Tbilisidə) rəhbəri Aleksandr Vinnikov"
+        ]
+      },
+      {
+        "name": "Cənubi Qafqaz",
+        "country": null,
+        "evidence_sentences": [
+          "NATO-nun Cənubi Qafqazdakı Ofisinin rəhbəri Aleksandr Vinnikovla görüşüb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Rəsmi görüş",
+      "description": "Hikmət Hacıyev və Aleksandr Vinnikov arasında NATO-Azərbaycan münasibətləri və regional təhlükəsizlik məsələləri üzrə görüş keçirilib.",
+      "date": "Bu həftə",
+      "location": "Bakı",
+      "participants_persons": [
+        "Hikmət Hacıyev",
+        "Aleksandr Vinnikov"
+      ],
+      "participants_organizations": [
+        "NATO",
+        "Azərbaycan Prezident Administrasiyası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Prezidentin köməkçisi... Hikmət Hacıyev NATO-nun Cənubi Qafqazdakı Ofisinin rəhbəri Aleksandr Vinnikovla görüşüb.",
+        "Səfər zamanı Aleksandr Vinnikov Azərbaycan Prezidentin köməkçisi Hikmət Hacıyevlə səmərəli müzakirələr aparıb."
+      ]
+    },
+    {
+      "event_type": "Konfrans çıxışı",
+      "description": "Aleksandr Vinnikov NATO-nun hərbi təhsilin təkmilləşdirilməsi proqramına həsr olunmuş beynəlxalq konfransda məruzə ilə çıxış edib.",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [
+        "Aleksandr Vinnikov"
+      ],
+      "participants_organizations": [
+        "NATO"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Aleksandr Vinnikov NATO-nun hərbi təhsilin təkmilləşdirilməsi proqramına və onun müdafiə və təhlükəsizlik islahatlarına töhfəsinə həsr olunmuş beynəlxalq konfransda NATO-Azərbaycan tərəfdaşlığı haqqında əsas məruzə ilə çıxış edib."
+      ]
+    },
+    {
+      "event_type": "Diplomatik görüşlər",
+      "description": "Nümayəndə heyəti yerli analitik mərkəzlər, NATO səfirləri və Ukraynanın səfiri ilə görüşlər keçirib.",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [
+        "Aleksandr Vinnikov",
+        "Ukraynanın Azərbaycandakı səfiri"
+      ],
+      "participants_organizations": [
+        "NATO",
+        "Ukrayna səfirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Nümayəndə heyəti həmçinin yerli analitik mərkəzlər, NATO səfirləri və Ukraynanın Azərbaycandakı səfiri ilə faydalı görüşlər keçirib."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,103 @@
+{
+  "article_id": 11,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/bet-reqemsal-emek-platformalari-ile-bagli-yeni-beynelxalq-konvensiya-hazirlanir",
+  "title": "BƏT: Rəqəmsal əmək platformaları ilə bağlı yeni beynəlxalq konvensiya hazırlanır",
+  "entities": {
+    "persons": [
+      {
+        "name": "Yaşar Həmzəyev",
+        "position": "Beynəlxalq Əmək Təşkilatının (BƏT) Azərbaycan üzrə nümayəndəsi",
+        "role_in_story": "Rəqəmsal əmək platformaları ilə bağlı yeni beynəlxalq konvensiyanın hazırlanması və qəbul planları barədə məlumat verib",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu Beynəlxalq Əmək Təşkilatının (BƏT) Azərbaycan üzrə nümayəndəsi Yaşar Həmzəyev Bakıda keçirilən \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib.",
+          "Onun sözlərinə görə, rəqəmsal platformalarda geniş tətbiq edilən alqoritmlər beynəlxalq əmək normalarında ayrıca tənzimlənmir: \"Bunun nəticəsində, yeni beynəlxalq əmək normasına ehtiyac yaranıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Beynəlxalq Əmək Təşkilatı (BƏT)",
+        "org_type": "beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu Beynəlxalq Əmək Təşkilatının (BƏT) Azərbaycan üzrə nümayəndəsi Yaşar Həmzəyev Bakıda keçirilən \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib.",
+          "Y. Həmzəyev qeyd edib ki, beynəlxalq əmək hüququnda rəqəmsal əmək platformalarında çalışan işçilərlə bağlı ciddi normativ boşluqlar mövcuddur: \"BƏT-in tədqiqatlarına əsasən, bu sahədə çalışanların böyük əksəriyyəti özünüməşğul və ya qeyri-formal məşğulluq statusunda fəaliyyət göstərir və hazırda platforma iqtisadiyyatı ilə bağlı vahid beynəlxalq tərif və kompleks tənzimləyici aktlar mövcud deyil\"."
+        ]
+      },
+      {
+        "name": "Beynəlxalq Əmək Konfransı",
+        "org_type": "beynəlxalq konfrans",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Onun sözlərinə görə, rəqəmsal platformalarda geniş tətbiq edilən alqoritmlər beynəlxalq əmək normalarında ayrıca tənzimlənmir: \"Bunun nəticəsində, yeni beynəlxalq əmək normasına ehtiyac yaranıb.",
+          "Gələn ilin iyun ayında Cenevrədə (İsveçrə) keçiriləcək Beynəlxalq Əmək Konfransında yeni beynəlxalq əmək konvensiyasının qəbul edilməsi planlaşdırılır\"."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "xəbər verir ki, bunu Beynəlxalq Əmək Təşkilatının (BƏT) Azərbaycan üzrə nümayəndəsi Yaşar Həmzəyev Bakıda keçirilən \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib."
+        ]
+      },
+      {
+        "name": "Cenevrə",
+        "country": "İsveçrə",
+        "evidence_sentences": [
+          "Gələn ilin iyun ayında Cenevrədə (İsveçrə) keçiriləcək Beynəlxalq Əmək Konfransında yeni beynəlxalq əmək konvensiyasının qəbul edilməsi planlaşdırılır\"."
+        ]
+      },
+      {
+        "name": "İsveçrə",
+        "country": "İsveçrə",
+        "evidence_sentences": [
+          "Gələn ilin iyun ayında Cenevrədə (İsveçrə) keçiriləcək Beynəlxalq Əmək Konfransında yeni beynəlxalq əmək konvensiyasının qəbul edilməsi planlaşdırılır\"."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "beynəlxalq konvensiya hazırlığı",
+      "description": "Rəqəmsal əmək platformaları ilə bağlı yeni beynəlxalq əmək konvensiyası hazırlanır və bu, beynəlxalq əmək hüququnda mövcud normativ boşluqları aradan qaldırmağa yönəlib.",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [
+        "Yaşar Həmzəyev"
+      ],
+      "participants_organizations": [
+        "Beynəlxalq Əmək Təşkilatı (BƏT)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Rəqəmsal əmək platformaları ilə bağlı yeni beynəlxalq konvensiya hazırlanır.",
+        "Y. Həmzəyev qeyd edib ki, beynəlxalq əmək hüququnda rəqəmsal əmək platformalarında çalışan işçilərlə bağlı ciddi normativ boşluqlar mövcuddur: \"BƏT-in tədqiqatlarına əsasən, bu sahədə çalışanların böyük əksəriyyəti özünüməşğul və ya qeyri-formal məşğulluq statusunda fəaliyyət göstərir və hazırda platforma iqtisadiyyatı ilə bağlı vahid beynəlxalq tərif və kompleks tənzimləyici aktlar mövcud deyil\"."
+      ]
+    },
+    {
+      "event_type": "beynəlxalq konvensiyanın qəbulu planı",
+      "description": "Gələn ilin iyun ayında Cenevrədə keçiriləcək Beynəlxalq Əmək Konfransında rəqəmsal əmək platformaları ilə bağlı yeni beynəlxalq əmək konvensiyasının qəbul edilməsi planlaşdırılır.",
+      "date": "gələn ilin iyun ayı",
+      "location": "Cenevrə, İsveçrə",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Beynəlxalq Əmək Təşkilatı (BƏT)",
+        "Beynəlxalq Əmək Konfransı"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Onun sözlərinə görə, rəqəmsal platformalarda geniş tətbiq edilən alqoritmlər beynəlxalq əmək normalarında ayrıca tənzimlənmir: \"Bunun nəticəsində, yeni beynəlxalq əmək normasına ehtiyac yaranıb.",
+        "Gələn ilin iyun ayında Cenevrədə (İsveçrə) keçiriləcək Beynəlxalq Əmək Konfransında yeni beynəlxalq əmək konvensiyasının qəbul edilməsi planlaşdırılır\"."
+      ]
+    }
+  ],
+  "risks": []
+}

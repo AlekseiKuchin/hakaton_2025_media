@@ -1,0 +1,222 @@
+{
+  "article_id": 90,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251209025501737-XIN-AI-ile-Ermenistan-arasinda-imzalanan-sened-sulh-gundeliyine-ziddir",
+  "title": "XİN: Aİ ilə Ermənistan arasında imzalanan sənəd sülh gündəliyinə ziddir",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Azərbaycan Xarici İşlər Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu barədə Azərbaycan Xarici İşlər Nazirliyinin Avropa İttifaqı və Ermənistan arasında imzalanmış “Avropa İttifaqı-Ermənistan Tərəfdaşlığı üçün Strateji Gündəlik” sənədinə dair şərhində qeyd olunub."
+        ]
+      },
+      {
+        "name": "Avropa İttifaqı (Aİ)",
+        "org_type": "beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "2 dekabr 2025-ci il tarixində Brüssel şəhərində keçirilmiş Avropa İttifaqı (Aİ) və Ermənistan arasında Tərəfdaşlıq Şurasının VI iclasının nəticəsində imzalanmış “Avropa İttifaqı-Ermənistan Tərəfdaşlığı üçün Strateji Gündəlik” adlı sənəddə..."
+        ]
+      },
+      {
+        "name": "Ermənistan",
+        "org_type": "dövlət",
+        "country": "Ermənistan",
+        "risk_types": [
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Avropa İttifaqı (Aİ) və Ermənistan arasında Tərəfdaşlıq Şurasının VI iclasının nəticəsində imzalanmış...",
+          "Ermənistan tərəfindən Azərbaycana qarşı irəli sürülmüş məlum iddiaları nəzərdə tutur."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "org_type": "dövlət",
+        "country": "Azərbaycan",
+        "risk_types": [
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Azərbaycanla Ermənistan arasında sülh gündəliyinə zidd olan bir sıra məsələlərin prioritetləşdirilməsi ciddi narahatlıq doğurur.",
+          "belə bir yanaşma Azərbaycanın da Ermənistan əleyhinə öz legitim məhkəmə iddialarının mövcudluğunu nəzərə almır."
+        ]
+      },
+      {
+        "name": "ABŞ",
+        "org_type": "dövlət",
+        "country": "ABŞ",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan, ABŞ və Ermənistan liderlərinin iştirakı ilə Vaşinqtonda paraflanmış sülh sazişində bu iddiaların aradan qaldırılmasına dair müddəa nəzərə alındıqda..."
+        ]
+      },
+      {
+        "name": "Tərəfdaşlıq Şurası",
+        "org_type": "birləşmiş orqan",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "2 dekabr 2025-ci il tarixində Brüssel şəhərində keçirilmiş Avropa İttifaqı (Aİ) və Ermənistan arasında Tərəfdaşlıq Şurasının VI iclasının nəticəsində imzalanmış..."
+        ]
+      },
+      {
+        "name": "Beynəlxalq Ədalət Məhkəməsi",
+        "org_type": "beynəlxalq məhkəmə",
+        "country": null,
+        "risk_types": [
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Həmçinin sənədin regionda normallaşma proseslərinə Aİ-nin mümkün töhfələri bölməsində Beynəlxalq Ədalət Məhkəməsinin bütün müvafiq qərarlarının tam, dərhal və effektiv həyata keçirilməsinin dəstəklənməsi..."
+        ]
+      },
+      {
+        "name": "Aİ-nin Ermənistandakı Müşahidə Missiyası (EUMA)",
+        "org_type": "müşahidə missiyası",
+        "country": "Ermənistan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycana qarşı təbliğat vasitəsi kimi istifadə olunan Aİ-nin Ermənistandakı Müşahidə Missiyasının (EUMA) fəaliyyətinə xitam vermək əvəzinə, EUMA-nın mövcudluğunun qorunmasının və missiyanın tam operativliyinin təmin olunmasının prioritetləşdirilməsi digər narahatlıq mənbəyidir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Brüssel",
+        "country": null,
+        "evidence_sentences": [
+          "2 dekabr 2025-ci il tarixində Brüssel şəhərində keçirilmiş Avropa İttifaqı (Aİ) və Ermənistan arasında Tərəfdaşlıq Şurasının VI iclasının nəticəsində..."
+        ]
+      },
+      {
+        "name": "Vaşinqton",
+        "country": "ABŞ",
+        "evidence_sentences": [
+          "Azərbaycan, ABŞ və Ermənistan liderlərinin iştirakı ilə Vaşinqtonda paraflanmış sülh sazişində...",
+          "8 avqust Vaşinqton sammiti zamanı normallaşma prosesi çərçivəsində..."
+        ]
+      },
+      {
+        "name": "Qarabağ",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanın hərbi əməliyyatlarından sonra köçkün düşmüş Qarabağ erməniləri ifadəsinin işlədilməsi..."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "sənədin_imzalanması",
+      "description": "2 dekabr 2025-ci ildə Brüsseldə Aİ və Ermənistan arasında Tərəfdaşlıq Şurasının VI iclasının nəticəsi olaraq “Avropa İttifaqı-Ermənistan Tərəfdaşlığı üçün Strateji Gündəlik” adlı sənəd imzalanıb.",
+      "date": "2 dekabr 2025",
+      "location": "Brüssel",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Avropa İttifaqı (Aİ)",
+        "Ermənistan"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "2 dekabr 2025-ci il tarixində Brüssel şəhərində keçirilmiş Avropa İttifaqı (Aİ) və Ermənistan arasında Tərəfdaşlıq Şurasının VI iclasının nəticəsində imzalanmış “Avropa İttifaqı-Ermənistan Tərəfdaşlığı üçün Strateji Gündəlik” adlı sənəddə..."
+      ]
+    },
+    {
+      "event_type": "bəyannamə",
+      "description": "Azərbaycan Xarici İşlər Nazirliyi Aİ–Ermənistan “Strateji Gündəlik” sənədinə dair şərh yayıb, sənəddəki müddəaların sülh gündəliyinə zidd olduğunu və reallıqları təhrif etdiyini bildirib.",
+      "date": null,
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Xarici İşlər Nazirliyi"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Bu barədə Azərbaycan Xarici İşlər Nazirliyinin Avropa İttifaqı və Ermənistan arasında imzalanmış “Avropa İttifaqı-Ermənistan Tərəfdaşlığı üçün Strateji Gündəlik” sənədinə dair şərhində qeyd olunub.",
+        "Azərbaycanın da Ermənistan əleyhinə öz legitim məhkəmə iddialarının mövcudluğunu nəzərə almır."
+      ]
+    },
+    {
+      "event_type": "sülh_sazişinin_paraflanması",
+      "description": "Vaşinqtonda Azərbaycan, ABŞ və Ermənistan liderlərinin iştirakı ilə sülh sazişi paraflanıb və sənəddə qarşılıqlı iddiaların aradan qaldırılması nəzərdə tutulub.",
+      "date": "8 avqust",
+      "location": "Vaşinqton",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan",
+        "ABŞ",
+        "Ermənistan"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Azərbaycan, ABŞ və Ermənistan liderlərinin iştirakı ilə Vaşinqtonda paraflanmış sülh sazişində bu iddiaların aradan qaldırılmasına dair müddəa nəzərə alındıqda..."
+      ]
+    },
+    {
+      "event_type": "sammit_və_saziş",
+      "description": "8 avqust Vaşinqton sammiti zamanı “Beynəlxalq Sülh və Rifah naminə Tramp Marşrutu” (TRIPP) layihəsi üzrə saziş imzalanıb.",
+      "date": "8 avqust",
+      "location": "Vaşinqton",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Ermənistan",
+        "ABŞ"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "8 avqust Vaşinqton sammiti zamanı normallaşma prosesi çərçivəsində əldə edilmiş və mühüm əhəmiyyət kəsb edən “Beynəlxalq Sülh və Rifah naminə Tramp Marşrutu” (TRIPP) layihəsinə bir dəfə belə istinad edilməməsi ciddi narahatlıq doğurur.",
+        "Ermənistanın Vaşinqtonda Baş nazirləri tərəfindən imzalanmış TRIPP sazişi çərçivəsində öhdəlikləri icra etmək niyyətinin ciddiliyi..."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Aİ və Ermənistan arasında imzalanan sənəddə Beynəlxalq Ədalət Məhkəməsinin qərarlarının icrasının dəstəklənməsi, Azərbaycan tərəfindən Ermənistanın iddialarının birtərəfli təşviqi kimi qiymətləndirilir. Bu yanaşma Azərbaycanın legitim məhkəmə iddialarını nəzərə almır və Vaşinqtonda paraflanmış sülh sazişindəki iddiaların aradan qaldırılması müddəasına ziddir.",
+      "persons_involved": [],
+      "organizations_involved": [
+        "Beynəlxalq Ədalət Məhkəməsi",
+        "Avropa İttifaqı",
+        "Ermənistan",
+        "Azərbaycan"
+      ],
+      "events_related": [
+        "Avropa İttifaqı-Ermənistan Tərəfdaşlığı üçün Strateji Gündəlik sənədinin imzalanması",
+        "Vaşinqtonda sülh sazişinin paraflanması"
+      ],
+      "evidence_sentences": [
+        "Beynəlxalq Ədalət Məhkəməsinin bütün müvafiq qərarlarının tam, dərhal və effektiv həyata keçirilməsinin dəstəklənməsi birmənalı olaraq, Ermənistan tərəfindən Azərbaycana qarşı irəli sürülmüş məlum iddiaları nəzərdə tutur.",
+        "Belə bir yanaşma Azərbaycanın da Ermənistan əleyhinə öz legitim məhkəmə iddialarının mövcudluğunu nəzərə almır.",
+        "Azərbaycan, ABŞ və Ermənistan liderlərinin iştirakı ilə Vaşinqtonda paraflanmış sülh sazişində bu iddiaların aradan qaldırılmasına dair müddəa nəzərə alındıqda, Aİ–Ermənistan sənədində həmin məsələyə toxunulması sülh prosesi ilə birbaşa ziddiyyət təşkil edir"
+      ]
+    },
+    {
+      "risk_type": "criminal_ties",
+      "description": "Sənəddə insanlıq əleyhinə cinayətlər və hərbi cinayətlərdə ittiham olunan və məhkum edilmiş şəxslərin 'əsir' statusunda qeyd edilməsi və azadlığa buraxılmasının prioritetləşdirilməsi.",
+      "persons_involved": [],
+      "organizations_involved": [
+        "Avropa İttifaqı",
+        "Ermənistan"
+      ],
+      "events_related": [
+        "Avropa İttifaqı-Ermənistan Tərəfdaşlığı üçün Strateji Gündəlik sənədinin imzalanması"
+      ],
+      "evidence_sentences": [
+        "İnsanlıq əleyhinə cinayətlər və hərbi cinayətlərdə ittiham olunan və məhkum edilmiş erməni əsilli şəxslərin “əsir” statusunda qeyd edilməsi və onların azadlığa buraxılmasının ayrıca prioritet kimi müəyyən edilməsi reallıqların ciddi şəkildə təhrif edilməsidir."
+      ]
+    }
+  ]
+}

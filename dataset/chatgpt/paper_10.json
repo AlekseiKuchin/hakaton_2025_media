@@ -1,0 +1,71 @@
+{
+  "article_id": 10,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/coincasa-2025-ci-il-blooming-new-year-yeni-il-kolleksiyasini-teqdim-edir",
+  "title": "COINCASA 2025-ci il \"Blooming New Year\" Yeni il kolleksiyasını təqdim edir",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Coincasa",
+        "org_type": "brend / butik şəbəkəsi",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "\"Coincasa\"nın Blooming New Year kolleksiyası Yeni il sehrini zamandan asılı olmayan ahənglə təqdim edir: burada bizə tanış bayram ənənələri ilə sanki soyuq havadan yeni daxil olmuş qış çiçəkləri bir araya gəlir.",
+          "\"Coincasa\"nın 2025-ci il Yeni il kolleksiyası evin ab-havasını dəyişdirə bilən sadə əşyaların gücündən bəhs edir.",
+          "Yeni il ab-havasına brendin Bakıda yerləşən butiklərində \"Coincasa\" ilə birlikdə qərq olun.",
+          "\"Coincasa\" Nizami küç.,159 +994 12 498 00 21/ +99 450 225 02 21"
+        ]
+      },
+      {
+        "name": "Italdizain",
+        "org_type": "şirkət",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "\"Coincasa\"nın Azərbaycandakı rəsmi distribütoru \"Italdizain\" şirkətidir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Yeni il ab-havasına brendin Bakıda yerləşən butiklərində \"Coincasa\" ilə birlikdə qərq olun."
+        ]
+      },
+      {
+        "name": "Nizami küç.,159",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "\"Coincasa\" Nizami küç.,159 +994 12 498 00 21/ +99 450 225 02 21"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "məhsul_kolleksiyası_təqdimatı",
+      "description": "\"Coincasa\" brendi 2025-ci il üçün \"Blooming New Year\" adlı Yeni il kolleksiyasını təqdim edir və bu kolleksiya Bakıda yerləşən butiklərdə müştərilərə təklif olunur.",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Coincasa",
+        "Italdizain"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "\"Coincasa\"nın Blooming New Year kolleksiyası Yeni il sehrini zamandan asılı olmayan ahənglə təqdim edir: burada bizə tanış bayram ənənələri ilə sanki soyuq havadan yeni daxil olmuş qış çiçəkləri bir araya gəlir.",
+        "\"Coincasa\"nın 2025-ci il Yeni il kolleksiyası evin ab-havasını dəyişdirə bilən sadə əşyaların gücündən bəhs edir.",
+        "Yeni il ab-havasına brendin Bakıda yerləşən butiklərində \"Coincasa\" ilə birlikdə qərq olun.",
+        "\"Coincasa\"nın Azərbaycandakı rəsmi distribütoru \"Italdizain\" şirkətidir."
+      ]
+    }
+  ],
+  "risks": []
+}

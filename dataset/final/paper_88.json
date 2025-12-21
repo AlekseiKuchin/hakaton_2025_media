@@ -1,0 +1,61 @@
+{
+  "article_id": 88,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251210110036669-FHN-yagintili-hava-ile-elaqedar-muraciet-edib",
+  "title": "FHN yağıntılı hava ilə əlaqədar müraciət edib",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Fövqəladə Hallar Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Fövqəladə Hallar Nazirliyi yağıntılı hava şəraiti ilə əlaqədar əhaliyə müraciət edib.",
+          "Qeyd olunanlarla bağlı Fövqəladə Hallar Nazirliyi əhaliyə müraciət edərək, müvafiq təhlükəsizlik qaydalarına riayət etməyə çağırır."
+        ]
+      },
+      {
+        "name": "Milli Hidrometeorologiya Xidməti",
+        "org_type": "dövlət xidməti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Milli Hidrometeorologiya Xidmətinin məlumatına görə, hazırda ölkə ərazisində müşahidə olunan yağıntılı hava şəraitinin dekabrın 11-i gündüzədək davam edəcəyi, yağışın ayrı-ayrı yerlərdə leysan xarakterli intensiv olacağı, bəzi yerlərdə subasmanın, çaylarda qısamüddətli sel və daşqının baş verəcəyi proqnozlaşdırılır."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "ölkə ərazisi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "hazırda ölkə ərazisində müşahidə olunan yağıntılı hava şəraitinin dekabrın 11-i gündüzədək davam edəcəyi"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "təhlükəsizlik xəbərdarlığı",
+      "description": "Fövqəladə Hallar Nazirliyi yağıntılı hava şəraiti və gözlənilən subasma, sel və daşqınlarla bağlı əhaliyə təhlükəsizlik qaydalarına riayət etməklə əlaqədar müraciət edib",
+      "date": "dekabrın 11-i",
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Fövqəladə Hallar Nazirliyi",
+        "Milli Hidrometeorologiya Xidməti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Fövqəladə Hallar Nazirliyi yağıntılı hava şəraiti ilə əlaqədar əhaliyə müraciət edib.",
+        "Milli Hidrometeorologiya Xidmətinin məlumatına görə, hazırda ölkə ərazisində müşahidə olunan yağıntılı hava şəraitinin dekabrın 11-i gündüzədək davam edəcəyi, yağışın ayrı-ayrı yerlərdə leysan xarakterli intensiv olacağı, bəzi yerlərdə subasmanın, çaylarda qısamüddətli sel və daşqının baş verəcəyi proqnozlaşdırılır.",
+        "FHN təhlükə zamanı 112-yə zəng etməyi tövsiyə edib."
+      ]
+    }
+  ],
+  "risks": []
+}

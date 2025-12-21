@@ -1,0 +1,86 @@
+{
+  "article_id": 133,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251203011118620-Nazir-muellimle-bagli-paylashima-sherh-yazdi-sehvini-duzeltdi-FOTO",
+  "title": "Nazir müəllimlə bağlı paylaşıma şərh yazdı, səhvini düzəltdi - FOTO",
+  "entities": {
+    "persons": [
+      {
+        "name": "Emin Əmrullayev",
+        "position": "Elm və təhsil naziri",
+        "role_in_story": "Sosial şəbəkədə müəllimlə bağlı paylaşıma rəy yazan, istifadəçilərin iradlarına cavab verən və səhvini düzəldən nazir",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Elm və təhsil naziri Emin Əmrullayevin sosial şəbəkə paylaşımlarına aktiv şəkildə rəy yazması diqqət çəkib.",
+          "Nazir isə bunun müəllimin şəxsi seçimi olduğunu, Xankəndidə artıq 400-ə yaxın müəllimin evlə təmin edildiyini qeyd edərək, istifadəçinin necə belə nəticəyə gəldiyini soruşub.",
+          "Durğu işarəsi ilə bağlı irada da Əmrullayev təşəkkür edib və səhvini düzəldib."
+        ]
+      },
+      {
+        "name": "Arzu Şükürova",
+        "position": "Qarabağ Universitetinin müəllimi",
+        "role_in_story": "Xankəndiyə gedib-gəlməsi ilə bağlı sosial şəbəkədə haqqında paylaşım edilən müəllim",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Azərbaycan universitetləri” səhifəsində Qarabağ Universitetinin müəllimi Arzu Şükürovanın Xankəndiyə gedib-gəlməsi ilə bağlı paylaşıma o, müəllimlərə təşəkkür edərək belə yazıb"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Qarabağ Universiteti",
+        "org_type": "Universitet",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Azərbaycan universitetləri” səhifəsində Qarabağ Universitetinin müəllimi Arzu Şükürovanın Xankəndiyə gedib-gəlməsi ilə bağlı paylaşıma o, müəllimlərə təşəkkür edərək belə yazıb"
+        ]
+      },
+      {
+        "name": "Azərbaycan universitetləri",
+        "org_type": "Sosial şəbəkə səhifəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Azərbaycan universitetləri” səhifəsində Qarabağ Universitetinin müəllimi Arzu Şükürovanın Xankəndiyə gedib-gəlməsi ilə bağlı paylaşıma o, müəllimlərə təşəkkür edərək belə yazıb"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Xankəndi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Qarabağ Universitetinin müəllimi Arzu Şükürovanın Xankəndiyə gedib-gəlməsi ilə bağlı paylaşıma o, müəllimlərə təşəkkür edərək belə yazıb",
+          "Nazir isə bunun müəllimin şəxsi seçimi olduğunu, Xankəndidə artıq 400-ə yaxın müəllimin evlə təmin edildiyini qeyd edərək, istifadəçinin necə belə nəticəyə gəldiyini soruşub."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Sosial şəbəkə müzakirəsi",
+      "description": "Elm və təhsil naziri Emin Əmrullayev “Azərbaycan universitetləri” səhifəsində Qarabağ Universitetinin müəllimi Arzu Şükürovanın Xankəndiyə gedib-gəlməsi ilə bağlı paylaşıma rəy yazıb, müəllimlərə təşəkkür edib, yolun təhlükəli olması barədə irada cavab verərək Xankəndidə 400-ə yaxın müəllimin evlə təmin edildiyini bildirib və durğu işarəsi səhvini düzəldib.",
+      "date": null,
+      "location": "Sosial şəbəkə",
+      "participants_persons": [
+        "Emin Əmrullayev",
+        "Arzu Şükürova"
+      ],
+      "participants_organizations": [
+        "Qarabağ Universiteti",
+        "Azərbaycan universitetləri"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Elm və təhsil naziri Emin Əmrullayevin sosial şəbəkə paylaşımlarına aktiv şəkildə rəy yazması diqqət çəkib.",
+        "“Azərbaycan universitetləri” səhifəsində Qarabağ Universitetinin müəllimi Arzu Şükürovanın Xankəndiyə gedib-gəlməsi ilə bağlı paylaşıma o, müəllimlərə təşəkkür edərək belə yazıb",
+        "Nazir isə bunun müəllimin şəxsi seçimi olduğunu, Xankəndidə artıq 400-ə yaxın müəllimin evlə təmin edildiyini qeyd edərək, istifadəçinin necə belə nəticəyə gəldiyini soruşub.",
+        "Durğu işarəsi ilə bağlı irada da Əmrullayev təşəkkür edib və səhvini düzəldib."
+      ]
+    }
+  ],
+  "risks": []
+}

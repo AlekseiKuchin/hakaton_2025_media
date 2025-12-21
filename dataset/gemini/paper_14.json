@@ -1,0 +1,97 @@
+{
+  "article_id": 14,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/keyfiyyet-informasiya-sistemi-haqqinda-esasname-tesdiq-edilib",
+  "title": "Azərbaycanda \"Keyfiyyət informasiya sistemi haqqında Əsasnamə\" təsdiqlənib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Əli Əsədov",
+        "position": "Baş nazir",
+        "role_in_story": "Qərarı imzalayan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bununla bağlı Baş nazir Əli Əsədov yeni qərar imzalayıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Nazirlər Kabineti",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Nazirlər Kabineti \"Keyfiyyət informasiya sistemi haqqında Əsasnamə\"ni təsdiq edib."
+        ]
+      },
+      {
+        "name": "Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qərara əsasən, Prezident yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi keyfiyyət informasiya sisteminin formalaşdırılması və aparılması... üçün zəruri tədbirlər görməli"
+        ]
+      },
+      {
+        "name": "Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (RİNN)",
+        "org_type": "Nazirlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (RİNN) ilə birlikdə Keyfiyyət informasiya sistemində formalaşan açıq məlumatların \"Açıq məlumatlar\" portalında yerləşdirilməsini təmin etməli"
+        ]
+      },
+      {
+        "name": "Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti",
+        "org_type": "Dövlət xidməti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti isə RİİN ilə birlikdə... tədbirlərin həyata keçirilməsini təmin etməlidir."
+        ]
+      },
+      {
+        "name": "Azərbaycan Akkreditasiya Mərkəzi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Sistemin sahibi Dövlət Agentliyinin tabeliyində olan Azərbaycan Akkreditasiya Mərkəzidir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanda \"Keyfiyyət informasiya sistemi haqqında Əsasnamə\" təsdiqlənib"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Regulatory Approval",
+      "description": "Nazirlər Kabineti \"Keyfiyyət informasiya sistemi haqqında Əsasnamə\"ni təsdiq edib və Baş nazir Əli Əsədov bununla bağlı qərar imzalayıb.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Əli Əsədov"
+      ],
+      "participants_organizations": [
+        "Nazirlər Kabineti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Nazirlər Kabineti \"Keyfiyyət informasiya sistemi haqqında Əsasnamə\"ni təsdiq edib.",
+        "bununla bağlı Baş nazir Əli Əsədov yeni qərar imzalayıb."
+      ]
+    }
+  ],
+  "risks": []
+}

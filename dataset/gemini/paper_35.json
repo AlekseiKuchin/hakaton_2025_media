@@ -1,0 +1,88 @@
+{
+  "article_id": 35,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128434.html",
+  "title": "Rəqəmsal iqtisadiyyatın inkişafına dair 2026–2029-cu illər üçün Strategiya təsdiq edilib - SƏRƏNCAM",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Prezident",
+        "role_in_story": "Rəqəmsal iqtisadiyyatın inkişafına dair Strategiyanın təsdiq edilməsi barədə Sərəncam imzalayıb",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trend xəbər verir ki, bununla bağlı Prezident İlham Əliyev Sərəncam imzalayıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Respublikasının Nazirlər Kabineti",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Sərəncama əsasən, Azərbaycan Respublikasının Nazirlər Kabineti Strategiyada nəzərdə tutulmuş tədbirlərin əlaqələndirilməsini və icrasına nəzarəti həyata keçirməli..."
+        ]
+      },
+      {
+        "name": "İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bundan başqa, Strategiyada nəzərdə tutulmuş tədbirlərin icrasının monitorinqi və qiymətləndirilməsi Azərbaycan Respublikası Nazirlər Kabinetinin sifarişi əsasında İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi tərəfindən həyata keçirilməli..."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikasının Maliyyə Nazirliyi",
+        "org_type": "Nazirlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının İqtisadiyyat Nazirliyi Strategiyada nəzərdə tutulmuş tədbirlərin maliyyələşdirilməsi məqsədilə... müvafiq tədbirlər görməlidir."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikasının İqtisadiyyat Nazirliyi",
+        "org_type": "Nazirlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının İqtisadiyyat Nazirliyi Strategiyada nəzərdə tutulmuş tədbirlərin maliyyələşdirilməsi məqsədilə... müvafiq tədbirlər görməlidir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Sərəncama əsasən, Azərbaycan Respublikasının Nazirlər Kabineti Strategiyada nəzərdə tutulmuş tədbirlərin əlaqələndirilməsini və icrasına nəzarəti həyata keçirməli..."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Sərəncamın imzalanması",
+      "description": "Prezident İlham Əliyev rəqəmsal iqtisadiyyatın inkişafına dair 2026–2029-cu illər üçün Strategiyanın təsdiq edilməsi barədə Sərəncam imzalayıb.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikasının Nazirlər Kabineti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Rəqəmsal iqtisadiyyatın inkişafına dair 2026–2029-cu illər üçün Strategiya təsdiq edilib.",
+        "Trend xəbər verir ki, bununla bağlı Prezident İlham Əliyev Sərəncam imzalayıb."
+      ]
+    }
+  ],
+  "risks": []
+}

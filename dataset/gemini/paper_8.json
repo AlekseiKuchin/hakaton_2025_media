@@ -1,0 +1,179 @@
+{
+  "article_id": 8,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/socar-gurcustanda-en-cox-xarici-investisiya-celb-eden-sirket-olub",
+  "title": "SOCAR Gürcüstana ən çox xarici investisiya cəlb edən şirkət olub",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "SOCAR",
+        "org_type": "Company",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) Gürcüstandakı törəmə \"SOCAR Energy Georgia\" MMC şirkəti bu ölkədə ən çox birbaşa xarici investisiya cəlb edən 10 şirkət arasında birinci yerdə qərarlaşıb."
+        ]
+      },
+      {
+        "name": "SOCAR Energy Georgia MMC",
+        "org_type": "Company",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) Gürcüstandakı törəmə \"SOCAR Energy Georgia\" MMC şirkəti bu ölkədə ən çox birbaşa xarici investisiya cəlb edən 10 şirkət arasında birinci yerdə qərarlaşıb."
+        ]
+      },
+      {
+        "name": "Milli Statistika Xidməti (Geostat)",
+        "org_type": "Government Agency",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Gürcüstan bürosu bu ölkənin Milli Statistika Xidmətinə (\"Geostat\") istinadən xəbər verir ki..."
+        ]
+      },
+      {
+        "name": "Selfie Mobile MMC",
+        "org_type": "Company",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "ikinci yerdə \"Selfie Mobile\" MMC... yer alıb."
+        ]
+      },
+      {
+        "name": "IDEA Borjomi Georgia",
+        "org_type": "Company",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "üçüncü yerdə \"IDEA Borjomi Georgia\" və \"IDEA Borjomi Beverages Company Georgia Branch\" şirkətləri yer alıb."
+        ]
+      },
+      {
+        "name": "IDEA Borjomi Beverages Company Georgia Branch",
+        "org_type": "Company",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "üçüncü yerdə \"IDEA Borjomi Georgia\" və \"IDEA Borjomi Beverages Company Georgia Branch\" şirkətləri yer alıb."
+        ]
+      },
+      {
+        "name": "Maqtikom MMC",
+        "org_type": "Company",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Növbəti yerləri bu siyahıda \"Maqtikom\" MMC... tutublar."
+        ]
+      },
+      {
+        "name": "TAV Urban Georgia MMC",
+        "org_type": "Company",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Növbəti yerləri bu siyahıda... \"TAV Urban Georgia\" MMC... tutublar."
+        ]
+      },
+      {
+        "name": "Poti Dəniz Limanı Korporasiyası",
+        "org_type": "Company",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Növbəti yerləri bu siyahıda... Poti Dəniz Limanı Korporasiyası... tutublar."
+        ]
+      },
+      {
+        "name": "Geosteel MMC",
+        "org_type": "Company",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Növbəti yerləri bu siyahıda... \"Geosteel\" MMC tutublar."
+        ]
+      },
+      {
+        "name": "Lomisi ASC",
+        "org_type": "Company",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Onluğu \"Lomisi\" ASC... tamamlayırlar."
+        ]
+      },
+      {
+        "name": "Gürcüstan Sement MMC",
+        "org_type": "Company",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Onluğu... \"Gürcüstan Sement\" MMC... tamamlayırlar."
+        ]
+      },
+      {
+        "name": "Mina ASC",
+        "org_type": "Company",
+        "country": "Gürcüstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Onluğu... \"Mina\" ASC tamamlayırlar."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Gürcüstan",
+        "country": "Gürcüstan",
+        "evidence_sentences": [
+          "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) Gürcüstandakı törəmə \"SOCAR Energy Georgia\" MMC şirkəti bu ölkədə ən çox birbaşa xarici investisiya cəlb edən 10 şirkət arasında birinci yerdə qərarlaşıb."
+        ]
+      },
+      {
+        "name": "ABŞ",
+        "country": "ABŞ",
+        "evidence_sentences": [
+          "Məlumata görə, bu ilin üçüncü rübü üzrə Gürcüstana ən çox sərmayə yatıran ölkə ABŞ olub - 93,5 milyon dollar."
+        ]
+      },
+      {
+        "name": "İspaniya",
+        "country": "İspaniya",
+        "evidence_sentences": [
+          "İkinci yeri İspaniya (72,1 milyon dollar)... qərarlaşıb."
+        ]
+      },
+      {
+        "name": "Türkiyə",
+        "country": "Türkiyə",
+        "evidence_sentences": [
+          "üçüncü yeri isə Türkiyə (70 milyon dollar) qərarlaşıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Investment Ranking Announcement",
+      "description": "Gürcüstanın Milli Statistika Xidməti ölkəyə ən çox xarici investisiya cəlb edən şirkətlərin siyahısını açıqlayıb, SOCAR Energy Georgia birinci yerdədir.",
+      "date": "2025-ci ilin III rübü",
+      "location": "Gürcüstan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milli Statistika Xidməti (Geostat)",
+        "SOCAR Energy Georgia MMC"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan Dövlət Neft Şirkətinin (SOCAR) Gürcüstandakı törəmə \"SOCAR Energy Georgia\" MMC şirkəti bu ölkədə ən çox birbaşa xarici investisiya cəlb edən 10 şirkət arasında birinci yerdə qərarlaşıb.",
+        "Gürcüstan bürosu bu ölkənin Milli Statistika Xidmətinə (\"Geostat\") istinadən xəbər verir ki..."
+      ]
+    }
+  ],
+  "risks": []
+}

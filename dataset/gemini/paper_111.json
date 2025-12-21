@@ -1,0 +1,101 @@
+{
+  "article_id": 111,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251206115005325-Qax-sakini-silahdan-achilan-ateshden-xesaret-alib",
+  "title": "Qax sakini silahdan açılan atəşdən xəsarət alıb",
+  "entities": {
+    "persons": [
+      {
+        "name": "Rasim Məmmədov",
+        "position": "Qax rayon sakini",
+        "role_in_story": "Ehtiyatsızlıqdan xəsarət alan şəxs",
+        "risk_types": [
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "46 yaşlı Rasim Məmmədov Baydarlı kəndi ərazisində qoyun otararkən ov tüfəngi ilə ehtiyatsız davranması nəticəsində açılmış atəşdən xəsarət alıb.",
+          "Faktla bağlı ərazi üzrə polis orqanında istintaq araşdırmaları aparılır."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "DİN",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "DİN-in Mətbuat Xidmətinin regional qrupundan 1news.az-a bildirilib ki..."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Qax rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Qax rayon sakini silahdan açılmış atəşdən xəsarət alıb."
+        ]
+      },
+      {
+        "name": "Baydarlı kəndi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Rasim Məmmədov Baydarlı kəndi ərazisində qoyun otararkən ov tüfəngi ilə ehtiyatsız davranması nəticəsində açılmış atəşdən xəsarət alıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Bədbəxt hadisə",
+      "description": "Rasim Məmmədov qoyun otararkən ov tüfəngi ilə ehtiyatsız davranması nəticəsində açılmış atəşdən xəsarət alıb.",
+      "date": null,
+      "location": "Baydarlı kəndi",
+      "participants_persons": [
+        "Rasim Məmmədov"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "46 yaşlı Rasim Məmmədov Baydarlı kəndi ərazisində qoyun otararkən ov tüfəngi ilə ehtiyatsız davranması nəticəsində açılmış atəşdən xəsarət alıb."
+      ]
+    },
+    {
+      "event_type": "İstintaq",
+      "description": "Faktla bağlı ərazi üzrə polis orqanında istintaq araşdırmaları aparılır.",
+      "date": null,
+      "location": "Qax rayonu",
+      "participants_persons": [
+        "Rasim Məmmədov"
+      ],
+      "participants_organizations": [
+        "DİN"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Faktla bağlı ərazi üzrə polis orqanında istintaq araşdırmaları aparılır."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Hadisə ilə bağlı polis orqanında istintaq araşdırmaları aparılır.",
+      "persons_involved": [
+        "Rasim Məmmədov"
+      ],
+      "organizations_involved": [],
+      "events_related": [
+        "İstintaq"
+      ],
+      "evidence_sentences": [
+        "Faktla bağlı ərazi üzrə polis orqanında istintaq araşdırmaları aparılır."
+      ]
+    }
+  ]
+}

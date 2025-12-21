@@ -1,0 +1,138 @@
+{
+  "article_id": 33,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128469.html",
+  "title": "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva Türkmənistanda beynəlxalq konfransda iştirak edib (FOTO)",
+  "entities": {
+    "persons": [
+      {
+        "name": "Leyla Əliyeva",
+        "position": "Heydər Əliyev Fondunun vitse-prezidenti",
+        "role_in_story": "Konfrans iştirakçısı və çıxışçı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva konfransda iştirak edib.",
+          "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva çıxışında qeyd edib ki, qadınların liderliyi, biliyi və təcrübəsi cəmiyyətin davamlı inkişafı üçün həlledici əhəmiyyətə malikdir."
+        ]
+      },
+      {
+        "name": "Oğulcahan Atabayeva",
+        "position": "Qurbanqulu Berdiməhəmmədov adına Qayğıya ehtiyacı olan uşaqlara yardım üzrə xeyriyyə Fondunun tibb sahəsi üzrə vitse-prezidenti",
+        "role_in_story": "Konfransın açılışında çıxış edən şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Tədbirin açılışında çıxış edən Qurbanqulu Berdiməhəmmədov adına Qayğıya ehtiyacı olan uşaqlara yardım üzrə xeyriyyə Fondunun tibb sahəsi üzrə vitse-prezidenti Oğulcahan Atabayeva konfransın fəal və konstruktiv dialoq şəraitində keçəcəyinə əminliyini ifadə edib."
+        ]
+      },
+      {
+        "name": "Tatyana Valovaya",
+        "position": "BMT-nin Cenevrə ofisinin baş direktoru",
+        "role_in_story": "Konfrans iştirakçısı və çıxışçı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "BMT-nin Cenevrə ofisinin baş direktoru Tatyana Valovaya bu il üç mühüm tarixin... qeyd edildiyini bildirib."
+        ]
+      },
+      {
+        "name": "Saida Mirziyoyeva",
+        "position": "Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri",
+        "role_in_story": "Konfrans iştirakçısı və çıxışçı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva ölkələrində qadın hüquqlarının müdafiə edildiyini diqqətə çatdıraraq deyib ki, qızlar və qadınlar üçün pulsuz magistr proqramları, dünyanın aparıcı universitetlərində təhsil almaq üçün təqaüdlər təsis olunub."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Heydər Əliyev Fondu",
+        "org_type": "Xeyriyyə fondu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva konfransda iştirak edib.",
+          "Leyla Əliyeva Heydər Əliyev Fondunun fəaliyyəti, o cümlədən beynəlxalq layihələri barədə məlumat verib."
+        ]
+      },
+      {
+        "name": "Qurbanqulu Berdiməhəmmədov adına Qayğıya ehtiyacı olan uşaqlara yardım üzrə xeyriyyə Fondu",
+        "org_type": "Xeyriyyə fondu",
+        "country": "Türkmənistan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Tədbirin açılışında çıxış edən Qurbanqulu Berdiməhəmmədov adına Qayğıya ehtiyacı olan uşaqlara yardım üzrə xeyriyyə Fondunun tibb sahəsi üzrə vitse-prezidenti Oğulcahan Atabayeva..."
+        ]
+      },
+      {
+        "name": "BMT",
+        "org_type": "Beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "BMT-nin Cenevrə ofisinin baş direktoru Tatyana Valovaya...",
+          "Onlar ölkəni BMT-də və digər beynəlxalq təşkilatlarda təmsil edir..."
+        ]
+      },
+      {
+        "name": "Özbəkistan Respublikası Prezidenti Administrasiyası",
+        "org_type": "Dövlət qurumu",
+        "country": "Özbəkistan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva..."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Türkmənistan",
+        "country": "Türkmənistan",
+        "evidence_sentences": [
+          "Dekabrın 10-da Türkmənistanın Türkmənbaşı şəhərindəki “Avaza” Milli Turizm Zonasında... beynəlxalq konfrans keçirilib."
+        ]
+      },
+      {
+        "name": "Türkmənbaşı şəhəri",
+        "country": "Türkmənistan",
+        "evidence_sentences": [
+          "Dekabrın 10-da Türkmənistanın Türkmənbaşı şəhərindəki “Avaza” Milli Turizm Zonasında..."
+        ]
+      },
+      {
+        "name": "“Avaza” Milli Turizm Zonası",
+        "country": "Türkmənistan",
+        "evidence_sentences": [
+          "Türkmənbaşı şəhərindəki “Avaza” Milli Turizm Zonasında..."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Beynəlxalq konfrans",
+      "description": "“Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusunda beynəlxalq konfrans.",
+      "date": "10 dekabr",
+      "location": "Türkmənistan, Türkmənbaşı şəhəri, “Avaza” Milli Turizm Zonası",
+      "participants_persons": [
+        "Leyla Əliyeva",
+        "Oğulcahan Atabayeva",
+        "Tatyana Valovaya",
+        "Saida Mirziyoyeva"
+      ],
+      "participants_organizations": [
+        "Heydər Əliyev Fondu",
+        "BMT",
+        "Qurbanqulu Berdiməhəmmədov adına Qayğıya ehtiyacı olan uşaqlara yardım üzrə xeyriyyə Fondu",
+        "Özbəkistan Respublikası Prezidenti Administrasiyası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dekabrın 10-da Türkmənistanın Türkmənbaşı şəhərindəki “Avaza” Milli Turizm Zonasında “Müasir cəmiyyətdə qadınların rolu: Dayanıqlı İnkişaf Məqsədlərinə nail olmaq üçün beynəlxalq əməkdaşlığın inkişafı” mövzusunda beynəlxalq konfrans keçirilib.",
+        "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva konfransda iştirak edib."
+      ]
+    }
+  ],
+  "risks": []
+}

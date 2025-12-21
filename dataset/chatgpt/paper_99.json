@@ -1,0 +1,395 @@
+{
+  "article_id": 99,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208035427990-Azerbaycan-Qirgizistan-Hokumetlerarasi-Komissiyasinin-6-ci-iclasi-kechirilib",
+  "title": "Azərbaycan-Qırğızıstan Hökümətlərarası Komissiyasının 6-cı iclası keçirilib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Samir Şərifov",
+        "position": "Azərbaycan Respublikası Baş nazirinin müavini, Hökumətlərarası Komissiyanın Azərbaycan tərəfdən həmsədri",
+        "role_in_story": "Komissiyanın 6-cı iclasına həmsədrliy edən, yekunda Protokolu imzalayan tərəf",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikası Baş nazirinin müavini, Komissiyanın Azərbaycan tərəfdən həmsədri Samir Şərifovun və Qırğız Respublikası Nazirlər Kabineti sədrinin müavini, Komissiyanın Qırğızıstan tərəfdən həmsədri Bakıt Torobayevin sədrlik etdikləri iclasda hər iki ölkənin müvafiq dövlət qurumlarının səlahiyyətli nümayəndələri iştirak ediblər.",
+          "Sonda Azərbaycan Respublikası Baş nazirinin müavini Samir Şərifov və Qırğız Respublikası Nazirlər Kabineti sədrinin müavini Bakıt Torobayev Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar sahələrdə əməkdaşllq üzrə birgə Hökümətlərarası Komissiyanın 6-cı iclasının Protokolunu imzaladılar."
+        ]
+      },
+      {
+        "name": "Bakıt Torobayev",
+        "position": "Qırğız Respublikası Nazirlər Kabineti sədrinin müavini, Hökumətlərarası Komissiyanın Qırğızıstan tərəfdən həmsədri",
+        "role_in_story": "Komissiyanın 6-cı iclasına həmsədrliy edən, Protokolu imzalayan və Qırğızıstan nümayəndə heyətinə rəhbərlik edən şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikası Baş nazirinin müavini, Komissiyanın Azərbaycan tərəfdən həmsədri Samir Şərifovun və Qırğız Respublikası Nazirlər Kabineti sədrinin müavini, Komissiyanın Qırğızıstan tərəfdən həmsədri Bakıt Torobayevin sədrlik etdikləri iclasda hər iki ölkənin müvafiq dövlət qurumlarının səlahiyyətli nümayəndələri iştirak ediblər.",
+          "Dekabrın 7-də Bakıt Torobayevin rəhbərlik etdiyi nümayəndə heyəti Sumqayıt sənaye parkındakı İstifadə olunmuş mühərrik və sənaye yağlarının emalı və baza yağlarının istehsalı zavodu ilə tanış olub."
+        ]
+      },
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Respublikasının Prezidenti",
+        "role_in_story": "Azərbaycan və Qırğızıstan arasında strateji tərəfdaşlığın formalaşmasında siyasi dialoqa görə qeyd olunan dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Tərəflər qardaş və dost xalqlarımızı birləşdirən tarixi-mədəni bağlara, iki ölkə prezidentləri – Prezident İlham Əliyev və Prezident Sadır Japarov arasında mövcud olan mütəmadi siyasi dialoqun və qarşılıqlı səfərlərin iki ölkə arasında əlaqələrin strateji tərəfdaşlıq səviyyəsinə yüksəlməsində həlledici rol oynadığını vurğulayıblar."
+        ]
+      },
+      {
+        "name": "Sadır Japarov",
+        "position": "Qırğız Respublikasının Prezidenti",
+        "role_in_story": "Azərbaycanla Qırğızıstan arasında əlaqələrin strateji tərəfdaşlıq səviyyəsinə yüksəlməsində rolu vurğulanan prezident",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Tərəflər qardaş və dost xalqlarımızı birləşdirən tarixi-mədəni bağlara, iki ölkə prezidentləri – Prezident İlham Əliyev və Prezident Sadır Japarov arasında mövcud olan mütəmadi siyasi dialoqun və qarşılıqlı səfərlərin iki ölkə arasında əlaqələrin strateji tərəfdaşlıq səviyyəsinə yüksəlməsində həlledici rol oynadığını vurğulayıblar."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Respublikası Nazirlər Kabineti",
+        "org_type": "hökumət",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az bu barədə Nazirlər Kabinetinə istinadən xəbər verir."
+        ]
+      },
+      {
+        "name": "Qırğız Respublikası Nazirlər Kabineti",
+        "org_type": "hökumət",
+        "country": "Qırğızıstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Qırğız Respublikası Nazirlər Kabineti sədrinin müavini, Komissiyanın Qırğızıstan tərəfdən həmsədri Bakıt Torobayevin sədrlik etdikləri iclasda hər iki ölkənin müvafiq dövlət qurumlarının səlahiyyətli nümayəndələri iştirak ediblər."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar sahələrdə əməkdaşlıq üzrə birgə Hökümətlərarası Komissiya",
+        "org_type": "hökumətlərarası komissiya",
+        "country": "Azərbaycan və Qırğızıstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "8 dekabr tarixində Bakı şəhərində Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar əməkdaşlıq üzrə birgə Hökümətlərarası Komissiyasının 6-cı iclası keçirilib."
+        ]
+      },
+      {
+        "name": "Azərbaycan-Qırğızıstan İnkişaf Fondu",
+        "org_type": "inkişaf fondu",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan-Qırğızıstan İnkişaf Fondunun fəaliyyəti yüksək qiymətləndirilmiş, birgə investisiya layihələrinin genişləndirilməsi, AZPROMO ilə Qırğızıstan Ticarət-Sənaye Palatası arasında Azərbaycan-Qırğızıstan Biznes Şurasının yaradılması, İssık-Kul gölü sahilində beşulduzlu otel tikintisinin dəstəklənməsi, həmçinin kurort şəhərinin yaradılması layihəsinin nəzərdən keçirilməsi kimi məsələlər razılaşdırılmışdır."
+        ]
+      },
+      {
+        "name": "AZPROMO",
+        "org_type": "ixrac və investisiyaların təşviqi agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan-Qırğızıstan İnkişaf Fondunun fəaliyyəti yüksək qiymətləndirilmiş, birgə investisiya layihələrinin genişləndirilməsi, AZPROMO ilə Qırğızıstan Ticarət-Sənaye Palatası arasında Azərbaycan-Qırğızıstan Biznes Şurasının yaradılması, İssık-Kul gölü sahilində beşulduzlu otel tikintisinin dəstəklənməsi, həmçinin kurort şəhərinin yaradılması layihəsinin nəzərdən keçirilməsi kimi məsələlər razılaşdırılmışdır."
+        ]
+      },
+      {
+        "name": "Qırğızıstan Ticarət-Sənaye Palatası",
+        "org_type": "ticarət-sənaye palatası",
+        "country": "Qırğızıstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan-Qırğızıstan İnkişaf Fondunun fəaliyyəti yüksək qiymətləndirilmiş, birgə investisiya layihələrinin genişləndirilməsi, AZPROMO ilə Qırğızıstan Ticarət-Sənaye Palatası arasında Azərbaycan-Qırğızıstan Biznes Şurasının yaradılması, İssık-Kul gölü sahilində beşulduzlu otel tikintisinin dəstəklənməsi, həmçinin kurort şəhərinin yaradılması layihəsinin nəzərdən keçirilməsi kimi məsələlər razılaşdırılmışdır."
+        ]
+      },
+      {
+        "name": "Azərbaycan-Qırğızıstan Biznes Şurası",
+        "org_type": "biznes şurası",
+        "country": "Azərbaycan və Qırğızıstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan-Qırğızıstan İnkişaf Fondunun fəaliyyəti yüksək qiymətləndirilmiş, birgə investisiya layihələrinin genişləndirilməsi, AZPROMO ilə Qırğızıstan Ticarət-Sənaye Palatası arasında Azərbaycan-Qırğızıstan Biznes Şurasının yaradılması, İssık-Kul gölü sahilində beşulduzlu otel tikintisinin dəstəklənməsi, həmçinin kurort şəhərinin yaradılması layihəsinin nəzərdən keçirilməsi kimi məsələlər razılaşdırılmışdır."
+        ]
+      },
+      {
+        "name": "SOCAR",
+        "org_type": "dövlət neft şirkəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Enerji sahəsində \"2024-2025-ci illər üzrə Yol Xəritəsi\"nin icrası, SOCAR-la Qırğızstannefteqaz arasında əməkdaşlığın genişləndirilməsi, Qırğızıstanın \"Mərkəzi Asiya - Azərbaycan Yaşıl Enerji Dəhlizi\" layihəsində iştirakı kimi məsələlər üzrə qarşılıqlı fəaliyyətin davam etdirilməsi dair razılıq əldə olunub."
+        ]
+      },
+      {
+        "name": "Qırğızstannefteqaz",
+        "org_type": "neft-qaz şirkəti",
+        "country": "Qırğızıstan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Enerji sahəsində \"2024-2025-ci illər üzrə Yol Xəritəsi\"nin icrası, SOCAR-la Qırğızstannefteqaz arasında əməkdaşlığın genişləndirilməsi, Qırğızıstanın \"Mərkəzi Asiya - Azərbaycan Yaşıl Enerji Dəhlizi\" layihəsində iştirakı kimi məsələlər üzrə qarşılıqlı fəaliyyətin davam etdirilməsi dair razılıq əldə olunub."
+        ]
+      },
+      {
+        "name": "Azərkosmos",
+        "org_type": "kosmik agentlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İclasdan sonra Hökumətlərarası Komissiyanın Qırğız Respublikasından olan üzvləri Kosmik Agentliyin fəaliyyəti ilə tanış olmaq üçün “Azərkosmos”a gediblər."
+        ]
+      },
+      {
+        "name": "Bakı Gəmiqayırma zavodu",
+        "org_type": "gəmiqayırma zavodu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dekabrın 9-da qonaqlar Bakı Gəmiqayırma və Heydər Əliyev adına Neft emalı zavodlarının işi ilə də tanış olacaqlar."
+        ]
+      },
+      {
+        "name": "Heydər Əliyev adına Neft emalı zavodu",
+        "org_type": "neft emalı zavodu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dekabrın 9-da qonaqlar Bakı Gəmiqayırma və Heydər Əliyev adına Neft emalı zavodlarının işi ilə də tanış olacaqlar."
+        ]
+      },
+      {
+        "name": "Sumqayıt sənaye parkı",
+        "org_type": "sənaye parkı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dekabrın 7-də Bakıt Torobayevin rəhbərlik etdiyi nümayəndə heyəti Sumqayıt sənaye parkındakı İstifadə olunmuş mühərrik və sənaye yağlarının emalı və baza yağlarının istehsalı zavodu ilə tanış olub."
+        ]
+      },
+      {
+        "name": "İstifadə olunmuş mühərrik və sənaye yağlarının emalı və baza yağlarının istehsalı zavodu",
+        "org_type": "zavod",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dekabrın 7-də Bakıt Torobayevin rəhbərlik etdiyi nümayəndə heyəti Sumqayıt sənaye parkındakı İstifadə olunmuş mühərrik və sənaye yağlarının emalı və baza yağlarının istehsalı zavodu ilə tanış olub."
+        ]
+      },
+      {
+        "name": "Bakı limanı",
+        "org_type": "dəniz limanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Nəqliyyat sahəsində isə tərəflər Orta Dəhlizin rəqəmsallaşdırılması, gömrük prosedurlarının sadələşdirilməsi, Çin-Qırğızıstan-Özbəkistan dəmir yolu layihəsinin region üçün perspektivləri, Bakı limanının imkanlarından istifadə və tranzit keçidlərin artırılması məsələlərini müzakirə ediblər."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı şəhəri",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "8 dekabr tarixində Bakı şəhərində Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar əməkdaşlıq üzrə birgə Hökümətlərarası Komissiyasının 6-cı iclası keçirilib."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikası",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "8 dekabr tarixində Bakı şəhərində Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar əməkdaşlıq üzrə birgə Hökümətlərarası Komissiyasının 6-cı iclası keçirilib."
+        ]
+      },
+      {
+        "name": "Qırğız Respublikası",
+        "country": "Qırğızıstan",
+        "evidence_sentences": [
+          "8 dekabr tarixində Bakı şəhərində Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar əməkdaşlıq üzrə birgə Hökümətlərarası Komissiyasının 6-cı iclası keçirilib."
+        ]
+      },
+      {
+        "name": "Bişkek",
+        "country": "Qırğızıstan",
+        "evidence_sentences": [
+          "Bakı-Bişkek-Bakı hava reyslərinin turizm axınına müsbət təsiri xüsusi vurğulanmışdır."
+        ]
+      },
+      {
+        "name": "İssık-Kul gölü",
+        "country": "Qırğızıstan",
+        "evidence_sentences": [
+          "Azərbaycan-Qırğızıstan İnkişaf Fondunun fəaliyyəti yüksək qiymətləndirilmiş, birgə investisiya layihələrinin genişləndirilməsi, AZPROMO ilə Qırğızıstan Ticarət-Sənaye Palatası arasında Azərbaycan-Qırğızıstan Biznes Şurasının yaradılması, İssık-Kul gölü sahilində beşulduzlu otel tikintisinin dəstəklənməsi, həmçinin kurort şəhərinin yaradılması layihəsinin nəzərdən keçirilməsi kimi məsələlər razılaşdırılmışdır."
+        ]
+      },
+      {
+        "name": "Sumqayıt sənaye parkı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Dekabrın 7-də Bakıt Torobayevin rəhbərlik etdiyi nümayəndə heyəti Sumqayıt sənaye parkındakı İstifadə olunmuş mühərrik və sənaye yağlarının emalı və baza yağlarının istehsalı zavodu ilə tanış olub."
+        ]
+      },
+      {
+        "name": "Çin",
+        "country": "Çin",
+        "evidence_sentences": [
+          "Nəqliyyat sahəsində isə tərəflər Orta Dəhlizin rəqəmsallaşdırılması, gömrük prosedurlarının sadələşdirilməsi, Çin-Qırğızıstan-Özbəkistan dəmir yolu layihəsinin region üçün perspektivləri, Bakı limanının imkanlarından istifadə və tranzit keçidlərin artırılması məsələlərini müzakirə ediblər."
+        ]
+      },
+      {
+        "name": "Özbəkistan",
+        "country": "Özbəkistan",
+        "evidence_sentences": [
+          "Nəqliyyat sahəsində isə tərəflər Orta Dəhlizin rəqəmsallaşdırılması, gömrük prosedurlarının sadələşdirilməsi, Çin-Qırğızıstan-Özbəkistan demir yolu layihəsinin region üçün perspektivləri, Bakı limanının imkanlarından istifadə və tranzit keçidlərin artırılması məsələlərini müzakirə ediblər."
+        ]
+      },
+      {
+        "name": "Mərkəzi Asiya",
+        "country": null,
+        "evidence_sentences": [
+          "Enerji sahəsində \"2024-2025-ci illər üzrə Yol Xəritəsi\"nin icrası, SOCAR-la Qırğızstannefteqaz arasında əməkdaşlığın genişləndirilməsi, Qırğızıstanın \"Mərkəzi Asiya - Azərbaycan Yaşıl Enerji Dəhlizi\" layihəsində iştirakı kimi məsələlər üzrə qarşılıqlı fəaliyyətin davam etdirilməsi dair razılıq əldə olunub."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "iclas",
+      "description": "8 dekabrda Bakı şəhərində Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar əməkdaşlıq üzrə birgə Hökumətlərarası Komissiyasının 6-cı iclası keçirilib.",
+      "date": "8 dekabr",
+      "location": "Bakı şəhəri",
+      "participants_persons": [
+        "Samir Şərifov",
+        "Bakıt Torobayev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikası Nazirlər Kabineti",
+        "Qırğız Respublikası Nazirlər Kabineti",
+        "Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar sahələrdə əməkdaşlıq üzrə birgə Hökümətlərarası Komissiya"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "8 dekabr tarixində Bakı şəhərində Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar əməkdaşlıq üzrə birgə Hökümətlərarası Komissiyasının 6-cı iclası keçirilib.",
+        "Azərbaycan Respublikası Baş nazirinin müavini, Komissiyanın Azərbaycan tərəfdən həmsədri Samir Şərifovun və Qırğız Respublikası Nazirlər Kabineti sədrinin müavini, Komissiyanın Qırğızıstan tərəfdən həmsədri Bakıt Torobayevin sədrlik etdikləri iclasda hər iki ölkənin müvafiq dövlət qurumlarının səlahiyyətli nümayəndələri iştirak ediblər."
+      ]
+    },
+    {
+      "event_type": "görüş",
+      "description": "İclasdan əvvəl Hökumətlərarası Komissiyanın həmsədrləri arasında ikitərəfli görüş keçirilib.",
+      "date": "8 dekabr",
+      "location": "Bakı şəhəri",
+      "participants_persons": [
+        "Samir Şərifov",
+        "Bakıt Torobayev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar sahələrdə əməkdaşlıq üzrə birgə Hökümətlərarası Komissiya"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Əvvəlcə Hökumətlərarası Komissiyanın həmsədrlərinin ikitərəfli görüşü keçirilib, daha sonra müzakirələr Komissiyanın 6-cı iclasında, geniş tərkibdə davam etdirilib."
+      ]
+    },
+    {
+      "event_type": "razılaşmalar",
+      "description": "İclas zamanı iqtisadi əlaqələrin genişləndirilməsi, ticarət dövriyyəsinin şaxələndirilməsi, Qırğızıstanda ticarət-logistika mərkəzinin yaradılması imkanlarının araşdırılması, biznes missiyalarının təşkili, investisiya, sənaye, turizm, kənd təsərrüfatı, enerji, nəqliyyat, humanitar və təhsil sahələrində əməkdaşlıq üzrə geniş razılaşmalar əldə edilib.",
+      "date": "8 dekabr",
+      "location": "Bakı şəhəri",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar sahələrdə əməkdaşlıq üzrə birgə Hökümətlərarası Komissiya",
+        "Azərbaycan-Qırğızıstan İnkişaf Fondu",
+        "AZPROMO",
+        "Qırğızıstan Ticarət-Sənaye Palatası",
+        "SOCAR",
+        "Qırğızstannefteqaz"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "İclas zamanı iqtisadi əlaqələrin daha da genişləndirilməsi, ticarət dövriyyəsinin şaxələndirilməsi və işgüzar dairələr arasında əməkdaşlığın dərinləşdirilməsi üçün bir sıra əhəmiyyətli razılaşmalar əldə edilib.",
+        "Tərəflər Qırğızıstan ərazisində ticarət-logistika mərkəzinin yaradılması imkanlarının araşdırılmasını, biznes missiyalarının təşkili və məlumat mübadiləsinin gücləndirilməsini, həmçinin COP29 çərçivəsində irəli sürülmüş “Yaşıl keçid” təşəbbüslərində əməkdaşlığı müzakirə ediblər.",
+        "Kənd təsərrüfatı sahəsində tərəflər virussuz tinglərin istehsalı üzrə təcrübə mübadiləsi, intensiv balıqçılıq, balıqçılıq və akvakultura sahəsində birgə təlimlər, baytarlıq və fitosanitar nəzarəti üzrə əməkdaşlığın genişləndirilməsi, damazlıq heyvanların ticarəti və aqrosığorta sistemlərinin inkişafı kimi geniş spektrli fəaliyyət istiqamətlərini razılaşdırıblar.",
+        "Enerji sahəsində \"2024-2025-ci illər üzrə Yol Xəritəsi\"nin icrası, SOCAR-la Qırğızstannefteqaz arasında əməkdaşlığın genişləndirilməsi, Qırğızıstanın \"Mərkəzi Asiya - Azərbaycan Yaşıl Enerji Dəhlizi\" layihəsində iştirakı kimi məsələlər üzrə qarşılıqlı fəaliyyətin davam etdirilməsi dair razılıq əldə olunub.",
+        "Nəqliyyat sahəsində isə tərəflər Orta Dəhlizin rəqəmsallaşdırılması, gömrük prosedurlarının sadələşdirilməsi, Çin-Qırğızıstan-Özbəkistan dəmir yolu layihəsinin region üçün perspektivləri, Bakı limanının imkanlarından istifadə və tranzit keçidlərin artırılması məsələlərini müzakirə ediblər."
+      ]
+    },
+    {
+      "event_type": "saziş",
+      "description": "Tərəflər Komissiyanın 7-ci iclasının Qırğız Respublikasında keçirilməsi barədə razılıq əldə ediblər və tarixlərin diplomatik kanallar vasitəsilə müəyyən ediləcəyi bildirilib.",
+      "date": null,
+      "location": "Qırğız Respublikası",
+      "participants_persons": [
+        "Samir Şərifov",
+        "Bakıt Torobayev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar sahələrdə əməkdaşlıq üzrə birgə Hökümətlərarası Komissiya"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Komissiyanın 7-ci iclasının Qırğız Respublikasında keçirilməsi barədə razılıq əldə olunmuş və tarixlərin diplomatik kanallar vasitəsilə müəyyən ediləcəyi bildirilmişdir."
+      ]
+    },
+    {
+      "event_type": "protokol imzalanması",
+      "description": "Komissiyanın 6-cı iclasının sonunda Samir Şərifov və Bakıt Torobayev iqtisadi və humanitar sahələrdə əməkdaşlıq üzrə Hökumətlərarası Komissiyanın 6-cı iclasının Protokolunu imzalayıblar.",
+      "date": "8 dekabr",
+      "location": "Bakı şəhəri",
+      "participants_persons": [
+        "Samir Şərifov",
+        "Bakıt Torobayev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar sahələrdə əməkdaşlıq üzrə birgə Hökümətlərarası Komissiya"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Sonda Azərbaycan Respublikası Baş nazirinin müavini Samir Şərifov və Qırğız Respublikası Nazirlər Kabineti sədrinin müavini Bakıt Torobayev Azərbaycan Respublikası ilə Qırğız Respublikası arasında iqtisadi və humanitar sahələrdə əməkdaşllq üzrə birgə Hökümətlərarası Komissiyanın 6-cı iclasının Protokolunu imzaladılar."
+      ]
+    },
+    {
+      "event_type": "ziyarət",
+      "description": "İclasdan sonra Qırğızıstan tərəfindən Komissiyanın üzvləri “Azərkosmos”a gedərək Kosmik Agentliyin fəaliyyəti ilə tanış olublar.",
+      "date": "8 dekabr",
+      "location": "Bakı şəhəri",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərkosmos"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "İclasdan sonra Hökumətlərarası Komissiyanın Qırğız Respublikasından olan üzvləri Kosmik Agentliyin fəaliyyəti ilə tanış olmaq üçün “Azərkosmos”a gediblər."
+      ]
+    },
+    {
+      "event_type": "planlaşdırılan ziyarət",
+      "description": "Dekabrın 9-da qonaqlar Bakı Gəmiqayırma zavodu və Heydər Əliyev adına Neft emalı zavodunun işi ilə tanış olacaqlar.",
+      "date": "9 dekabr",
+      "location": "Bakı şəhəri",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Bakı Gəmiqayırma zavodu",
+        "Heydər Əliyev adına Neft emalı zavodu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dekabrın 9-da qonaqlar Bakı Gəmiqayırma və Heydər Əliyev adına Neft emalı zavodlarının işi ilə də tanış olacaqlar."
+      ]
+    },
+    {
+      "event_type": "ziyarət",
+      "description": "Dekabrın 7-də Bakıt Torobayevin rəhbərlik etdiyi nümayəndə heyəti Sumqayıt sənaye parkında yerləşən istifadə olunmuş mühərrik və sənaye yağlarının emalı və baza yağlarının istehsalı zavodu ilə tanış olub.",
+      "date": "7 dekabr",
+      "location": "Sumqayıt sənaye parkı",
+      "participants_persons": [
+        "Bakıt Torobayev"
+      ],
+      "participants_organizations": [
+        "Sumqayıt sənaye parkı",
+        "İstifadə olunmuş mühərrik və sənaye yağlarının emalı və baza yağlarının istehsalı zavodu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Dekabrın 7-də Bakıt Torobayevin rəhbərlik etdiyi nümayəndə heyəti Sumqayıt sənaye parkındakı İstifadə olunmuş mühərrik və sənaye yağlarının emalı və baza yağlarının istehsalı zavodu ilə tanış olub."
+      ]
+    }
+  ],
+  "risks": []
+}

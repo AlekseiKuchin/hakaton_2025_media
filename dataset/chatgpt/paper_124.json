@@ -1,0 +1,73 @@
+{
+  "article_id": 124,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251204041727448-Goranboyda-yol-qezasinda-2-nefer-xesaret-alib",
+  "title": "Goranboyda yol qəzasında 2 nəfər xəsarət alıb",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "1news.az",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az-ın APA-ya istinadən məlumatına görə, hadisə Bakı-Ələt-Qazax-Gürcüstan magistralında qeydə alınıb."
+        ]
+      },
+      {
+        "name": "APA",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az-ın APA-ya istinadən məlumatına görə, hadisə Bakı-Ələt-Qazax-Gürcüstan magistralında qeydə alınıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Goranboy",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Goranboyda yol-nəqliyyat hadisəsi baş verib."
+        ]
+      },
+      {
+        "name": "Bakı-Ələt-Qazax-Gürcüstan magistralı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "1news.az-ın APA-ya istinadən məlumatına görə, hadisə Bakı-Ələt-Qazax-Gürcüstan magistralında qeydə alınıb."
+        ]
+      },
+      {
+        "name": "Gürcüstan",
+        "country": "Gürcüstan",
+        "evidence_sentences": [
+          "1news.az-ın APA-ya istinadən məlumatına görə, hadisə Bakı-Ələt-Qazax-Gürcüstan magistralında qeydə alınıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "yol-nəqliyyat hadisəsi",
+      "description": "Goranboyda Bakı-Ələt-Qazax-Gürcüstan magistralında “VAZ 21016” markalı minik maşınının \"Mercedes\" markalı avtomobilə arxadan çırpılması nəticəsində iki nəfərin xəsarət alması ilə nəticələnən yol-nəqliyyat hadisəsi baş verib.",
+      "date": null,
+      "location": "Goranboy, Bakı-Ələt-Qazax-Gürcüstan magistralı",
+      "participants_persons": [],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Goranboyda yol-nəqliyyat hadisəsi baş verib.",
+        "1news.az-ın APA-ya istinadən məlumatına görə, hadisə Bakı-Ələt-Qazax-Gürcüstan magistralında qeydə alınıb.",
+        "“VAZ 21016” markalı minik maşını \"Mercedes\" markalı avtomobilə arxadan çırpılıb.",
+        "Qəzada “VAZ”da olan iki nəfər xəsarət alaraq xəstəxanaya yerləşdirilib.",
+        "Faktla bağlı araşdırma aparılır."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,51 @@
+{
+  "article_id": 94,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251209012902610-Media-subyektlerine-daha-3-il-vergi-guzeshti-olacaq",
+  "title": "Media subyektlərinə daha 3 il vergi güzəşti olacaq",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Milli Məclis",
+        "org_type": "dövlət orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu, Milli Məclisin bu gün keçirilən iclasında müzakirəyə çıxarılan Vergi Məcəlləsinə təklif edilən dəyişiklikdə əksini tapıb.",
+          "Müzakirələrdən sonra qanun layihəsi səsverməyə çıxarılaraq üçüncü oxunuşda qəbul edilib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanda media subyektləri üçün vergi güzəştinin müddəti daha 3 il uzadılır."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "qanunvericilik dəyişikliyi",
+      "description": "Milli Məclisdə Vergi Məcəlləsinə dəyişiklik edilərək media subyektləri üçün vergi güzəştinin müddəti 2026-cı il yanvarın 1-dən etibarən əlavə 3 il müddətinə uzadılıb",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milli Məclis"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Qeyd edək ki, media subyektləri üçün 3 illik vergi güzəştinin müddəti 2026-cı il yanvarın 1-də başa çatırdı. Bu müddət daha 3 il uzadılır.",
+        "Beləliklə, 2026-cı il yanvarın 1-dən 3 il müddətinə media subyektlərinin (audiovizual media subyektləri istisna olmaqla) öz fəaliyyətlərindən əldə etdikləri gəlirlər (o cümlədən reklam gəlirləri), habelə müvafiq icra hakimiyyəti orqanının müəyyən etdiyi orqan (qurum) tərəfindən verilən maddi yardımlar vergidən azaddır.",
+        "Müzakirələrdən sonra qanun layihəsi səsverməyə çıxarılaraq üçüncü oxunuşda qəbul edilib."
+      ]
+    }
+  ],
+  "risks": []
+}

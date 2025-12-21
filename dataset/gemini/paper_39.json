@@ -1,0 +1,130 @@
+{
+  "article_id": 39,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128319.html",
+  "title": "Mövcud münasibətlər Azərbaycanın Avropaya inteqrasiya xəttinə tam uyğun gəlir - Kamaləddin Qafarov",
+  "entities": {
+    "persons": [
+      {
+        "name": "Kamaləddin Qafarov",
+        "position": "Milli Məclisin deputatı",
+        "role_in_story": "Müsahibə verən şəxs, siyasi şərhçi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu sözləri Trend-ə Milli Məclisin deputatı Kamaləddin Qafarov deyib."
+        ]
+      },
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Respublikasının Prezidenti",
+        "role_in_story": "Slovakiyaya rəsmi səfər edən dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının Prezidenti İlham Əliyevin Slovakiyaya rəsmi səfəri iki ölkə arasında strateji tərəfdaşlığın artıq konseptual mərhələdən çıxaraq praktik və dayanıqlı əməkdaşlıq modelinə çevrildiyini bir daha nümayiş etdirdi."
+        ]
+      },
+      {
+        "name": "Peter Pelleqrini",
+        "position": "Slovakiya Prezidenti",
+        "role_in_story": "Azərbaycan Prezidentini qəbul edən dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Onun fikrincə, Prezidentlər İlham Əliyev və Peter Pelleqrininin mətbuata bəyanatları göstərdi ki, tərəflər münasibətləri sadəcə diplomatik etiketi qorumaq üçün deyil, real geosiyasi maraqların uzlaşdığı, qarşılıqlı etimadın maksimum səviyyədə formalaşdığı bir müstəvidə inkişaf etdirirlər."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Milli Məclis",
+        "org_type": "Dövlət orqanı (Parlament)",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu sözləri Trend-ə Milli Məclisin deputatı Kamaləddin Qafarov deyib."
+        ]
+      },
+      {
+        "name": "Trend",
+        "org_type": "Media agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu sözləri Trend-ə Milli Məclisin deputatı Kamaləddin Qafarov deyib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Slovakiya",
+        "country": "Slovakiya",
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının Prezidenti İlham Əliyevin Slovakiyaya rəsmi səfəri..."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Slovakiya və Azərbaycan, sözün əsl mənasında, dost ölkələrdir və strateji tərəfdaşlardır..."
+        ]
+      },
+      {
+        "name": "Avropa",
+        "country": null,
+        "evidence_sentences": [
+          "Mövcud münasibətlər Azərbaycanın Avropaya inteqrasiya xəttinə tam uyğun gəlir..."
+        ]
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Slovakiya Prezidenti Peter Pelleqrininin səsləndirdiyi fikirlər qarşılıqlı siyasi iradənin təkcə Bakıda deyil, eyni zamanda, Bratislavada da prioritet səviyyədə olduğunu nümayiş etdirdi..."
+        ]
+      },
+      {
+        "name": "Bratislava",
+        "country": "Slovakiya",
+        "evidence_sentences": [
+          "Slovakiya Prezidenti Peter Pelleqrininin səsləndirdiyi fikirlər qarşılıqlı siyasi iradənin təkcə Bakıda deyil, eyni zamanda, Bratislavada da prioritet səviyyədə olduğunu nümayiş etdirdi..."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Official Visit",
+      "description": "Azərbaycan Prezidenti İlham Əliyevin Slovakiyaya rəsmi səfəri.",
+      "date": null,
+      "location": "Slovakiya",
+      "participants_persons": [
+        "İlham Əliyev",
+        "Peter Pelleqrini"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan Respublikasının Prezidenti İlham Əliyevin Slovakiyaya rəsmi səfəri iki ölkə arasında strateji tərəfdaşlığın artıq konseptual mərhələdən çıxaraq praktik və dayanıqlı əməkdaşlıq modelinə çevrildiyini bir daha nümayiş etdirdi."
+      ]
+    },
+    {
+      "event_type": "Statement",
+      "description": "Kamaləddin Qafarovun Azərbaycan-Slovakiya münasibətləri barədə şərhi.",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "Kamaləddin Qafarov"
+      ],
+      "participants_organizations": [
+        "Trend"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bu sözləri Trend-ə Milli Məclisin deputatı Kamaləddin Qafarov deyib."
+      ]
+    }
+  ],
+  "risks": []
+}

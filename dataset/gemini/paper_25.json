@@ -1,0 +1,108 @@
+{
+  "article_id": 25,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128504.html",
+  "title": "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatının əməkdaşları Ulu Öndərin məzarını ziyarət ediblər (FOTO)",
+  "entities": {
+    "persons": [
+      {
+        "name": "Cəlil Xəlilov",
+        "position": "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatının sədri, polkovnik",
+        "role_in_story": "Təşkilatın sədri kimi məzarı ziyarət edib və çıxış edib",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatının sədri polkovnik Cəlil Xəlilov, Heydər Əliyev ideyalarının hər zaman yaşayacağını... bildirib."
+        ]
+      },
+      {
+        "name": "Heydər Əliyev",
+        "position": "Ulu öndər, Ümummilli Lider",
+        "role_in_story": "Anım günü qeyd edilən tarixi şəxsiyyət",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatının əməkdaşları 12 dekabr - Ulu öndər Heydər Əliyevin anım günü ilə əlaqədar olaraq Ümummilli Liderin məzarını ziyarət edib"
+        ]
+      },
+      {
+        "name": "İlham Əliyev",
+        "position": "Müzəffər Ali Baş Komandan",
+        "role_in_story": "Çıxışda adı çəkilən dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Müzəffər Ali Baş Komandan İlham Əliyevin ətrafında sıx birləşməkdə davam etməlidirlər."
+        ]
+      },
+      {
+        "name": "Zərifə Əliyeva",
+        "position": "Görkəmli oftalmoloq-alim, akademik",
+        "role_in_story": "Məzarı ziyarət edilən şəxsiyyət",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Daha sonra veteranlar görkəmli oftalmoloq-alim, akademik Zərifə Əliyevanın məzarı üzərinə gül dəstələri qoyub"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatı",
+        "org_type": "İctimai təşkilat",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatının əməkdaşları 12 dekabr - Ulu öndər Heydər Əliyevin anım günü ilə əlaqədar olaraq Ümummilli Liderin məzarını ziyarət edib"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Ulu Öndərin məzarı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Ümummilli Liderin məzarını ziyarət edib"
+        ]
+      },
+      {
+        "name": "Zərifə Əliyevanın məzarı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Daha sonra veteranlar görkəmli oftalmoloq-alim, akademik Zərifə Əliyevanın məzarı üzərinə gül dəstələri qoyub"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Anım mərasimi",
+      "description": "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatının əməkdaşları Heydər Əliyevin anım günü münasibətilə onun məzarını ziyarət ediblər.",
+      "date": "12 dekabr",
+      "location": "Ulu Öndərin məzarı",
+      "participants_persons": [
+        "Cəlil Xəlilov"
+      ],
+      "participants_organizations": [
+        "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatı"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatının əməkdaşları 12 dekabr - Ulu öndər Heydər Əliyevin anım günü ilə əlaqədar olaraq Ümummilli Liderin məzarını ziyarət edib"
+      ]
+    },
+    {
+      "event_type": "Ziyarət",
+      "description": "Veteranlar Zərifə Əliyevanın məzarını ziyarət edərək gül dəstələri qoyublar.",
+      "date": "12 dekabr",
+      "location": "Zərifə Əliyevanın məzarı",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Müharibə, Əmək və Silahlı Qüvvələr Veteranları Təşkilatı"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Daha sonra veteranlar görkəmli oftalmoloq-alim, akademik Zərifə Əliyevanın məzarı üzərinə gül dəstələri qoyub"
+      ]
+    }
+  ],
+  "risks": []
+}

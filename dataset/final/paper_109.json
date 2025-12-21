@@ -1,0 +1,88 @@
+{
+  "article_id": 109,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251206122223419-Hikmet-Haciyev-Qeterin-dovlet-naziri-ile-Baki-ve-Doha-arasinda-munasibetleri-muzakire-edib",
+  "title": "Hikmət Hacıyev Qətərin dövlət naziri ilə Bakı və Doha arasında münasibətləri müzakirə edib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Hikmət Hacıyev",
+        "position": "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının xarici siyasət məsələləri şöbəsinin müdiri",
+        "role_in_story": "Qətər rəsmisi ilə görüşən Azərbaycan rəsmisi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Qətərin beynəlxalq əməkdaşlıq üzrə dövlət naziri Məryəm bint Əli bin Nasir Əl-Misnəd ilə görüşüb."
+        ]
+      },
+      {
+        "name": "Məryəm bint Əli bin Nasir Əl-Misnəd",
+        "position": "Qətərin beynəlxalq əməkdaşlıq üzrə dövlət naziri",
+        "role_in_story": "Azərbaycan rəsmisi ilə görüşən Qətər naziri",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Qətərin beynəlxalq əməkdaşlıq üzrə dövlət naziri Məryəm bint Əli bin Nasir Əl-Misnəd ilə görüşüb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Prezident Administrasiyası",
+        "org_type": "dövlət orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev"
+        ]
+      },
+      {
+        "name": "Doha Forum",
+        "org_type": "beynəlxalq forum",
+        "country": "Qətər",
+        "risk_types": [],
+        "evidence_sentences": [
+          "On the sidelines of@DohaforumI was pleased to meet with H.E.@MANAlMisnedMaryam bint Ali bin Nasser Al-Misnad"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Hikmət Hacıyev Qətərin dövlət naziri ilə Bakı və Doha arasında münasibətləri müzakirə edib"
+        ]
+      },
+      {
+        "name": "Doha",
+        "country": "Qətər",
+        "evidence_sentences": [
+          "Hikmət Hacıyev Qətərin dövlət naziri ilə Bakı və Doha arasında münasibətləri müzakirə edib"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "diplomatik görüş",
+      "description": "Hikmət Hacıyev və Qətərin beynəlxalq əməkdaşlıq üzrə dövlət naziri Məryəm bint Əli bin Nasir Əl-Misnəd Doha Forum çərçivəsində görüşərək ikitərəfli münasibətlərin inkişafını müzakirə ediblər",
+      "date": "6 dekabr 2025",
+      "location": "Doha",
+      "participants_persons": [
+        "Hikmət Hacıyev",
+        "Məryəm bint Əli bin Nasir Əl-Misnəd"
+      ],
+      "participants_organizations": [
+        "Prezident Administrasiyası",
+        "Doha Forum"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Qətərin beynəlxalq əməkdaşlıq üzrə dövlət naziri Məryəm bint Əli bin Nasir Əl-Misnəd ilə görüşüb",
+        "Görüş zamanı tərəflər iki ölkə arasında qardaşlıq münasibətlərinin daha da gücləndirilməsi yollarını müzakirə edib və qarşılıqlı maraq doğuran sahələr üzrə əməkdaşlığı intensivləşdirmək barədə razılığa gəlib"
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,73 @@
+{
+  "article_id": 36,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128414.html",
+  "title": "Azərbaycan Biznesinin İnkişafı Fondu Açıq Səhmdar Cəmiyyətinə çevrilib - FƏRMAN",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Prezident",
+        "role_in_story": "Fərmanı imzalayan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bununla bağlı Prezident İlham Əliyev Fərman imzalayıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Biznesinin İnkişafı Fondu",
+        "org_type": "Dövlət fondu / Açıq Səhmdar Cəmiyyəti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Biznesinin İnkişafı Fondu Açıq Səhmdar Cəmiyyətinə çevrilib.",
+          "\"Azərbaycan Biznesinin İnkişafı Fondu\" ASC eyni adlı publik hüquqi şəxsin hüquqi varisidir"
+        ]
+      },
+      {
+        "name": "İqtisadiyyat Nazirliyi",
+        "org_type": "Nazirlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Fərmana əsasən, İqtisadiyyat Nazirliyinin tabeliyindəki Fond ASC-yə çevrilmə yolu ilə yenidən təşkil edilib",
+          "Fərmanla Cəmiyyətin ümumi yığıncağının səlahiyyətləri Azərbaycan Respublikasının Prezidentinə, İqtisadiyyat Nazirliyinə və Müşahidə Şurasına bölünüb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Fərmanla Cəmiyyətin ümumi yığıncağının səlahiyyətləri Azərbaycan Respublikasının Prezidentinə... bölünüb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Reorganization",
+      "description": "Azərbaycan Biznesinin İnkişafı Fondu publik hüquqi şəxsdən Açıq Səhmdar Cəmiyyətinə (ASC) çevrilib və nizamnaməsi təsdiqlənib.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Biznesinin İnkişafı Fondu",
+        "İqtisadiyyat Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan Biznesinin İnkişafı Fondu Açıq Səhmdar Cəmiyyətinə çevrilib.",
+        "Fərmana əsasən, İqtisadiyyat Nazirliyinin tabeliyindəki Fond ASC-yə çevrilmə yolu ilə yenidən təşkil edilib"
+      ]
+    }
+  ],
+  "risks": []
+}

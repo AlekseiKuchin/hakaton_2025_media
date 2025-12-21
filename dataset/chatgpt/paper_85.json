@@ -1,0 +1,121 @@
+{
+  "article_id": 85,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251210104319471-Astarada-iki-baliqchi-denizde-itkin-dushub-YENILENIB",
+  "title": "Astarada iki balıqçı dənizdə itkin düşüb - YENİLƏNİB",
+  "entities": {
+    "persons": [
+      {
+        "name": "Turan Həsənov",
+        "position": null,
+        "role_in_story": "Astarada Xəzər dənizində itkin düşən balıqçı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Astarada dənizdə itkin düşən balıqçıların kimliyi məlum olub.",
+          "1news.az-ın APA-ya istinadən xəbərinə görə, itkin düşən 1997-ci il təvəllüdlü Turan Həsənov və 1999-cu il təvəllüdlü Ağadədə Həsənovun qohum olduqları bildirilir."
+        ]
+      },
+      {
+        "name": "Ağadədə Həsənov",
+        "position": null,
+        "role_in_story": "Astarada Xəzər dənizində itkin düşən balıqçı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Astarada dənizdə itkin düşən balıqçıların kimliyi məlum olub.",
+          "1news.az-ın APA-ya istinadən xəbərinə görə, itkin düşən 1997-ci il təvəllüdlü Turan Həsənov və 1999-cu il təvəllüdlü Ağadədə Həsənovun qohum olduqları bildirilir."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Fövqəladə Hallar Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Fövqəladə Hallar Nazirliyinin “112\" qaynar telefon xəttinə Astara rayonu ərazisində Xəzər dənizində 2 nəfərin itkin düşməsi barədə ilkin məlumat daxil olub."
+        ]
+      },
+      {
+        "name": "FHN-in Mətbuat xidməti",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki,bu barədə bu barədə FHN-in Mətbuat xidməti məlumat yayıb."
+        ]
+      },
+      {
+        "name": "FHN-nin Kiçikhəcmli Gəmilərə Nəzarət və Sularda Xilasetmə Dövlət Xidməti",
+        "org_type": "dövlət xidməti",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Məlumatla əlaqədar dərhal FHN-nin Kiçikhəcmli Gəmilərə Nəzarət və Sularda Xilasetmə Dövlət Xidmətinin dalğıc-xilasediciləri axtarışlara cəlb olunub və aidiyyəti qurumlar məlumatlandırılıb."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az-ın APA-ya istinadən xəbərinə görə, itkin düşən 1997-ci il təvəllüdlü Turan Həsənov və 1999-cu il təvəllüdlü Ağadədə Həsənovun qohum olduqları bildirilir."
+        ]
+      },
+      {
+        "name": "APA",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az-ın APA-ya istinadən xəbərinə görə, itkin düşən 1997-ci il təvəllüdlü Turan Həsənov və 1999-cu il təvəllüdlü Ağadədə Həsənovun qohum olduqları bildirilir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Astara rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Fövqəladə Hallar Nazirliyinin “112\" qaynar telefon xəttinə Astara rayonu ərazisində Xəzər dənizində 2 nəfərin itkin düşməsi barədə ilkin məlumat daxil olub."
+        ]
+      },
+      {
+        "name": "Xəzər dənizi",
+        "country": null,
+        "evidence_sentences": [
+          "Fövqəladə Hallar Nazirliyinin “112\" qaynar telefon xəttinə Astara rayonu ərazisində Xəzər dənizində 2 nəfərin itkin düşməsi barədə ilkin məlumat daxil olub."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "itkin düşmə və axtarış-xilasetmə hadisəsi",
+      "description": "Astara rayonu ərazisində Xəzər dənizində iki balıqçı – Turan Həsənov və Ağadədə Həsənov – itkin düşüb, məlumat Fövqəladə Hallar Nazirliyinin “112\" qaynar xəttinə daxil olub və FHN-nin Kiçikhəcmli Gəmilərə Nəzarət və Sularda Xilasetmə Dövlət Xidmətinin dalğıc-xilasediciləri onların axtarışına cəlb olunub.",
+      "date": null,
+      "location": "Astara rayonu, Xəzər dənizi",
+      "participants_persons": [
+        "Turan Həsənov",
+        "Ağadədə Həsənov"
+      ],
+      "participants_organizations": [
+        "Fövqəladə Hallar Nazirliyi",
+        "FHN-in Mətbuat xidməti",
+        "FHN-nin Kiçikhəcmli Gəmilərə Nəzarət və Sularda Xilasetmə Dövlət Xidməti"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Astarada dənizdə itkin düşən balıqçıların kimliyi məlum olub.",
+        "1news.az-ın APA-ya istinadən xəbərinə görə, itkin düşən 1997-ci il təvəllüdlü Turan Həsənov və 1999-cu il təvəllüdlü Ağadədə Həsənovun qohum olduqları bildirilir.",
+        "Fövqəladə Hallar Nazirliyinin “112\" qaynar telefon xəttinə Astara rayonu ərazisində Xəzər dənizində 2 nəfərin itkin düşməsi barədə ilkin məlumat daxil olub.",
+        "Məlumatla əlaqədar dərhal FHN-nin Kiçikhəcmli Gəmilərə Nəzarət və Sularda Xilasetmə Dövlət Xidmətinin dalğıc-xilasediciləri axtarışlara cəlb olunub və aidiyyəti qurumlar məlumatlandırılıb.",
+        "Hazırda itkin düşdüyü ehtimal olunan şəxslərin axtarışları davam etdirilir."
+      ]
+    }
+  ],
+  "risks": []
+}

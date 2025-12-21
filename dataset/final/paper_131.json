@@ -1,0 +1,138 @@
+{
+  "article_id": 131,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251203013447316-Azercell-Telekom-MMC-qadinlarin-desteyine-yonelmish-teshebbuslerini-davam-etdirir-FOTO",
+  "title": "“Azercell Telekom” MMC qadınların dəstəyinə yönəlmiş təşəbbüslərini davam etdirir - FOTO",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Azercell Telekom MMC",
+        "org_type": "Mobil operator",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Azercell Telekom” MMC qadınların ictimai və iqtisadi həyatda fəallığının artırılması istiqamətində gördüyü silsilə tədbirləri davam etdirir.",
+          "Təşəbbüslərin reallaşdırılmasına dəstək məqsədilə Azercell ümumilikdə 30.000 AZN vəsait ayırıb."
+        ]
+      },
+      {
+        "name": "Future Fem",
+        "org_type": "Layihə",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Münsiflər heyətinin yekdil qərarına əsasən “Future Fem”, “Start Her” və “Robo Girls” layihələri qalib elan olunub.",
+          "“Future Fem” layihəsi qadınların sahibkarlıq, innovasiya və liderlik sahəsində praktiki bilik və bacarıqlarını artırmağı... hədəfləyir."
+        ]
+      },
+      {
+        "name": "Start Her",
+        "org_type": "Layihə",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Münsiflər heyətinin yekdil qərarına əsasən “Future Fem”, “Start Her” və “Robo Girls” layihələri qalib elan olunub.",
+          "“Start Her” layihəsi çərçivəsində Quba rayonu və ətraf kəndlərdən 20 gənc qıza startap və sahibkarlıq, eləcə də liderlik bacarıqlarının inkişaf etdirilməsi üçün 3 ay ərzində təlimlər təşkil olunacaq."
+        ]
+      },
+      {
+        "name": "Robo Girls",
+        "org_type": "Layihə",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Münsiflər heyətinin yekdil qərarına əsasən “Future Fem”, “Start Her” və “Robo Girls” layihələri qalib elan olunub.",
+          "“Robo Girls” layihəsinin məqsədi Beyləqan və ətraf kəndlərdə təhsil alan qızların robototexnika və texnologiyalara marağını gücləndirmək... töhfə verməkdir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Quba rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "“Start Her” layihəsi çərçivəsində Quba rayonu və ətraf kəndlərdən 20 gənc qıza startap və sahibkarlıq, eləcə də liderlik bacarıqlarının inkişaf etdirilməsi üçün 3 ay ərzində təlimlər təşkil olunacaq."
+        ]
+      },
+      {
+        "name": "Beyləqan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "“Robo Girls” layihəsinin məqsədi Beyləqan və ətraf kəndlərdə təhsil alan qızların robototexnika və texnologiyalara marağını gücləndirmək, eləcə də yeni nəsil qadın İT və süni intellekt mütəxəssislərinin yetişdirilməsinə töhfə verməkdir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Sosial layihə müsabiqəsinin qaliblərinin elan edilməsi",
+      "description": "“Azercell Telekom” MMC “Həyatı daha dolğun edirik: qadınlara dəstək proqramı” müsabiqəsinin qaliblərini (“Future Fem”, “Start Her”, “Robo Girls”) elan edib və layihələrin reallaşdırılması üçün 30.000 AZN vəsait ayırıb.",
+      "date": null,
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azercell Telekom MMC",
+        "Future Fem",
+        "Start Her",
+        "Robo Girls"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Şirkət “Həyatı daha dolğun edirik: qadınlara dəstək proqramı”müsabiqəsinin qaliblərini elan edib.",
+        "Münsiflər heyətinin yekdil qərarına əsasən “Future Fem”, “Start Her” və “Robo Girls” layihələri qalib elan olunub.",
+        "Təşəbbüslərin reallaşdırılmasına dəstək məqsədilə Azercell ümumilikdə 30.000 AZN vəsait ayırıb."
+      ]
+    },
+    {
+      "event_type": "“Future Fem” layihəsinin fəaliyyəti",
+      "description": "Qadınların sahibkarlıq, innovasiya və liderlik sahəsində praktiki bilik və bacarıqlarını artırmaq, mentorluq imkanları yaratmaq məqsədi daşıyan layihə.",
+      "date": null,
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "Future Fem",
+        "Azercell Telekom MMC"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "“Future Fem” layihəsi qadınların sahibkarlıq, innovasiya və liderlik sahəsində praktiki bilik və bacarıqlarını artırmağı... hədəfləyir.",
+        "Eyni zamanda, qadın liderlər və texnologiya mütəxəssisləri ilə mentorluq imkanları yaradır."
+      ]
+    },
+    {
+      "event_type": "“Start Her” təlim proqramı və hakaton",
+      "description": "Quba rayonu və ətraf kəndlərdən 20 gənc qıza 3 ay ərzində startap və sahibkarlıq təlimlərinin keçirilməsi və yekunda hakatonun təşkili.",
+      "date": null,
+      "location": "Quba",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Start Her",
+        "Azercell Telekom MMC"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "“Start Her” layihəsi çərçivəsində Quba rayonu və ətraf kəndlərdən 20 gənc qıza startap və sahibkarlıq, eləcə də liderlik bacarıqlarının inkişaf etdirilməsi üçün 3 ay ərzində təlimlər təşkil olunacaq.",
+        "Təlim proqramının sonunda qızların qazandıqları bilikləri və ideyalarını nümayiş etdirmələri üçün hakaton keçiriləcək."
+      ]
+    },
+    {
+      "event_type": "“Robo Girls” layihəsinin fəaliyyəti",
+      "description": "Beyləqan və ətraf kəndlərdə qızların robototexnika və texnologiyalara marağını gücləndirmək üçün nəzərdə tutulan tədbirlər.",
+      "date": null,
+      "location": "Beyləqan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Robo Girls",
+        "Azercell Telekom MMC"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "“Robo Girls” layihəsinin məqsədi Beyləqan və ətraf kəndlərdə təhsil alan qızların robototexnika və texnologiyalara marağını gücləndirmək... töhfə verməkdir."
+      ]
+    }
+  ],
+  "risks": []
+}

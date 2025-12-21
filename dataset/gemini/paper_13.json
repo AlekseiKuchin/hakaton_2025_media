@@ -1,0 +1,105 @@
+{
+  "article_id": 13,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/azpromo-100-den-cox-turk-sirketi-qarabag-ve-serqi-zengezurdaki-islerde-istirak-ucun-muraciet-edib",
+  "title": "AZPROMO: 100-dən çox türk şirkəti Qarabağ və Şərqi Zəngəzurdakı işlərdə iştirak üçün müraciət edib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Tural Hacılı",
+        "position": "İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini",
+        "role_in_story": "Mətbuat konfransında məlumat verən rəsmi şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bunu İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "AZPROMO",
+        "org_type": "İxracın və İnvestisiyaların Təşviqi Agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bunu İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      },
+      {
+        "name": "Türk şirkətləri",
+        "org_type": "Özəl şirkətlər",
+        "country": "Türkiyə",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İndiyə qədər 100-dən çox Türkiyə şirkəti Qarabağ və Şərqi Zəngəzurda həyata keçirilən işlərdə iştirak üçün müraciət edib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Qarabağ",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "İndiyə qədər 100-dən çox Türkiyə şirkəti Qarabağ və Şərqi Zəngəzurda həyata keçirilən işlərdə iştirak üçün müraciət edib."
+        ]
+      },
+      {
+        "name": "Şərqi Zəngəzur",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "İndiyə qədər 100-dən çox Türkiyə şirkəti Qarabağ və Şərqi Zəngəzurda həyata keçirilən işlərdə iştirak üçün müraciət edib."
+        ]
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Tural Hacılı Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      },
+      {
+        "name": "İstanbul",
+        "country": "Türkiyə",
+        "evidence_sentences": [
+          "Bildiyiniz kimi, Azərbaycanın Türkiyənin İstanbul şəhərində ticarət nümayəndəsi fəaliyyət göstərir"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Forum",
+      "description": "II Azərbaycan-Türkiyə İnvestisiya Forumu",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [
+        "Tural Hacılı"
+      ],
+      "participants_organizations": [
+        "AZPROMO",
+        "Türk şirkətləri"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Tural Hacılı Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+      ]
+    },
+    {
+      "event_type": "Müraciət",
+      "description": "100-dən çox Türkiyə şirkətinin Qarabağ və Şərqi Zəngəzurda işlərdə iştirak üçün müraciət etməsi",
+      "date": null,
+      "location": "Qarabağ, Şərqi Zəngəzur",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Türk şirkətləri"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "İndiyə qədər 100-dən çox Türkiyə şirkəti Qarabağ və Şərqi Zəngəzurda həyata keçirilən işlərdə iştirak üçün müraciət edib."
+      ]
+    }
+  ],
+  "risks": []
+}

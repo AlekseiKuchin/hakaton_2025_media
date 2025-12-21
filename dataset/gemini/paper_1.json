@@ -1,0 +1,90 @@
+{
+  "article_id": 1,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/reqemsal-iqtisadiyyatin-inkisafina-dair-2026-2029-cu-iller-ucun-strategiya-tesdiqlenib",
+  "title": "Azərbaycanda \"Rəqəmsal iqtisadiyyatın inkişafına dair 2026–2029-cu illər üçün Strategiya\" təsdiqlənib",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Prezident",
+        "role_in_story": "Strategiyanın təsdiq edilməsi haqqında sərəncam imzalayıb",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyev \"Rəqəmsal iqtisadiyyatın inkişafına dair 2026–2029-cu illər üçün Strategiya\"nın təsdiq edilməsi haqqında sərəncam imzalayıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Nazirlər Kabineti",
+        "org_type": "Dövlət orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Nazirlər Kabineti Strategiyada nəzərdə tutulmuş tədbirlərin əlaqələndirilməsini və icrasına nəzarəti həyata keçirməli..."
+        ]
+      },
+      {
+        "name": "İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Strategiyada nəzərdə tutulmuş tədbirlərin icrasının monitorinqi və qiymətləndirilməsini Nazirlər Kabinetinin sifarişi əsasında İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi həyata keçirəcək."
+        ]
+      },
+      {
+        "name": "Maliyyə Nazirliyi",
+        "org_type": "Nazirlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Maliyyə Nazirliyi və İqtisadiyyat Nazirliyi Strategiyada nəzərdə tutulmuş tədbirlərin maliyyələşdirilməsi məqsədilə hər il dövlət büdcəsi layihəsinin tərtibi prosesində zəruri maliyyə vəsaitinin nəzərdə tutulması üçün müvafiq tədbirlər görməlidir."
+        ]
+      },
+      {
+        "name": "İqtisadiyyat Nazirliyi",
+        "org_type": "Nazirlik",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Maliyyə Nazirliyi və İqtisadiyyat Nazirliyi Strategiyada nəzərdə tutulmuş tədbirlərin maliyyələşdirilməsi məqsədilə hər il dövlət büdcəsi layihəsinin tərtibi prosesində zəruri maliyyə vəsaitinin nəzərdə tutulması üçün müvafiq tədbirlər görməlidir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanda \"Rəqəmsal iqtisadiyyatın inkişafına dair 2026–2029-cu illər üçün Strategiya\" təsdiqlənib"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Sərəncam imzalanması",
+      "description": "\"Rəqəmsal iqtisadiyyatın inkişafına dair 2026–2029-cu illər üçün Strategiya\"nın təsdiq edilməsi",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Nazirlər Kabineti",
+        "İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi",
+        "Maliyyə Nazirliyi",
+        "İqtisadiyyat Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Prezident İlham Əliyev \"Rəqəmsal iqtisadiyyatın inkişafına dair 2026–2029-cu illər üçün Strategiya\"nın təsdiq edilməsi haqqında sərəncam imzalayıb."
+      ]
+    }
+  ],
+  "risks": []
+}

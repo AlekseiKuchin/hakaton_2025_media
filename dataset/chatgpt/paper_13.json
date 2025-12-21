@@ -1,0 +1,136 @@
+{
+  "article_id": 13,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/azpromo-100-den-cox-turk-sirketi-qarabag-ve-serqi-zengezurdaki-islerde-istirak-ucun-muraciet-edib",
+  "title": "AZPROMO: 100-dən çox türk şirkəti Qarabağ və Şərqi Zəngəzurdakı işlərdə iştirak üçün müraciət edib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Tural Hacılı",
+        "position": "İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini",
+        "role_in_story": "II Azərbaycan-Türkiyə İnvestisiya Forumuna dair Bakıda keçirilən mətbuat konfransında Qarabağ və Şərqi Zəngəzurda həyata keçirilən işlərdə türk şirkətlərinin iştirakına dair məlumat verən rəsmi şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO)",
+        "org_type": "dövlət agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      },
+      {
+        "name": "Azərbaycanın Türkiyənin İstanbul şəhərində ticarət nümayəndəsi",
+        "org_type": "ticarət nümayəndəliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bildiyiniz kimi, Azərbaycanın Türkiyənin İstanbul şəhərində ticarət nümayəndəsi fəaliyyət göstərir və aktiv şəkildə türk iş adamlarının ölkəmizə səfərlərini təşkil edir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Qarabağ",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "İndiyə qədər 100-dən çox Türkiyə şirkəti Qarabağ və Şərqi Zəngəzurda həyata keçirilən işlərdə iştirak üçün müraciət edib."
+        ]
+      },
+      {
+        "name": "Şərqi Zəngəzur",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "İndiyə qədər 100-dən çox Türkiyə şirkəti Qarabağ və Şərqi Zəngəzurda həyata keçirilən işlərdə iştirak üçün müraciət edib."
+        ]
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "xəbər verir ki, bunu İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycan ərazilərinin işğaldan azad olunmasından sonra türk şirkətlərinin bərpa və yenidənqurma işlərində böyük aktivliyini görürük."
+        ]
+      },
+      {
+        "name": "Türkiyə",
+        "country": "Türkiyə",
+        "evidence_sentences": [
+          "İndiyə qədər 100-dən çox Türkiyə şirkəti Qarabağ və Şərqi Zəngəzurda həyata keçirilən işlərdə iştirak üçün müraciət edib."
+        ]
+      },
+      {
+        "name": "İstanbul",
+        "country": "Türkiyə",
+        "evidence_sentences": [
+          "Bildiyiniz kimi, Azərbaycanın Türkiyənin İstanbul şəhərində ticarət nümayəndəsi fəaliyyət göstərir və aktiv şəkildə türk iş adamlarının ölkəmizə səfərlərini təşkil edir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "biznes_müraciəti",
+      "description": "İndiyə qədər 100-dən çox Türkiyə şirkəti Qarabağ və Şərqi Zəngəzurda həyata keçirilən bərpa və yenidənqurma işlərində iştirak etmək üçün müraciət edib.",
+      "date": null,
+      "location": "Qarabağ və Şərqi Zəngəzur",
+      "participants_persons": [],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "İndiyə qədər 100-dən çox Türkiyə şirkəti Qarabağ və Şərqi Zəngəzurda həyata keçirilən işlərdə iştirak üçün müraciət edib."
+      ]
+    },
+    {
+      "event_type": "mətbuat_konfransı",
+      "description": "Bakıda II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfransı keçirilib və Tural Hacılı burada türk şirkətlərinin Qarabağ və Şərqi Zəngəzurdakı işlərə marağı barədə danışıb.",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [
+        "Tural Hacılı"
+      ],
+      "participants_organizations": [
+        "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "xəbər verir ki, bunu İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+      ]
+    },
+    {
+      "event_type": "biznes_səfərləri",
+      "description": "Azərbaycanın Türkiyənin İstanbul şəhərində ticarət nümayəndəsi və aidiyyəti qurumlar türk iş adamlarının Azərbaycana səfərlərini, nümayəndə heyətlərinin qəbulu və iqtisadi zonalara səfərlərini təşkil edir.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Tural Hacılı"
+      ],
+      "participants_organizations": [
+        "Azərbaycanın Türkiyənin İstanbul şəhərində ticarət nümayəndəsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "\"Azərbaycan ərazilərinin işğaldan azad olunmasından sonra türk şirkətlərinin bərpa və yenidənqurma işlərində böyük aktivliyini görürük.",
+        "Bildiyiniz kimi, Azərbaycanın Türkiyənin İstanbul şəhərində ticarət nümayəndəsi fəaliyyət göstərir və aktiv şəkildə türk iş adamlarının ölkəmizə səfərlərini təşkil edir.",
+        "Demək olar ki, hər ay bir neçə nümayəndə heyəti qəbul edirik, imkanlarla tanış edirik.",
+        "Sahibkarların aidiyyatı sahələrdə həmkarları ilə görüşlərini təşkil edirik.",
+        "​Eyni zamanda, investisiya forumu çərçivəsində Azərbaycana gələn türk iş adamlarının iqtisadi zonalara səfərləri təşkil olunacaq və oradakı imkanlarla tanış ediləcəklər\", - deyə o qeyd edib."
+      ]
+    }
+  ],
+  "risks": []
+}

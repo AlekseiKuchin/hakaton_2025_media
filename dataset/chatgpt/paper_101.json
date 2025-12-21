@@ -1,0 +1,134 @@
+{
+  "article_id": 101,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208032852260-Mehkumun-anasi-cezachekme-muessisesine-telefon-kechirmeye-cehd-etdi",
+  "title": "Məhkumun anası cəzaçəkmə müəssisəsinə telefon keçirməyə cəhd etdi",
+  "entities": {
+    "persons": [
+      {
+        "name": "Məhkumun anası",
+        "position": null,
+        "role_in_story": "Məhkumla qısamüddətli görüş zamanı əl çantasında gizlədilmiş mobil telefonu cəzaçəkmə müəssisəsinə keçirməyə cəhd edən şəxs",
+        "risk_types": [
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Bildirilib ki, məhkumla qısamüddətli görüşə gəlmiş anasının üzərinə və əşyalarına baxış keçirilən zaman ona məxsus əl çantasının gizli saxlanc yerində gizlədilmiş, daxilində danışıq kartı olan 1 ədəd “Samsung” markalı mobil telefon aparatı aşkar olunub.",
+          "Cəzaçəkmə müəssisələrində və ya istintaq təcridxanalarında saxlanılan şəxslərə qadağan olunmuş əşyaların verilməsi və ya ötürülməsinin cinayət məsuliyyətinə səbəb olduğu bir daha vətəndaşların diqqətinə çatdırılır."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Ədliyyə Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu barədə Ədliyyə Nazirliyi məlumat yayıb."
+        ]
+      },
+      {
+        "name": "Ədliyyə Nazirliyinin Penitensiar xidməti",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Ədliyyə Nazirliyinin Penitensiar xidmətinin əməliyyat aparatının əməliyyat-axtarış tədbirləri nəticəsində 11 saylı cəzaçəkmə müəssisəsinə mobil telefon keçirilməsinin qarşısı alınıb."
+        ]
+      },
+      {
+        "name": "11 saylı cəzaçəkmə müəssisəsi",
+        "org_type": "cəzaçəkmə müəssisəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Ədliyyə Nazirliyinin Penitensiar xidmətinin əməliyyat aparatının əməliyyat-axtarış tədbirləri nəticəsində 11 saylı cəzaçəkmə müəssisəsinə mobil telefon keçirilməsinin qarşısı alınıb."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu barədə Ədliyyə Nazirliyi məlumat yayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "11 saylı cəzaçəkmə müəssisəsi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Ədliyyə Nazirliyinin Penitensiar xidmətinin əməliyyat aparatının əməliyyat-axtarış tədbirləri nəticəsində 11 saylı cəzaçəkmə müəssisəsinə mobil telefon keçirilməsinin qarşısı alınıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "qanunsuz əşya keçirmə cəhdi",
+      "description": "Məhkumun anası 11 saylı cəzaçəkmə müəssisəsində məhkumla qısamüddətli görüş zamanı əl çantasının gizli saxlanc yerində gizlədilmiş, daxilində danışıq kartı olan “Samsung” markalı mobil telefonu müəssisəyə keçirməyə cəhd edib, lakin Penitensiar xidmətin əməliyyat-axtarış tədbirləri nəticəsində bu cəhdin qarşısı alınıb.",
+      "date": null,
+      "location": "11 saylı cəzaçəkmə müəssisəsi",
+      "participants_persons": [
+        "Məhkumun anası"
+      ],
+      "participants_organizations": [
+        "Ədliyyə Nazirliyinin Penitensiar xidməti",
+        "Ədliyyə Nazirliyi"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Ədliyyə Nazirliyinin Penitensiar xidmətinin əməliyyat aparatının əməliyyat-axtarış tədbirləri nəticəsində 11 saylı cəzaçəkmə müəssisəsinə mobil telefon keçirilməsinin qarşısı alınıb.",
+        "Bildirilib ki, məhkumla qısamüddətli görüşə gəlmiş anasının üzərinə və əşyalarına baxış keçirilən zaman ona məxsus əl çantasının gizli saxlanc yerində gizlədilmiş, daxilində danışıq kartı olan 1 ədəd “Samsung” markalı mobil telefon aparatı aşkar olunub."
+      ]
+    },
+    {
+      "event_type": "araşdırmanın başlanması",
+      "description": "Mobil telefonun cəzaçəkmə müəssisəsinə keçirilməsinə cəhd faktı ilə bağlı araşdırma aparılır və belə halların cinayət məsuliyyəti doğurduğu barədə vətəndaşlara xəbərdarlıq edilir.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Ədliyyə Nazirliyi",
+        "Ədliyyə Nazirliyinin Penitensiar xidməti"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Faktla bağlı araşdırma aparılır.",
+        "Cəzaçəkmə müəssisələrində və ya istintaq təcridxanalarında saxlanılan şəxslərə qadağan olunmuş əşyaların verilməsi və ya ötürülməsinin cinayət məsuliyyətinə səbəb olduğu bir daha vətəndaşların diqqətinə çatdırılır."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Məhkumun anasının cəzaçəkmə müəssisəsinə gizli şəkildə mobil telefon keçirməyə cəhd etməsi faktı ilə bağlı araşdırma aparılır və cəzaçəkmə müəssisələrində saxlanılan şəxslərə qadağan olunmuş əşyaların verilməsinin və ya ötürülməsinin cinayət məsuliyyətinə səbəb olduğu qeyd olunur.",
+      "persons_involved": [
+        "Məhkumun anası"
+      ],
+      "organizations_involved": [
+        "Ədliyyə Nazirliyi",
+        "Ədliyyə Nazirliyinin Penitensiar xidməti",
+        "11 saylı cəzaçəkmə müəssisəsi"
+      ],
+      "events_related": [
+        "Məhkumun anasının 11 saylı cəzaçəkmə müəssisəsinə mobil telefon keçirməyə cəhd etməsi",
+        "Mobil telefonun keçirilməsi faktı ilə bağlı araşdırmanın aparılması"
+      ],
+      "evidence_sentences": [
+        "Bildirilib ki, məhkumla qısamüddətli görüşə gəlmiş anasının üzərinə və əşyalarına baxış keçirilən zaman ona məxsus əl çantasının gizli saxlanc yerində gizlədilmiş, daxilində danışıq kartı olan 1 ədəd “Samsung” markalı mobil telefon aparatı aşkar olunub.",
+        "Faktla bağlı araşdırma aparılır.",
+        "Cəzaçəkmə müəssisələrində və ya istintaq təcridxanalarında saxlanılan şəxslərə qadağan olunmuş əşyaların verilməsi və ya ötürülməsinin cinayət məsuliyyətinə səbəb olduğu bir daha vətəndaşların diqqətinə çatdırılır."
+      ]
+    }
+  ]
+}

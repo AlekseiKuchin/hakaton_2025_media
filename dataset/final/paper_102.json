@@ -1,0 +1,126 @@
+{
+  "article_id": 102,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208111635961-CityNet-MilliNet-2025-musabiqesinin-esas-terefdashidir",
+  "title": "“CityNet” “MilliNet 2025” müsabiqəsinin əsas tərəfdaşıdır",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "CityNet",
+        "org_type": "internet provayderi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Ölkənin aparıcı internet provayderi “CityNet” Milli İnternet Mükafatı –“MilliNet 2025” müsabiqəsinin əsas tərəfdaşıdır.",
+          "Azərbaycanın aparıcı internet provayderi olan “CityNet” (ticarət nişanı “Uninet” MMC-yə məxsusdur) yüksəksürətli sabit internet, telefon xətti və rəqəmsal TV xidmətləri təqdim edir."
+        ]
+      },
+      {
+        "name": "Uninet MMC",
+        "org_type": "MMC",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycanın aparıcı internet provayderi olan “CityNet” (ticarət nişanı “Uninet” MMC-yə məxsusdur)...",
+          "“Uninet” MMC müxtəlif ölkələrdə enerji, telekommunikasiya, yüksək texnologiyalar və tikinti sahələrində fəaliyyət göstərən \"NEQSOL Holding\" beynəlxalq şirkətlər qrupunun tərkibində olan “Azerconnect Group”a daxildir."
+        ]
+      },
+      {
+        "name": "NEQSOL Holding",
+        "org_type": "beynəlxalq şirkətlər qrupu",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Uninet” MMC müxtəlif ölkələrdə enerji, telekommunikasiya, yüksək texnologiyalar və tikinti sahələrində fəaliyyət göstərən \"NEQSOL Holding\" beynəlxalq şirkətlər qrupunun tərkibində olan “Azerconnect Group”a daxildir."
+        ]
+      },
+      {
+        "name": "Azerconnect Group",
+        "org_type": "şirkətlər qrupu",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Uninet” MMC ... \"NEQSOL Holding\" beynəlxalq şirkətlər qrupunun tərkibində olan “Azerconnect Group”a daxildir."
+        ]
+      },
+      {
+        "name": "Azərbaycan İnternet Forumu",
+        "org_type": "ictimai təşkilat",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan İnternet Forumu tərəfindən təsis edilən “MilliNet” müsabiqəsinin final mərhələsi və qaliblərin mükafatlandırılma mərasimi 15 dekabr tarixində keçiriləcək."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Əməkdaşlıq sayəsində “CityNet” ölkədə ən yaxşı rəqəmsal resursların üzə çıxarılması, rəqəmsal sektorda rəqabətli mühitin təşviqi və Azərbaycanda rəqəmsal sahənin inkişafı prosesinə öz töhfəsini verir."
+        ]
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "“CityNet” Bakı şəhəri ilə yanaşı, Azərbaycanın müxtəlif bölgələrində geniş xidmət şəbəkəsinə malikdir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "tərəfdaşlıq",
+      "description": "“CityNet” Milli İnternet Mükafatı – “MilliNet 2025” müsabiqəsinin əsas tərəfdaşı olub.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "CityNet",
+        "MilliNet",
+        "Azərbaycan İnternet Forumu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Ölkənin aparıcı internet provayderi “CityNet” Milli İnternet Mükafatı –“MilliNet 2025” müsabiqəsinin əsas tərəfdaşıdır.",
+        "Qeyd edək ki, “CityNet” “MilliNet” kimi müsabiqələrin tərəfdaşı olmaqla yerli startapların tanıdılması və IT sahəsində fəaliyyət göstərən istedadlı gənclərin peşəkar inkişafına dəstək olur."
+      ]
+    },
+    {
+      "event_type": "müsabiqə mərhələsi",
+      "description": "“MilliNet 2025” müsabiqəsinə 14 nominasiya üzrə 179 rəqəmsal resurs təqdim edilib, onlardan qaydalara uyğun olan 148 resurs 1-ci mərhələ üzrə səsvermədə iştirak hüququ qazanıb.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "MilliNet"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "“Millinet 2025” müsabiqəsinə 14 nominasiya üzrə ümumilikdə 179 rəqəmsal resurs təqdim edilib və onlardan qaydalara uyğun olan 148 resurs 1-ci mərhələ üzrə səsvermədə iştirak hüququ qazanıb.",
+        "“İlin rəqəmsal siması” xüsusi nominasiyasına isə 7 namizəd irəli sürülüb."
+      ]
+    },
+    {
+      "event_type": "mükafatlandırma mərasimi",
+      "description": "Azərbaycan İnternet Forumu tərəfindən təsis edilən “MilliNet” müsabiqəsinin final mərhələsi və qaliblərin mükafatlandırılma mərasimi keçiriləcək.",
+      "date": "15 dekabr",
+      "location": null,
+      "participants_persons": [],
+      "participants_organizations": [
+        "MilliNet",
+        "Azərbaycan İnternet Forumu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Azərbaycan İnternet Forumu tərəfindən təsis edilən “MilliNet” müsabiqəsinin final mərhələsi və qaliblərin mükafatlandırılma mərasimi 15 dekabr tarixində keçiriləcək."
+      ]
+    }
+  ],
+  "risks": []
+}

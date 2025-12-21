@@ -1,0 +1,105 @@
+{
+  "article_id": 13,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/azpromo-100-den-cox-turk-sirketi-qarabag-ve-serqi-zengezurdaki-islerde-istirak-ucun-muraciet-edib",
+  "title": "AZPROMO: 100-dən çox türk şirkəti Qarabağ və Şərqi Zəngəzurdakı işlərdə iştirak üçün müraciət edib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Tural Hacılı",
+        "position": "İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini",
+        "role_in_story": "Mətbuat konfransında məlumat verən rəsmi şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO)",
+        "org_type": "dövlət agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      },
+      {
+        "name": "Azərbaycanın İstanbuldakı ticarət nümayəndəliyi",
+        "org_type": "ticarət nümayəndəliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bildiyiniz kimi, Azərbaycanın Türkiyənin İstanbul şəhərində ticarət nümayəndəsi fəaliyyət göstərir və aktiv şəkildə türk iş adamlarının ölkəmizə səfərlərini təşkil edir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Qarabağ",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "İndiyə qədər 100-dən çox Türkiyə şirkəti Qarabağ və Şərqi Zəngəzurda həyata keçirilən işlərdə iştirak üçün müraciət edib."
+        ]
+      },
+      {
+        "name": "Şərqi Zəngəzur",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "İndiyə qədər 100-dən çox Türkiyə şirkəti Qarabağ və Şərqi Zəngəzurda həyata keçirilən işlərdə iştirak üçün müraciət edib."
+        ]
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "xəbər verir ki, bunu İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+        ]
+      },
+      {
+        "name": "İstanbul",
+        "country": "Türkiyə",
+        "evidence_sentences": [
+          "Bildiyiniz kimi, Azərbaycanın Türkiyənin İstanbul şəhərində ticarət nümayəndəsi fəaliyyət göstərir"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "biznes_müraciəti",
+      "description": "100-dən çox Türkiyə şirkətinin Qarabağ və Şərqi Zəngəzurda bərpa və yenidənqurma işlərində iştirak üçün müraciət etməsi",
+      "date": null,
+      "location": "Qarabağ və Şərqi Zəngəzur",
+      "participants_persons": [],
+      "participants_organizations": [
+        "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "İndiyə qədər 100-dən çox Türkiyə şirkəti Qarabağ və Şərqi Zəngəzurda həyata keçirilən işlərdə iştirak üçün müraciət edib.",
+        "Azərbaycan ərazilərinin işğaldan azad olunmasından sonra türk şirkətlərinin bərpa və yenidənqurma işlərində böyük aktivliyini görürük."
+      ]
+    },
+    {
+      "event_type": "investisiya_forumu",
+      "description": "II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfransı",
+      "date": null,
+      "location": "Bakı",
+      "participants_persons": [
+        "Tural Hacılı"
+      ],
+      "participants_organizations": [
+        "İxracın və İnvestisiyaların Təşviqi Agentliyi (AZPROMO)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "xəbər verir ki, bunu İxracın və İnvestisiyaların Təşviqi Agentliyinin (AZPROMO) icraçı direktorunun müavini Tural Hacılı Bakıda keçirilən II Azərbaycan-Türkiyə İnvestisiya Forumuna dair mətbuat konfrasında bildirib."
+      ]
+    }
+  ],
+  "risks": []
+}

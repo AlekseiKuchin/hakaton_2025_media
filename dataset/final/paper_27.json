@@ -1,0 +1,115 @@
+{
+  "article_id": 27,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128478.html",
+  "title": "Xarici təsirlərə açıq olan bütün qüvvələr qarşısında dövlətin mövqeyi dəyişməz qalacaq – Deputat",
+  "entities": {
+    "persons": [
+      {
+        "name": "Afət Həsənova",
+        "position": "Milli Məclisin deputatı",
+        "role_in_story": "Açıqlama verən deputat",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu fikirləriTrend-ə açıqlamasında Milli Məclisin deputatı Afət Həsənova deyib."
+        ]
+      },
+      {
+        "name": "Ramiz Mehdiyev",
+        "position": "uzun illər ölkədə yüksək vəzifə tutan şəxs",
+        "role_in_story": "Xarici dairələrdən maddi dəstək almaqda ittiham olunan şəxs",
+        "risk_types": [
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "Uzun illər ölkədə yüksək vəzifə tutan, siyasi proseslərdə ciddi təsir imkanları olan Ramiz Mehdiyev... xarici dairələrdən maddi dəstək alaraq ölkəmizdə hakimiyyəti qanunsuz yolla ələ keçirmək kimi məkirli planlar qurublar"
+        ]
+      },
+      {
+        "name": "Əli Kərimli",
+        "position": "AXCP sədri",
+        "role_in_story": "Xarici dairələrdən maddi dəstək almaqda ittiham olunan şəxs",
+        "risk_types": [
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "daim radikal mövqedən çıxış edən, anti-milli fikirlərlə ictimiayyət arasında çaşqınlıq yaratmağa və sabitliyi pozmağa çalışan AXCP sədri Əli Kərimli və digər bu kimi şəxslər xarici dairələrdən maddi dəstək alaraq ölkəmizdə hakimiyyəti qanunsuz yolla ələ keçirmək kimi məkirli planlar qurublar"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Milli Məclis",
+        "org_type": "dövlət orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu fikirləriTrend-ə açıqlamasında Milli Məclisin deputatı Afət Həsənova deyib."
+        ]
+      },
+      {
+        "name": "AXCP",
+        "org_type": "siyasi partiya",
+        "country": "Azərbaycan",
+        "risk_types": [
+          "criminal_ties"
+        ],
+        "evidence_sentences": [
+          "daim radikal mövqedən çıxış edən, anti-milli fikirlərlə ictimiayyət arasında çaşqınlıq yaratmağa və sabitliyi pozmağa çalışan AXCP sədri Əli Kərimli"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanın əldə etdiyi davamlı inkişaf, güclənən iqtisadi potensial və beynəlxalq arenada qazandığı yüksək nüfuz daim bəzi xarici dairələri ciddi şəkildə narahat edir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "hakimiyyəti ələ keçirmə cəhdi",
+      "description": "Ramiz Mehdiyev və Əli Kərimlinin xarici dairələrdən maddi dəstək alaraq hakimiyyəti qanunsuz yolla ələ keçirmək planları qurması və bu planların ifşa edilməsi",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Ramiz Mehdiyev",
+        "Əli Kərimli"
+      ],
+      "participants_organizations": [
+        "AXCP"
+      ],
+      "related_risk_types": [
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "Uzun illər ölkədə yüksək vəzifə tutan, siyasi proseslərdə ciddi təsir imkanları olan Ramiz Mehdiyev, həmçinin daim radikal mövqedən çıxış edən, anti-milli fikirlərlə ictimiayyət arasında çaşqınlıq yaratmağa və sabitliyi pozmağa çalışan AXCP sədri Əli Kərimli və digər bu kimi şəxslər xarici dairələrdən maddi dəstək alaraq ölkəmizdə hakimiyyəti qanunsuz yolla ələ keçirmək kimi məkirli planlar qurublar",
+        "Məlum olduğu kimi bu məkrili planlar da hər zamankı kimi iflasa uğradı, Ramiz Mehdiyev və Əli Kərimli kimilərin məkirli planları vaxtında ifşa edildi"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "criminal_ties",
+      "description": "Ramiz Mehdiyev və Əli Kərimlinin xarici dairələrdən maddi dəstək alaraq hakimiyyəti qanunsuz yolla ələ keçirmək planları qurması",
+      "persons_involved": [
+        "Ramiz Mehdiyev",
+        "Əli Kərimli"
+      ],
+      "organizations_involved": [
+        "AXCP"
+      ],
+      "events_related": [
+        "hakimiyyəti ələ keçirmə cəhdi"
+      ],
+      "evidence_sentences": [
+        "Uzun illər ölkədə yüksək vəzifə tutan, siyasi proseslərdə ciddi təsir imkanları olan Ramiz Mehdiyev, həmçinin daim radikal mövqedən çıxış edən, anti-milli fikirlərlə ictimiayyət arasında çaşqınlıq yaratmağa və sabitliyi pozmağa çalışan AXCP sədri Əli Kərimli və digər bu kimi şəxslər xarici dairələrdən maddi dəstək alaraq ölkəmizdə hakimiyyəti qanunsuz yolla ələ keçirmək kimi məkirli planlar qurublar"
+      ]
+    }
+  ]
+}

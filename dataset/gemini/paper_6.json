@@ -1,0 +1,72 @@
+{
+  "article_id": 6,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/azerbaycanda-11-ayda-249-yeni-dovlet-standarti-qebul-edilib",
+  "title": "Azərbaycanda 11 ayda 249 yeni dövlət standartı qəbul edilib",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Azərbaycan Standartlaşdırma İnstitutu (AZSTAND)",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu ilin yanvar-noyabr aylarında Prezident yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin tabeliyindəki Azərbaycan Sandartlaşdırma İnstitutu (AZSTAND) 249 yeni dövlət standartı qəbul edib."
+        ]
+      },
+      {
+        "name": "Prezident yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Bu ilin yanvar-noyabr aylarında Prezident yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin tabeliyindəki Azərbaycan Sandartlaşdırma İnstitutu (AZSTAND) 249 yeni dövlət standartı qəbul edib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanda 11 ayda 249 yeni dövlət standartı qəbul edilib"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Regulatory Update",
+      "description": "AZSTAND tərəfindən 11 ay ərzində 249 yeni dövlət standartı qəbul edilib, 84 standarta dəyişiklik edilib və 62 standart ləğv edilib.",
+      "date": "Bu ilin yanvar-noyabr aylarında",
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Standartlaşdırma İnstitutu (AZSTAND)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Bu ilin yanvar-noyabr aylarında Prezident yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin tabeliyindəki Azərbaycan Sandartlaşdırma İnstitutu (AZSTAND) 249 yeni dövlət standartı qəbul edib.",
+        "Bundan başqa, hesabat dövründə 84 dövlət standartının dövrü yoxlanılması aparılıb və ya dəyişikliklər edilib, 62 dövlət standartı ləğv edilib."
+      ]
+    },
+    {
+      "event_type": "Technical Registration",
+      "description": "Sahibkarların sifarişi əsasında 124 texniki şərt hazırlanıb və ekspertiza edilərək dövlət qeydiyyatına alınıb.",
+      "date": "Bu ilin yanvar-noyabr aylarında",
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Standartlaşdırma İnstitutu (AZSTAND)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Sahibkarların sifarişi əsasında 124 texniki şərt hazırlanıb və ekspertiza edilərək dövlət qeydiyyatına alınıb."
+      ]
+    }
+  ],
+  "risks": []
+}

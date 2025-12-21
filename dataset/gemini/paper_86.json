@@ -1,0 +1,50 @@
+{
+  "article_id": 86,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251210114434443-ABB-bu-defe-sehiyye-sektorunu-arashdirdi",
+  "title": "ABB bu dəfə səhiyyə sektorunu araşdırdı!",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "ABB",
+        "org_type": "Bank",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "ABB daha bir araşdırma-hesabatını ictimaiyyətlə bölüşüb.",
+          "Azərbaycanda bu təcrübəni ilk dəfə məhz ABB tətbiq edib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bu baxımdan Azərbaycanın səhiyyə sektorundakı vəziyyətin təhlili də çox aktualdır."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Report Publication",
+      "description": "ABB səhiyyə sektoruna həsr olunmuş yeni araşdırma-hesabatını ictimaiyyətlə bölüşüb.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "ABB"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "ABB daha bir araşdırma-hesabatını ictimaiyyətlə bölüşüb.",
+        "Bankın hazırladığı yeni hesabat səhiyyə sektoruna həsr edilib."
+      ]
+    }
+  ],
+  "risks": []
+}

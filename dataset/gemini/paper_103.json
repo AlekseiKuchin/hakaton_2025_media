@@ -1,0 +1,93 @@
+{
+  "article_id": 103,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251208110834901-Donor-qaninda-infeksiyalar-daha-erken-ashkarlanacaq-Sehiyye-Nazirliyinden-yeni-texnologiya-barede-achiqlama",
+  "title": "Donor qanında infeksiyalar daha erkən aşkarlanacaq – Səhiyyə Nazirliyindən yeni texnologiya barədə açıqlama",
+  "entities": {
+    "persons": [
+      {
+        "name": "Sevinc Məhərrəmova",
+        "position": "Səhiyyə Nazirliyi Respublika Qan Bankının Klinik-diaqnostik laboratoriyasının müdiri",
+        "role_in_story": "Donor qanının yoxlanılması prosedurları və yeni texnologiyalar barədə məlumat verir",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu və digər suallara Səhiyyə Nazirliyi Respublika Qan Bankının Klinik-diaqnostik laboratoriyasının müdiri Sevinc Məhərrəmova aydınlıq gətirir."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Səhiyyə Nazirliyi",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Səhiyyə Nazirliyi Respublika Qan Bankında donor qanı İİV (QİÇS), Hepatit B, C, sifilis infeksiyalarına qarşı seroloji və NAT üsülu ilə yoxlanılır."
+        ]
+      },
+      {
+        "name": "Respublika Qan Bankı",
+        "org_type": "Tibbi müəssisə",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Səhiyyə Nazirliyi Respublika Qan Bankında qan nümunələrinin laborator müayinəsi donor qanının təhlükəsizliyini təmin etmək məqsədilə ardıcıl və elmi əsaslara söykənən mərhələlər üzrə həyata keçirilir."
+        ]
+      },
+      {
+        "name": "Ümumdünya Səhiyyə Təşkilatı",
+        "org_type": "Beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Səhiyyə Nazirliyi Respublika Qan Bankında bu testlərin hər ikisinin tətbiqi beynəlxalq protokollara və Ümumdünya Səhiyyə Təşkilatının tövsiyələrinə uyğun şəkildə həyata keçirilir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycan Respublikasının Səhiyyə Nazirliyinin qanunvericilik aktlarına uyğun olaraq, dərhal müvafiq prosedurlar həyata keçirilir."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Implementation of Technology",
+      "description": "Respublika Qan Bankında donor qanının yoxlanılması üçün NAT (Nuklein Turşusu Testi) texnologiyasına keçid edilib.",
+      "date": null,
+      "location": "Respublika Qan Bankı",
+      "participants_persons": [
+        "Sevinc Məhərrəmova"
+      ],
+      "participants_organizations": [
+        "Respublika Qan Bankı",
+        "Səhiyyə Nazirliyi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "NAT (Nucleic Acid Testing – Nuklein Turşusu Testi) texnologiyasına keçid beynəlxalq standartlara uyğunluğun daha da gücləndirilməsinə imkan verib."
+      ]
+    },
+    {
+      "event_type": "Medical Testing",
+      "description": "Donor qanının İİV, Hepatit B, C və sifilis infeksiyalarına qarşı seroloji və NAT üsulu ilə yoxlanılması.",
+      "date": null,
+      "location": "Respublika Qan Bankı",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Respublika Qan Bankı"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Səhiyyə Nazirliyi Respublika Qan Bankında donor qanı İİV (QİÇS), Hepatit B, C, sifilis infeksiyalarına qarşı seroloji və NAT üsülu ilə yoxlanılır."
+      ]
+    }
+  ],
+  "risks": []
+}

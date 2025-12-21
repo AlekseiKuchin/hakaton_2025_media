@@ -1,0 +1,151 @@
+{
+  "article_id": 120,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251204055515728-Berdede-15-yashli-qizla-evlenen-genc-hebs-edildi",
+  "title": "Bərdədə 15 yaşlı qızla evlənən gənc həbs edildi",
+  "entities": {
+    "persons": [
+      {
+        "name": "Nihad Məmmədli",
+        "position": null,
+        "role_in_story": "Müttəhim (şərti ad)",
+        "risk_types": [
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "23 yaşlı Nihad Məmmədli (şərti) barəsindəki cinayət işinə Bərdə Rayon Məhkəməsində baxılıb.",
+          "Bərdə Rayon Məhkəməsinin bir neçə gün əvvəl çıxardığı hökmlə 23 yaşlı Nihada 1 il həbs cəzası verilib."
+        ]
+      },
+      {
+        "name": "Züleyxa",
+        "position": null,
+        "role_in_story": "Zərərçəkmiş / Yetkinlik yaşına çatmayan gəlin (şərti ad)",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Nihad 2024-cü ildə 2009-cu il təvəllüdlü Züleyxa (şərti) ilə ailə qurub."
+        ]
+      },
+      {
+        "name": "Züleyxanın valideyni",
+        "position": "Valideyn",
+        "role_in_story": "İttiham olunan tərəf (Nihad tərəfindən)",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Züleyxanın valideyni onu əvvəllər qeyri-qanuni əməyə cəlb edib və hazırda da ondan ayıraraq kafedə yanında işlətmək istəyir."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Bərdə Rayon Məhkəməsi",
+        "org_type": "Məhkəmə",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "23 yaşlı Nihad Məmmədli (şərti) barəsindəki cinayət işinə Bərdə Rayon Məhkəməsində baxılıb."
+        ]
+      },
+      {
+        "name": "“Qızıl Tac” şadlıq evi",
+        "org_type": "Şadlıq sarayı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Həmin tarixdə onların Bərdədəki “Qızıl Tac” şadlıq evində toyu keçirilib"
+        ]
+      },
+      {
+        "name": "Polis",
+        "org_type": "Hüquq-mühafizə orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Polis tərəfindən faktın üstü açılandan sonra Nihada Cinayət Məcəlləsinin 152-ci maddəsi ilə iş açılıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bərdə",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bərdədə 15 yaşlı qızla evlənən şəxs həbs edilib."
+        ]
+      },
+      {
+        "name": "Ağdam",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Ağdam rayonundan məcburi köçkün olan 23 yaşlı Nihad Məmmədli"
+        ]
+      },
+      {
+        "name": "588 saylı qəsəbə",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "rayondakı 588 saylı qəsəbədə yaşayan"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Toy mərasimi",
+      "description": "Nihad və yetkinlik yaşına çatmayan Züleyxanın toy mərasimi keçirilib.",
+      "date": "2024",
+      "location": "Bərdə, “Qızıl Tac” şadlıq evi",
+      "participants_persons": [
+        "Nihad Məmmədli",
+        "Züleyxa"
+      ],
+      "participants_organizations": [
+        "“Qızıl Tac” şadlıq evi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Həmin tarixdə onların Bərdədəki “Qızıl Tac” şadlıq evində toyu keçirilib"
+      ]
+    },
+    {
+      "event_type": "Həbs və Məhkəmə hökmü",
+      "description": "Bərdə Rayon Məhkəməsi Nihad Məmmədlini 16 yaşına çatmayan şəxslə cinsi əlaqədə olmaqda təqsirli bilərək 1 il müddətinə azadlıqdan məhrum edib.",
+      "date": "bir neçə gün əvvəl",
+      "location": "Bərdə Rayon Məhkəməsi",
+      "participants_persons": [
+        "Nihad Məmmədli"
+      ],
+      "participants_organizations": [
+        "Bərdə Rayon Məhkəməsi"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Bərdə Rayon Məhkəməsinin bir neçə gün əvvəl çıxardığı hökmlə 23 yaşlı Nihada 1 il həbs cəzası verilib.",
+        "O, məhkəmə zalındaca qandallanıb."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Nihad Məmmədli Cinayət Məcəlləsinin 152-ci maddəsi (16 yaşına çatmayan şəxslə cinsi əlaqədə olma) ilə ittiham olunub və məhkəmənin hökmü ilə 1 il müddətinə həbs edilib.",
+      "persons_involved": [
+        "Nihad Məmmədli"
+      ],
+      "organizations_involved": [
+        "Bərdə Rayon Məhkəməsi"
+      ],
+      "events_related": [
+        "Həbs və Məhkəmə hökmü"
+      ],
+      "evidence_sentences": [
+        "Polis tərəfindən faktın üstü açılandan sonra Nihada Cinayət Məcəlləsinin 152-ci (16 yaşına çatmayan şəxslə cinsi əlaqədə olma) maddəsi ilə iş açılıb.",
+        "Bərdə Rayon Məhkəməsinin bir neçə gün əvvəl çıxardığı hökmlə 23 yaşlı Nihada 1 il həbs cəzası verilib."
+      ]
+    }
+  ]
+}

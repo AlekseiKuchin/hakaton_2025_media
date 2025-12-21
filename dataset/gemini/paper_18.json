@@ -1,0 +1,170 @@
+{
+  "article_id": 18,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128568.html",
+  "title": "Azərbaycan-Slovakiya əlaqələrinin inkişafı yeni mərhələyə qədəm qoyub - Xanlar Fətiyev",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Respublikasının Prezidenti",
+        "role_in_story": "Slovakiyaya rəsmi səfər edən və ikitərəfli əlaqələri müzakirə edən dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin dekabrın 8-9-da Slovakiya Respublikasına etdiyi rəsmi səfər hər şeydən əvvəl Azərbaycanın qlobal səviyyədə malik olduğu yüksək nüfuzun növbəti təsdiqi oldu.",
+          "Slovakiya Prezidenti Peter Pelleqrininin geniş tərkibdə görüş zamanı Prezident İlham Əliyevə xitabən «Siz dostlarınızın yanına gəlmisiniz...» deməsi isə dövlətimizin başçısına göstərilən böyük ehtiramın... göstəricisidir."
+        ]
+      },
+      {
+        "name": "Peter Pelleqrini",
+        "position": "Slovakiya Prezidenti",
+        "role_in_story": "Azərbaycan Prezidentini qəbul edən və dostluq mesajları verən Slovakiya dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Slovakiya Prezidenti Peter Pelleqrininin geniş tərkibdə görüş zamanı Prezident İlham Əliyevə xitabən «Siz dostlarınızın yanına gəlmisiniz...» deməsi isə dövlətimizin başçısına göstərilən böyük ehtiramın... göstəricisidir.",
+          "Prezident Peter Pelleqrininin bildirdiyi kimi Avropa İttifaqı bu qərarı 27 üzv adından qəbul edib."
+        ]
+      },
+      {
+        "name": "Robert Fitso",
+        "position": "Slovakiyanın Baş naziri",
+        "role_in_story": "Keçən il Azərbaycana səfər edən və strateji tərəfdaşlıq sənədini imzalayan rəsmi şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Ötən ilin may ayında Slovakiyanın Baş naziri Robert Fitsonun respublikamıza rəsmi səfəri zamanı imzalanan “Azərbaycan Respublikası ilə Slovakiya Respublikası arasında strateji tərəfdaşlığın yaradılması haqqında Birgə Bəyannamə”də əks olunan məsələlər hər iki tərəfin siyasi iradəsinin təzahürü olmaqla, əməkdaşlığın perspektivlərini müəyyən edir."
+        ]
+      },
+      {
+        "name": "Xanlar Fətiyev",
+        "position": null,
+        "role_in_story": "Məqalənin müəllifi (başlıqda qeyd olunub)",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan-Slovakiya əlaqələrinin inkişafı yeni mərhələyə qədəm qoyub - Xanlar Fətiyev"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Avropa İttifaqı",
+        "org_type": "Beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycan Avropa İttifaqının əksər üzvləri ilə sıx siyasi-iqtisadi tərəfdaşlığa malikdir.",
+          "Məlumdur ki, Avropa İttifaqı Rusiya qazının Slovakiyaya idxalını tam qadağan etmək qərarına gəlib."
+        ]
+      },
+      {
+        "name": "Slovakiya şirkətləri",
+        "org_type": "Kommersiya şirkətləri",
+        "country": "Slovakiya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Onu da qeyd edək ki, işğaldan azad edilmiş ərazilərimizdə aparılan bərpa işlərində Slovakiya şirkətləri də iştirak edirlər.",
+          "Həmin şirkətlər Ağdam rayonunun Baş Qərvənd kəndinin “ağıllı kənd” konsepsiyası əsasında yenidən qurulmasında iştirak edirlər."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Slovakiya",
+        "country": "Slovakiya",
+        "evidence_sentences": [
+          "Prezident İlham Əliyevin dekabrın 8-9-da Slovakiya Respublikasına etdiyi rəsmi səfər hər şeydən əvvəl Azərbaycanın qlobal səviyyədə malik olduğu yüksək nüfuzun növbəti təsdiqi oldu."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycan Avropa İttifaqının əksər üzvləri ilə sıx siyasi-iqtisadi tərəfdaşlığa malikdir."
+        ]
+      },
+      {
+        "name": "Bratislava",
+        "country": "Slovakiya",
+        "evidence_sentences": [
+          "Dövlətimizin başçısının Bratislavada keçirdiyi görüşlərdə müzakirə olunan məsələlər yenidən formalaşmaqda olan geosiyasi nizamda Azərbaycanın aparıcı roluna bir daha aydınlıq gətirdi."
+        ]
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "2021-ci ildə Bakıda imzalanmış “Azərbaycan Respublikası Hökuməti ilə Slovakiya Respublikası Hökuməti arasında iqtisadi əməkdaşlıq haqqında Saziş..."
+        ]
+      },
+      {
+        "name": "Ağdam rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Həmin şirkətlər Ağdam rayonunun Baş Qərvənd kəndinin “ağıllı kənd” konsepsiyası əsasında yenidən qurulmasında iştirak edirlər."
+        ]
+      },
+      {
+        "name": "Baş Qərvənd kəndi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Həmin şirkətlər Ağdam rayonunun Baş Qərvənd kəndinin “ağıllı kənd” konsepsiyası əsasında yenidən qurulmasında iştirak edirlər."
+        ]
+      },
+      {
+        "name": "Rusiya",
+        "country": "Rusiya",
+        "evidence_sentences": [
+          "Məlumdur ki, Avropa İttifaqı Rusiya qazının Slovakiyaya idxalını tam qadağan etmək qərarına gəlib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Official Visit",
+      "description": "Prezident İlham Əliyevin Slovakiyaya rəsmi səfəri",
+      "date": "8-9 dekabr",
+      "location": "Slovakiya, Bratislava",
+      "participants_persons": [
+        "İlham Əliyev",
+        "Peter Pelleqrini"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Prezident İlham Əliyevin dekabrın 8-9-da Slovakiya Respublikasına etdiyi rəsmi səfər hər şeydən əvvəl Azərbaycanın qlobal səviyyədə malik olduğu yüksək nüfuzun növbəti təsdiqi oldu."
+      ]
+    },
+    {
+      "event_type": "Agreement Signing",
+      "description": "Azərbaycan və Slovakiya arasında strateji tərəfdaşlığın yaradılması haqqında Birgə Bəyannamənin imzalanması",
+      "date": "Ötən ilin may ayı",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "İlham Əliyev",
+        "Robert Fitso"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Ötən ilin may ayında Slovakiyanın Baş naziri Robert Fitsonun respublikamıza rəsmi səfəri zamanı imzalanan “Azərbaycan Respublikası ilə Slovakiya Respublikası arasında strateji tərəfdaşlığın yaradılması haqqında Birgə Bəyannamə”..."
+      ]
+    },
+    {
+      "event_type": "Reconstruction Project",
+      "description": "Slovakiya şirkətlərinin Ağdam rayonunun Baş Qərvənd kəndinin yenidən qurulmasında iştirakı",
+      "date": null,
+      "location": "Ağdam rayonu, Baş Qərvənd kəndi",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Slovakiya şirkətləri"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Həmin şirkətlər Ağdam rayonunun Baş Qərvənd kəndinin “ağıllı kənd” konsepsiyası əsasında yenidən qurulmasında iştirak edirlər."
+      ]
+    }
+  ],
+  "risks": []
+}

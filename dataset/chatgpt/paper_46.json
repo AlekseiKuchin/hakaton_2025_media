@@ -1,0 +1,117 @@
+{
+  "article_id": 46,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251210055148691-Yukselish-musabiqesinin-2026-ci-ilde-kechirilmesine-bir-milyon-manat-ayrilib",
+  "title": "“Yüksəliş” müsabiqəsinin 2026-cı ildə keçirilməsinə bir milyon manat ayrılıb",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Respublikasının Prezidenti",
+        "role_in_story": "“Yüksəliş” müsabiqəsi ilə bağlı vəsait ayrılması barədə Sərəncamı imzalayan şəxs",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, Prezident İlham Əliyev bu barədə Sərəncam imzalayıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Respublikasının Gənclər və İdman Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "2026-cı ildə növbəti “Yüksəliş” müsabiqəsinin keçirilməsi ilə bağlı cari işlərin görülməsi üçün Azərbaycan Respublikasının 2025-ci il dövlət büdcəsində nəzərdə tutulmuş Azərbaycan Respublikası Prezidentinin ehtiyat fondundan Azərbaycan Respublikasının Gənclər və İdman Nazirliyinə 1 000 000 (bir milyon) manat ayrılıb."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikasının Maliyyə Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Sərəncama əsasən, Azərbaycan Respublikasının Maliyyə Nazirliyi bu Sərəncamın 1-ci hissəsində nəzərdə tutulan maliyyələşməni təmin etməli..."
+        ]
+      },
+      {
+        "name": "Azərbaycan Respublikası Prezidentinin ehtiyat fondu",
+        "org_type": "dövlət fondu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "2026-cı ildə növbəti “Yüksəliş” müsabiqəsinin keçirilməsi ilə bağlı cari işlərin görülməsi üçün Azərbaycan Respublikasının 2025-ci il dövlət büdcəsində nəzərdə tutulmuş Azərbaycan Respublikası Prezidentinin ehtiyat fondundan Azərbaycan Respublikasının Gənclər və İdman Nazirliyinə 1 000 000 (bir milyon) manat ayrılıb."
+        ]
+      },
+      {
+        "name": "“Yüksəliş” müsabiqəsinin Təşkilat Komitəsi",
+        "org_type": "təşkilat komitəsi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Yüksəliş” müsabiqəsinin təsis edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 26 iyul tarixli 1354 nömrəli Sərəncamı ilə yaradılmış Təşkilat Komitəsi bu Sərəncamdan irəli gələn məsələləri həll etməlidir."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan Respublikası",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "2026-cı ildə növbəti “Yüksəliş” müsabiqəsinin keçirilməsi ilə bağlı cari işlərin görülməsi üçün Azərbaycan Respublikasının 2025-ci il dövlət büdcəsində nəzərdə tutulmuş Azərbaycan Respublikası Prezidentinin ehtiyat fondundan Azərbaycan Respublikasının Gənclər və İdman Nazirliyinə 1 000 000 (bir milyon) manat ayrılıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "maliyyə_ayrılması",
+      "description": "2026-cı ildə keçiriləcək növbəti “Yüksəliş” müsabiqəsinin cari işləri üçün Prezidentin ehtiyat fondlarından Gənclər və İdman Nazirliyinə 1 milyon manat vəsait ayrılıb.",
+      "date": "2025",
+      "location": "Azərbaycan Respublikası",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Respublikasının Gənclər və İdman Nazirliyi",
+        "Azərbaycan Respublikası Prezidentinin ehtiyat fondu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "2026-cı ildə növbəti “Yüksəliş” müsabiqəsinin keçirilməsi ilə bağlı cari işlərin görülməsi üçün Azərbaycan Respublikasının 2025-ci il dövlət büdcəsində nəzərdə tutulmuş Azərbaycan Respublikası Prezidentinin ehtiyat fondundan Azərbaycan Respublikasının Gənclər və İdman Nazirliyinə 1 000 000 (bir milyon) manat ayrılıb."
+      ]
+    },
+    {
+      "event_type": "sərəncam_imzalanması",
+      "description": "Prezident İlham Əliyev “Yüksəliş” müsabiqəsi üçün vəsait ayrılması barədə Sərəncam imzalayıb.",
+      "date": null,
+      "location": "Azərbaycan Respublikası",
+      "participants_persons": [
+        "İlham Əliyev"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "1news.azxəbər verir ki, Prezident İlham Əliyev bu barədə Sərəncam imzalayıb."
+      ]
+    },
+    {
+      "event_type": "icra_təlimatı",
+      "description": "Maliyyə Nazirliyinə maliyyələşməni təmin etmək, “Yüksəliş” müsabiqəsinin Təşkilat Komitəsinə isə Sərəncamdan irəli gələn məsələləri həll etmək tapşırılıb.",
+      "date": null,
+      "location": "Azərbaycan Respublikası",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Respublikasının Maliyyə Nazirliyi",
+        "“Yüksəliş” müsabiqəsinin Təşkilat Komitəsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Sərəncama əsasən, Azərbaycan Respublikasının Maliyyə Nazirliyi bu Sərəncamın 1-ci hissəsində nəzərdə tutulan maliyyələşməni təmin etməli, “Yüksəliş” müsabiqəsinin təsis edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 26 iyul tarixli 1354 nömrəli Sərəncamı ilə yaradılmış Təşkilat Komitəsi bu Sərəncamdan irəli gələn məsələləri həll etməlidir."
+      ]
+    }
+  ],
+  "risks": []
+}

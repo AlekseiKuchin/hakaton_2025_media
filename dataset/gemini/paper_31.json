@@ -1,0 +1,115 @@
+{
+  "article_id": 31,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128449.html",
+  "title": "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri ilə görüşüb (FOTO)",
+  "entities": {
+    "persons": [
+      {
+        "name": "Leyla Əliyeva",
+        "position": "Heydər Əliyev Fondunun vitse-prezidenti",
+        "role_in_story": "Görüş iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva Türkmənistanda keçirilən... beynəlxalq konfrans çərçivəsində dekabrın 10-da Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva ilə görüşüb."
+        ]
+      },
+      {
+        "name": "Saida Mirziyoyeva",
+        "position": "Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri",
+        "role_in_story": "Görüş iştirakçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva... Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva ilə görüşüb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Heydər Əliyev Fondu",
+        "org_type": "Fond",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva...",
+          "Heydər Əliyev Fondu ilə Özbəkistanın “Zamin” Beynəlxalq İctimai Fondunun birgə əməkdaşlığının dövlətlərimizin yüksəksəviyyəli əlaqələrinə verdiyi töhfə vurğulanıb."
+        ]
+      },
+      {
+        "name": "Özbəkistan Respublikası Prezidenti Administrasiyası",
+        "org_type": "Dövlət qurumu",
+        "country": "Özbəkistan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva ilə görüşüb."
+        ]
+      },
+      {
+        "name": "“Zamin” Beynəlxalq İctimai Fondu",
+        "org_type": "Fond",
+        "country": "Özbəkistan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Heydər Əliyev Fondu ilə Özbəkistanın “Zamin” Beynəlxalq İctimai Fondunun birgə əməkdaşlığının dövlətlərimizin yüksəksəviyyəli əlaqələrinə verdiyi töhfə vurğulanıb."
+        ]
+      },
+      {
+        "name": "Trend",
+        "org_type": "Media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Trend xəbər verir ki, görüş zamanı Azərbaycanla Özbəkistan arasında qarşılıqlı münasibətlər... vurğulanıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Türkmənistan",
+        "country": "Türkmənistan",
+        "evidence_sentences": [
+          "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva Türkmənistanda keçirilən... beynəlxalq konfrans çərçivəsində... görüşüb."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Trend xəbər verir ki, görüş zamanı Azərbaycanla Özbəkistan arasında qarşılıqlı münasibətlər... vurğulanıb."
+        ]
+      },
+      {
+        "name": "Özbəkistan",
+        "country": "Özbəkistan",
+        "evidence_sentences": [
+          "Trend xəbər verir ki, görüş zamanı Azərbaycanla Özbəkistan arasında qarşılıqlı münasibətlər... vurğulanıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Rəsmi görüş",
+      "description": "Leyla Əliyeva və Saida Mirziyoyeva arasında Türkmənistanda keçirilən beynəlxalq konfrans çərçivəsində görüş baş tutub, əməkdaşlıq məsələləri müzakirə edilib.",
+      "date": "10 dekabr",
+      "location": "Türkmənistan",
+      "participants_persons": [
+        "Leyla Əliyeva",
+        "Saida Mirziyoyeva"
+      ],
+      "participants_organizations": [
+        "Heydər Əliyev Fondu",
+        "Özbəkistan Respublikası Prezidenti Administrasiyası",
+        "“Zamin” Beynəlxalq İctimai Fondu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Heydər Əliyev Fondunun vitse-prezidenti Leyla Əliyeva... dekabrın 10-da Özbəkistan Respublikası Prezidenti Administrasiyasının rəhbəri Saida Mirziyoyeva ilə görüşüb.",
+        "Görüş zamanı Azərbaycanla Özbəkistan arasında qarşılıqlı münasibətlər... vurğulanıb."
+      ]
+    }
+  ],
+  "risks": []
+}

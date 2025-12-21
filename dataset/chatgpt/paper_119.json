@@ -1,0 +1,159 @@
+{
+  "article_id": 119,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251205124311717-Evveller-quldurluq-etdiyi-uchun-mehkum-olunmush-shexs-bu-defe-22-kq-narkotikle-saxlanilib-VIDEO",
+  "title": "Əvvəllər quldurluq etdiyi üçün məhkum olunmuş şəxs bu dəfə 22 kq narkotiklə saxlanılıb - VİDEO",
+  "entities": {
+    "persons": [
+      {
+        "name": "Etibar Həsənov",
+        "position": null,
+        "role_in_story": "Əvvəllər quldurluq cinayətinə görə məhkum olunmuş, Abşeron rayonunda 22 kq marixuana ilə saxlanılan və ölkə ərazisində narkotiklərin satışını və qanunsuz dövriyyəsini təşkil etməkdə şübhəli bilinən şəxs",
+        "risk_types": [
+          "criminal_ties",
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Əvvəllər quldurluq etdiyi üçün məhkum olunmuş şəxs bu dəfə 22 kq narkotiklə saxlanılıb.",
+          "Əməliyyat zamanı əvvəllər quldurluq cinayətinə görə məhkum olunmuş 37 yaşlı Etibar Həsənov saxlanılıb.",
+          "Ondan 22 kq tərkibinə zərərli maddələr əlavə edilmiş marixuana aşkarlanıb.",
+          "Araşdırma zamanı saxlanılan şəxsin ölkə ərazisində narkotiklərin satışını və qanunsuz dövriyyəsini təşkil etdiyi müəyyən edilib.",
+          "Faktla bağlı cinayət işi başlanılıb.",
+          "E.Həsənov barəsində məhkəmənin qərarı ilə həbs qətimkan tədbiri seçilib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Daxili İşlər Nazirliyi",
+        "org_type": "dövlət orqanı, hüquq-mühafizə orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu barədə Daxili İşlər Nazirliyinin Mətbuat xidmətindən bildirilib."
+        ]
+      },
+      {
+        "name": "DİN-in Baş Narkotiklərlə Mübarizə İdarəsi",
+        "org_type": "dövlət orqanı, hüquq-mühafizə orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "DİN-in Baş Narkotiklərlə Mübarizə İdarəsinin əməkdaşları tərəfindən həyata keçirilən növbəti əməliyyat zamanı külli miqdarda narkotik vasitənin Abşeron rayonunda qanunsuz dövriyyəyə buraxılmasının qarşısı alınıb."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azxəbər verir ki, bu barədə Daxili İşlər Nazirliyinin Mətbuat xidmətindən bildirilib."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Abşeron rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "DİN-in Baş Narkotiklərlə Mübarizə İdarəsinin əməkdaşları tərəfindən həyata keçirilən növbəti əməliyyat zamanı külli miqdarda narkotik vasitənin Abşeron rayonunda qanunsuz dövriyyəyə buraxılmasının qarşısı alınıb."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Araşdırma zamanı saxlanılan şəxsin ölkə ərazisində narkotiklərin satışını və qanunsuz dövriyyəsini təşkil etdiyi müəyyən edilib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "hüquq-mühafizə əməliyyatı",
+      "description": "DİN-in Baş Narkotiklərlə Mübarizə İdarəsinin əməkdaşları Abşeron rayonunda keçirdikləri əməliyyat zamanı külli miqdarda narkotik vasitənin qanunsuz dövriyyəyə buraxılmasının qarşısını alıb və 37 yaşlı Etibar Həsənovu 22 kq marixuana ilə saxlayıblar.",
+      "date": null,
+      "location": "Abşeron rayonu",
+      "participants_persons": [
+        "Etibar Həsənov"
+      ],
+      "participants_organizations": [
+        "DİN-in Baş Narkotiklərlə Mübarizə İdarəsi",
+        "Daxili İşlər Nazirliyi"
+      ],
+      "related_risk_types": [
+        "criminal_ties",
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "DİN-in Baş Narkotiklərlə Mübarizə İdarəsinin əməkdaşları tərəfindən həyata keçirilən növbəti əməliyyat zamanı külli miqdarda narkotik vasitənin Abşeron rayonunda qanunsuz dövriyyəyə buraxılmasının qarşısı alınıb.",
+        "Əməliyyat zamanı əvvəllər quldurluq cinayətinə görə məhkum olunmuş 37 yaşlı Etibar Həsənov saxlanılıb.",
+        "Ondan 22 kq tərkibinə zərərli maddələr əlavə edilmiş marixuana aşkarlanıb."
+      ]
+    },
+    {
+      "event_type": "cinayət işi və həbs qətimkan tədbiri",
+      "description": "Etibar Həsənov barəsində narkotiklərin qanunsuz dövriyyəsi faktı ilə bağlı cinayət işi başlanılıb və məhkəmə tərəfindən onun barəsində həbs qətimkan tədbiri seçilib.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Etibar Həsənov"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [
+        "legal_proceedings",
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "Faktla bağlı cinayət işi başlanılıb.",
+        "E.Həsənov barəsində məhkəmənin qərarı ilə həbs qətimkan tədbiri seçilib."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Etibar Həsənovun narkotiklərin satışını və qanunsuz dövriyyəsini təşkil etməsi faktı üzrə cinayət işi başlanılıb və barəsində məhkəmə tərəfindən həbs qətimkan tədbiri seçilib.",
+      "persons_involved": [
+        "Etibar Həsənov"
+      ],
+      "organizations_involved": [
+        "Daxili İşlər Nazirliyi",
+        "DİN-in Baş Narkotiklərlə Mübarizə İdarəsi"
+      ],
+      "events_related": [
+        "DİN-in Baş Narkotiklərlə Mübarizə İdarəsinin əməkdaşları Abşeron rayonunda keçirdikləri əməliyyat zamanı külli miqdarda narkotik vasitənin qanunsuz dövriyyəyə buraxılmasının qarşısını alıb və 37 yaşlı Etibar Həsənovu 22 kq marixuana ilə saxlayıblar.",
+        "Etibar Həsənov barəsində narkotiklərin qanunsuz dövriyyəsi faktı ilə bağlı cinayət işi başlanılıb və məhkəmə tərəfindən onun barəsində həbs qətimkan tədbiri seçilib."
+      ],
+      "evidence_sentences": [
+        "Araşdırma zamanı saxlanılan şəxsin ölkə ərazisində narkotiklərin satışını və qanunsuz dövriyyəsini təşkil etdiyi müəyyən edilib.",
+        "Faktla bağlı cinayət işi başlanılıb.",
+        "E.Həsənov barəsində məhkəmənin qərarı ilə həbs qətimkan tədbiri seçilib."
+      ]
+    },
+    {
+      "risk_type": "criminal_ties",
+      "description": "Etibar Həsənov əvvəllər quldurluq cinayətinə görə məhkum olunub və hazırda ölkə ərazisində narkotiklərin satışını və qanunsuz dövriyyəsini təşkil etməkdə təqsirləndirilir, üzərindən 22 kq marixuana aşkarlanıb.",
+      "persons_involved": [
+        "Etibar Həsənov"
+      ],
+      "organizations_involved": [
+        "Daxili İşlər Nazirliyi",
+        "DİN-in Baş Narkotiklərlə Mübarizə İdarəsi"
+      ],
+      "events_related": [
+        "DİN-in Baş Narkotiklərlə Mübarizə İdarəsinin əməkdaşları Abşeron rayonunda keçirdikləri əməliyyat zamanı külli miqdarda narkotik vasitənin qanunsuz dövriyyəyə buraxılmasının qarşısını alıb və 37 yaşlı Etibar Həsənovu 22 kq marixuana ilə saxlayıblar.",
+        "Etibar Həsənov barəsində narkotiklərin qanunsuz dövriyyəsi faktı ilə bağlı cinayət işi başlanılıb və məhkəmə tərəfindən onun barəsində həbs qətimkan tədbiri seçilib."
+      ],
+      "evidence_sentences": [
+        "Əvvəllər quldurluq etdiyi üçün məhkum olunmuş şəxs bu dəfə 22 kq narkotiklə saxlanılıb.",
+        "Əməliyyat zamanı əvvəllər quldurluq cinayətinə görə məhkum olunmuş 37 yaşlı Etibar Həsənov saxlanılıb.",
+        "Ondan 22 kq tərkibinə zərərli maddələr əlavə edilmiş marixuana aşkarlanıb.",
+        "Araşdırma zamanı saxlanılan şəxsin ölkə ərazisində narkotiklərin satışını və qanunsuz dövriyyəsini təşkil etdiyi müəyyən edilib."
+      ]
+    }
+  ]
+}

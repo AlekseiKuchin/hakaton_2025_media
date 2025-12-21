@@ -1,0 +1,113 @@
+{
+  "article_id": 42,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251211093948163-Namized-Seferov-baresinde-hebs-qetimkan-tedbiri-sechilib",
+  "title": "Namizəd Səfərov barəsində həbs qətimkan tədbiri seçilib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Namizəd Səfərov",
+        "position": "Vəkillər Kollegiyasının keçmiş üzvü, hüquqşünas",
+        "role_in_story": "təqsirləndirilən şəxs",
+        "risk_types": [
+          "fraud",
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Vəkillər Kollegiyasının keçmiş üzvü, hüquqşünas Namizəd Səfərov barəsində 4 ay müddətinə həbs qətimkan tədbiri seçilib.",
+          "O, vətəndaşın etibarından sui-istifadə edərək 53 min manat məbləğində pul vəsaitini ələ keçirməkdə təqsirləndirilir."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Vəkillər Kollegiyası",
+        "org_type": "peşə təşkilatı",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Vəkillər Kollegiyasının keçmiş üzvü, hüquqşünas Namizəd Səfərov barəsində 4 ay müddətinə həbs qətimkan tədbiri seçilib."
+        ]
+      },
+      {
+        "name": "Xətai Rayon Məhkəməsi",
+        "org_type": "məhkəmə",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az-ın\"Report\"a istinadən məlumatına görə, bu barədə Xətai Rayon Məhkəməsi qərar qəbul edib."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "həbs",
+      "description": "Namizəd Səfərov polis əməkdaşları tərəfindən saxlanılıb",
+      "date": "dekabrın 9-u",
+      "location": null,
+      "participants_persons": [
+        "Namizəd Səfərov"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Qeyd edək ki, N.Səfərovu dekabrın 9-u polis əməkdaşları saxlayıb."
+      ]
+    },
+    {
+      "event_type": "məhkəmə_qərarı",
+      "description": "4 ay müddətinə həbs qətimkan tədbiri seçilib",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "Namizəd Səfərov"
+      ],
+      "participants_organizations": [
+        "Xətai Rayon Məhkəməsi"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Vəkillər Kollegiyasının keçmiş üzvü, hüquqşünas Namizəd Səfərov barəsində 4 ay müddətinə həbs qətimkan tədbiri seçilib."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "fraud",
+      "description": "Vətəndaşın etibarından sui-istifadə edərək 53 min manat məbləğində pul vəsaitini ələ keçirmə",
+      "persons_involved": [
+        "Namizəd Səfərov"
+      ],
+      "organizations_involved": [],
+      "events_related": [],
+      "evidence_sentences": [
+        "O, vətəndaşın etibarından sui-istifadə edərək 53 min manat məbləğində pul vəsaitini ələ keçirməkdə təqsirləndirilir.",
+        "İttihama görə, o, işdən çıxarılan vətəndaşı yenidən vəzifəyə bərpa etdirəcəyinə inandırıb.",
+        "N.Səfərova qarşı Cinayət Məcəlləsinin 178.3.2-ci (dələduzluq-külli miqdarda ziyan vurmaqla törədildikdə) maddəsi ilə ittiham irəli sürülüb."
+      ]
+    },
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Cinayət Məcəlləsinin 178.3.2-ci maddəsi ilə ittiham və həbs qətimkan tədbiri",
+      "persons_involved": [
+        "Namizəd Səfərov"
+      ],
+      "organizations_involved": [
+        "Xətai Rayon Məhkəməsi"
+      ],
+      "events_related": [],
+      "evidence_sentences": [
+        "Vəkillər Kollegiyasının keçmiş üzvü, hüquqşünas Namizəd Səfərov barəsində 4 ay müddətinə həbs qətimkan tədbiri seçilib.",
+        "N.Səfərova qarşı Cinayət Məcəlləsinin 178.3.2-ci (dələduzluq-külli miqdarda ziyan vurmaqla törədildikdə) maddəsi ilə ittiham irəli sürülüb."
+      ]
+    }
+  ]
+}

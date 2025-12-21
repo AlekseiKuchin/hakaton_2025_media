@@ -1,0 +1,170 @@
+{
+  "article_id": 113,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251206111136708-Kartof-yukunde-gizledilen-kulli-miqdarda-dermanin-olkeye-getirilmesi-qarshisi-alinib",
+  "title": "Kartof yükündə gizlədilən külli miqdarda dərmanın ölkəyə gətirilməsi qarşısı alınıb",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Dövlət Gömrük Komitəsi",
+        "org_type": "Government",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az xəbər verir ki, bu barədə Dövlət Gömrük Komitəsi məlumat yayıb.",
+          "Dövlət Gömrük Komitəsindən bildirilib ki, dərman vasitələrinin qanunsuz yolla gömrük sərhədindən keçirilməsi insanların həyat və sağlamlığı üçün böyük təhlükə yarada bilər..."
+        ]
+      },
+      {
+        "name": "Dövlət Gömrük Komitəsinin Əməliyyat-İstintaq Baş İdarəsinin Hədəf Mərkəzi",
+        "org_type": "Government",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Dövlət Gömrük Komitəsinin Əməliyyat-İstintaq Baş İdarəsinin Hədəf Mərkəzi tərəfindən tətbiq olunan müasir risk analizləri... hesabına xüsusilə külli miqdarda dərman vasitələrinin qaçaqmalçılıq yolu ilə ölkə ərazisinə gətirilməsi cəhdinin qarşısı alınıb."
+        ]
+      },
+      {
+        "name": "Tovuz Gömrük İdarəsi",
+        "org_type": "Government",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "...Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürülüb."
+        ]
+      },
+      {
+        "name": "Qırmızı Körpü gömrük postu",
+        "org_type": "Government",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "...Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürülüb."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "Media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az xəbər verir ki, bu barədə Dövlət Gömrük Komitəsi məlumat yayıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Türkiyə Respublikası",
+        "country": "Türkiyə",
+        "evidence_sentences": [
+          "Hədəf Mərkəzinin analitik platforması tərəfindən Türkiyə Respublikasından Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması... aşkar olunub"
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Hədəf Mərkəzinin analitik platforması tərəfindən Türkiyə Respublikasından Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması... aşkar olunub"
+        ]
+      },
+      {
+        "name": "Tovuz",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürülüb."
+        ]
+      },
+      {
+        "name": "Qırmızı Körpü gömrük postu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürülüb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Qaçaqmalçılıq cəhdinin aşkarlanması",
+      "description": "Hədəf Mərkəzinin analitik platforması tərəfindən Türkiyədən Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması və yük məlumatlarında uyğunsuzluqlar aşkar olunaraq Tovuz Gömrük İdarəsinin “Qırmızı Körpü” postunda nəzarətə götürülüb.",
+      "date": null,
+      "location": "Qırmızı Körpü gömrük postu, Tovuz",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Gömrük Komitəsi",
+        "Hədəf Mərkəzi",
+        "Tovuz Gömrük İdarəsi"
+      ],
+      "related_risk_types": [
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "Hədəf Mərkəzinin analitik platforması tərəfindən Türkiyə Respublikasından Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması, yük məlumatlarında uyğunsuzluqlar aşkar olunub və Tovuz Gömrük İdarəsinin “Qırmızı Körpü” gömrük postu üzrə nəzarətə götürülüb."
+      ]
+    },
+    {
+      "event_type": "Dərman vasitələrinin müsadirəsi",
+      "description": "Gömrük nəzarəti zamanı “kartof” yükünün içərisində gizlədilən qutularda 90 adda 22 min ədəd dərman preparatı aşkar edilərək saxlanılıb.",
+      "date": null,
+      "location": "Qırmızı Körpü gömrük postu, Tovuz",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Gömrük Komitəsi"
+      ],
+      "related_risk_types": [
+        "criminal_ties"
+      ],
+      "evidence_sentences": [
+        "Mobil qrup tərəfindən həyata keçirilən gömrük nəzarəti tədbirləri zamanı “kartof” yükünün içərisində gizlədilən və qaçaqmalçılar tərəfindən nəqliyyat vasitəsindən boşaldılmağa cəhd göstərilən karton qutular saxlanılıb.",
+        "Karton qutulara keçirilən baxış zamanı, ümumilikdə 90 adda 22 min ədəd dərman preparatı aşkar edilib."
+      ]
+    },
+    {
+      "event_type": "Araşdırma",
+      "description": "Aşkar edilmiş faktla bağlı araşdırma aparılır.",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Dövlət Gömrük Komitəsi"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Faktla bağlı araşdırma aparılır."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "fraud",
+      "description": "Türkiyədən Azərbaycana “kartof” yükü adı altında gizlədilmiş külli miqdarda dərman vasitələrinin qaçaqmalçılıq yolu ilə gətirilməsi və yük məlumatlarında uyğunsuzluqların olması.",
+      "persons_involved": [],
+      "organizations_involved": [],
+      "events_related": [
+        "Dərman qaçaqmalçılığı cəhdinin qarşısının alınması"
+      ],
+      "evidence_sentences": [
+        "Türkiyə Respublikasından Azərbaycana “kartof” yükü gətirən nəqliyyat vasitəsinin marşrutdan kənarlaşması, yük məlumatlarında uyğunsuzluqlar aşkar olunub",
+        "“kartof” yükünün içərisində gizlədilən və qaçaqmalçılar tərəfindən nəqliyyat vasitəsindən boşaldılmağa cəhd göstərilən karton qutular saxlanılıb"
+      ]
+    },
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Aşkar edilmiş qaçaqmalçılıq faktı ilə bağlı araşdırma aparılır və təqsirkarların məsuliyyətə cəlb ediləcəyi bildirilir.",
+      "persons_involved": [],
+      "organizations_involved": [],
+      "events_related": [
+        "Araşdırmanın başlanması"
+      ],
+      "evidence_sentences": [
+        "Faktla bağlı araşdırma aparılır.",
+        "bu əməlləri törədən şəxslər müvafiq məsuliyyətə cəlb ediləcəklər."
+      ]
+    }
+  ]
+}

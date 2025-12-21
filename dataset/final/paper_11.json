@@ -1,0 +1,81 @@
+{
+  "article_id": 11,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/bet-reqemsal-emek-platformalari-ile-bagli-yeni-beynelxalq-konvensiya-hazirlanir",
+  "title": "BƏT: Rəqəmsal əmək platformaları ilə bağlı yeni beynəlxalq konvensiya hazırlanır",
+  "entities": {
+    "persons": [
+      {
+        "name": "Yaşar Həmzəyev",
+        "position": "Beynəlxalq Əmək Təşkilatının (BƏT) Azərbaycan üzrə nümayəndəsi",
+        "role_in_story": "Rəqəmsal əmək platformaları ilə bağlı yeni konvensiya barədə məlumat verib",
+        "risk_types": [],
+        "evidence_sentences": [
+          "xəbər verir ki, bunu Beynəlxalq Əmək Təşkilatının (BƏT) Azərbaycan üzrə nümayəndəsi Yaşar Həmzəyev Bakıda keçirilən \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Beynəlxalq Əmək Təşkilatı (BƏT)",
+        "org_type": "beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "BƏT-in tədqiqatlarına əsasən, bu sahədə çalışanların böyük əksəriyyəti özünüməşğul və ya qeyri-formal məşğulluq statusunda fəaliyyət göstərir"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Yaşar Həmzəyev Bakıda keçirilən \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib."
+        ]
+      },
+      {
+        "name": "Cenevrə",
+        "country": "İsveçrə",
+        "evidence_sentences": [
+          "Gələn ilin iyun ayında Cenevrədə (İsveçrə) keçiriləcək Beynəlxalq Əmək Konfransında yeni beynəlxalq əmək konvensiyasının qəbul edilməsi planlaşdırılır"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "konfrans",
+      "description": "Sənaye Təhlükəsizliyi Zirvəsi 2025",
+      "date": "2025",
+      "location": "Bakı",
+      "participants_persons": [
+        "Yaşar Həmzəyev"
+      ],
+      "participants_organizations": [
+        "Beynəlxalq Əmək Təşkilatı (BƏT)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Yaşar Həmzəyev Bakıda keçirilən \"Sənaye Təhlükəsizliyi Zirvəsi 2025\" tədbirində bildirib."
+      ]
+    },
+    {
+      "event_type": "beynəlxalq konvensiya qəbulu",
+      "description": "Rəqəmsal əmək platformaları ilə bağlı yeni beynəlxalq əmək konvensiyasının qəbul edilməsi",
+      "date": "gələn ilin iyun ayı",
+      "location": "Cenevrə",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Beynəlxalq Əmək Təşkilatı (BƏT)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Gələn ilin iyun ayında Cenevrədə (İsveçrə) keçiriləcək Beynəlxalq Əmək Konfransında yeni beynəlxalq əmək konvensiyasının qəbul edilməsi planlaşdırılır"
+      ]
+    }
+  ],
+  "risks": []
+}

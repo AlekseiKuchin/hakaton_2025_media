@@ -1,0 +1,121 @@
+{
+  "article_id": 18,
+  "language": "az",
+  "source": "az.trend.az",
+  "category": "policy",
+  "url": "https://az.trend.az/azerbaijan/politics/4128568.html",
+  "title": "Azərbaycan-Slovakiya əlaqələrinin inkişafı yeni mərhələyə qədəm qoyub - Xanlar Fətiyev",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Azərbaycan Respublikasının Prezidenti",
+        "role_in_story": "Slovakiyaya rəsmi səfər edən dövlət başçısı",
+        "risk_types": []
+      },
+      {
+        "name": "Peter Pelleqrini",
+        "position": "Slovakiya Prezidenti",
+        "role_in_story": "Azərbaycan Prezidentini qəbul edən Slovakiya dövlət başçısı",
+        "risk_types": []
+      },
+      {
+        "name": "Robert Fitso",
+        "position": "Slovakiyanın Baş naziri",
+        "role_in_story": "Azərbaycana səfər edən və strateji tərəfdaşlıq sənədini imzalayan rəsmi şəxs",
+        "risk_types": []
+      },
+      {
+        "name": "Xanlar Fətiyev",
+        "position": null,
+        "role_in_story": "Məqalənin müəllifi",
+        "risk_types": []
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Avropa İttifaqı",
+        "org_type": "beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": []
+      },
+      {
+        "name": "Slovakiya şirkətləri",
+        "org_type": "özəl sektor",
+        "country": "Slovakiya",
+        "risk_types": []
+      }
+    ],
+    "locations": [
+      {
+        "name": "Slovakiya",
+        "country": "Slovakiya"
+      },
+      {
+        "name": "Bratislava",
+        "country": "Slovakiya"
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan"
+      },
+      {
+        "name": "Bakı",
+        "country": "Azərbaycan"
+      },
+      {
+        "name": "Qarabağ",
+        "country": "Azərbaycan"
+      },
+      {
+        "name": "Şərqi Zəngəzur",
+        "country": "Azərbaycan"
+      },
+      {
+        "name": "Ağdam rayonu",
+        "country": "Azərbaycan"
+      },
+      {
+        "name": "Baş Qərvənd kəndi",
+        "country": "Azərbaycan"
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "rəsmi_səfər",
+      "description": "Prezident İlham Əliyevin Slovakiya Respublikasına ilk rəsmi səfəri",
+      "date": "8-9 dekabr",
+      "location": "Slovakiya, Bratislava",
+      "participants_persons": [
+        "İlham Əliyev",
+        "Peter Pelleqrini"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": []
+    },
+    {
+      "event_type": "saziş_imzalanması",
+      "description": "Azərbaycan və Slovakiya arasında strateji tərəfdaşlığın yaradılması haqqında Birgə Bəyannamənin imzalanması",
+      "date": "ötən ilin may ayı",
+      "location": "Azərbaycan",
+      "participants_persons": [
+        "Robert Fitso"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": []
+    },
+    {
+      "event_type": "bərpa_layihəsi",
+      "description": "Slovakiya şirkətlərinin Ağdam rayonunun Baş Qərvənd kəndinin 'ağıllı kənd' konsepsiyası əsasında yenidən qurulmasında iştirakı",
+      "date": null,
+      "location": "Ağdam rayonu, Baş Qərvənd kəndi",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Slovakiya şirkətləri"
+      ],
+      "related_risk_types": []
+    }
+  ],
+  "risks": []
+}

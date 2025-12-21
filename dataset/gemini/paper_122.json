@@ -1,0 +1,180 @@
+{
+  "article_id": 122,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251204053020603-Sumqayitda-12-min-manatliq-deleduzluq-edilib",
+  "title": "Sumqayıtda 12 min manatlıq dələduzluq edilib",
+  "entities": {
+    "persons": [
+      {
+        "name": "T.Allahyarov",
+        "position": null,
+        "role_in_story": "Dələduzluqda şübhəli bilinən şəxs",
+        "risk_types": [
+          "fraud",
+          "criminal_ties",
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Polis əməkdaşları tərəfindən keçirilən tədbirlərlə əməlləri törətməkdə şübhəli bilinən, əvvəllər də dələduzluğa görə məhkum olunmuş 40 yaşlı T.Allahyarov və 49 yaşlı A.Allahyarov müəyyən olunaraq saxlanılıblar."
+        ]
+      },
+      {
+        "name": "A.Allahyarov",
+        "position": null,
+        "role_in_story": "Dələduzluqda şübhəli bilinən şəxs",
+        "risk_types": [
+          "fraud",
+          "criminal_ties",
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Polis əməkdaşları tərəfindən keçirilən tədbirlərlə əməlləri törətməkdə şübhəli bilinən, əvvəllər də dələduzluğa görə məhkum olunmuş 40 yaşlı T.Allahyarov və 49 yaşlı A.Allahyarov müəyyən olunaraq saxlanılıblar."
+        ]
+      },
+      {
+        "name": "M.Əliyev",
+        "position": null,
+        "role_in_story": "Bank kartından oğurluqda şübhəli bilinən şəxs",
+        "risk_types": [
+          "fraud",
+          "legal_proceedings"
+        ],
+        "evidence_sentences": [
+          "Şəhər ərazisində keçirilən digər tədbir nəticəsində isə vətəndaşın bank kartında olan pul vəsaitini ələ keçirməkdə şübhəli bilinən 41 yaşlı M.Əliyev də saxlanılıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "DİN",
+        "org_type": "Dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.azDİN-ə istinadən xəbər verir ki..."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Sumqayıt",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Sumqayıt şəhərində dələduzluq faktları qeydə alınıb."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "Dələduzluq",
+      "description": "Vətəndaşların mebel alqı-satqısı və işə düzəltmək vədi ilə aldadılaraq 12 000 manat vəsaitinin ələ keçirilməsi.",
+      "date": null,
+      "location": "Sumqayıt",
+      "participants_persons": [
+        "T.Allahyarov",
+        "A.Allahyarov"
+      ],
+      "participants_organizations": [],
+      "related_risk_types": [
+        "fraud"
+      ],
+      "evidence_sentences": [
+        "zərərçəkənlərdən birinin “mebel alqı-satqısı” adı altında, digərinin isə “işə düzəltmək” vədi ilə aldadılaraq ümumilikdə 12 000 pul vəsaitinin ələ keçirilməsi ilə bağlı polisə müraciətlər daxil olub."
+      ]
+    },
+    {
+      "event_type": "Həbs",
+      "description": "Dələduzluqda şübhəli bilinən T.Allahyarov və A.Allahyarovun saxlanılması.",
+      "date": null,
+      "location": "Sumqayıt",
+      "participants_persons": [
+        "T.Allahyarov",
+        "A.Allahyarov"
+      ],
+      "participants_organizations": [
+        "Polis"
+      ],
+      "related_risk_types": [
+        "legal_proceedings"
+      ],
+      "evidence_sentences": [
+        "Polis əməkdaşları tərəfindən keçirilən tədbirlərlə əməlləri törətməkdə şübhəli bilinən... T.Allahyarov və... A.Allahyarov müəyyən olunaraq saxlanılıblar."
+      ]
+    },
+    {
+      "event_type": "Həbs",
+      "description": "Bank kartından pul oğurlamaqda şübhəli bilinən M.Əliyevin saxlanılması.",
+      "date": null,
+      "location": "Sumqayıt",
+      "participants_persons": [
+        "M.Əliyev"
+      ],
+      "participants_organizations": [
+        "Polis"
+      ],
+      "related_risk_types": [
+        "legal_proceedings",
+        "fraud"
+      ],
+      "evidence_sentences": [
+        "Şəhər ərazisində keçirilən digər tədbir nəticəsində isə vətəndaşın bank kartında olan pul vəsaitini ələ keçirməkdə şübhəli bilinən 41 yaşlı M.Əliyev də saxlanılıb."
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk_type": "fraud",
+      "description": "Mebel alqı-satqısı və işə düzəltmək adı ilə vətəndaşların aldadılması, həmçinin bank kartından pul oğurlanması.",
+      "persons_involved": [
+        "T.Allahyarov",
+        "A.Allahyarov",
+        "M.Əliyev"
+      ],
+      "organizations_involved": [],
+      "events_related": [
+        "Dələduzluq",
+        "Həbs"
+      ],
+      "evidence_sentences": [
+        "zərərçəkənlərdən birinin “mebel alqı-satqısı” adı altında, digərinin isə “işə düzəltmək” vədi ilə aldadılaraq ümumilikdə 12 000 pul vəsaitinin ələ keçirilməsi",
+        "vətəndaşın bank kartında olan pul vəsaitini ələ keçirməkdə şübhəli bilinən"
+      ]
+    },
+    {
+      "risk_type": "criminal_ties",
+      "description": "Şübhəli şəxslərin əvvəllər də dələduzluğa görə məhkum olunmuş olması.",
+      "persons_involved": [
+        "T.Allahyarov",
+        "A.Allahyarov"
+      ],
+      "organizations_involved": [],
+      "events_related": [
+        "Həbs"
+      ],
+      "evidence_sentences": [
+        "əvvəllər də dələduzluğa görə məhkum olunmuş 40 yaşlı T.Allahyarov və 49 yaşlı A.Allahyarov"
+      ]
+    },
+    {
+      "risk_type": "legal_proceedings",
+      "description": "Şübhəli şəxslərin polis tərəfindən saxlanılması və faktlar üzrə araşdırmaların aparılması.",
+      "persons_involved": [
+        "T.Allahyarov",
+        "A.Allahyarov",
+        "M.Əliyev"
+      ],
+      "organizations_involved": [],
+      "events_related": [
+        "Həbs"
+      ],
+      "evidence_sentences": [
+        "müəyyən olunaraq saxlanılıblar",
+        "M.Əliyev də saxlanılıb",
+        "Faktlar üzrə araşdırmalar aparılır"
+      ]
+    }
+  ]
+}

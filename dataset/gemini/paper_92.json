@@ -1,0 +1,69 @@
+{
+  "article_id": 92,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251209022822565-Yash-heddine-gore-dovlet-qulluguna-xitam-verilenlere-birdefelik-haqq-odenilecek",
+  "title": "Yaş həddinə görə dövlət qulluğuna xitam verilənlərə birdəfəlik haqq ödəniləcək",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "Milli Məclis",
+        "org_type": "Dövlət orqanı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış..."
+        ]
+      },
+      {
+        "name": "Hüquq siyasəti və dövlət quruculuğu komitəsi",
+        "org_type": "Komitə",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış..."
+        ]
+      },
+      {
+        "name": "Mədəniyyət komitəsi",
+        "org_type": "Komitə",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış..."
+        ]
+      },
+      {
+        "name": "APA",
+        "org_type": "Media agentliyi",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az-ınAPA-ya istinadən xəbərinə görə..."
+        ]
+      }
+    ],
+    "locations": []
+  },
+  "events": [
+    {
+      "event_type": "Qanunvericilik müzakirəsi",
+      "description": "Milli Məclisin komitələrinin birgə iclasında “Dövlət qulluğu haqqında” qanuna təklif edilən dəyişikliklərin müzakirəsi.",
+      "date": "5 dekabr",
+      "location": "Milli Məclis",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Milli Məclis",
+        "Hüquq siyasəti və dövlət quruculuğu komitəsi",
+        "Mədəniyyət komitəsi"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "bu, Milli Məclisin Hüquq siyasəti və dövlət quruculuğu və Mədəniyyət komitələrinin 5 dekabr tarixli birgə iclasında müzakirəyə çıxarılmış “Dövlət qulluğu haqqında” qanuna təklif edilən dəyişiklikdə əksini tapıb."
+      ]
+    }
+  ],
+  "risks": []
+}

@@ -1,0 +1,90 @@
+{
+  "article_id": 9,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/azerbaycan-italiya-sirketi-ile-emekdasligin-prioritet-istiqametlerini-muzakire-edib",
+  "title": "Azərbaycan İtaliya şirkəti ilə əməkdaşlığın prioritet istiqamətlərini müzakirə edib",
+  "entities": {
+    "persons": [
+      {
+        "name": "Mikayıl Cabbarov",
+        "position": "İqtisadiyyat naziri",
+        "role_in_story": "İtaliyanın \"Saipem S.p.A.\" şirkətinin rəhbəri ilə görüş keçirən Azərbaycan rəsmisi",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İqtisadiyyat naziri Mikayıl Cabbarov İtaliyanın \"Saipem S.p.A.\" şirkətinin baş icraçı direktoru və baş meneceri cənab Alessandro Puliti ilə görüşüb.",
+          "xəbər verir ki, bunu nazir \"X\" sosial şəbəkəsindəki hesabında bildirib."
+        ]
+      },
+      {
+        "name": "Alessandro Puliti",
+        "position": "İtaliyanın \"Saipem S.p.A.\" şirkətinin baş icraçı direktoru və baş meneceri",
+        "role_in_story": "Azərbaycan iqtisadiyyat naziri ilə əməkdaşlıq mövzularını müzakirə edən İtaliya şirkətinin rəhbəri",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İqtisadiyyat naziri Mikayıl Cabbarov İtaliyanın \"Saipem S.p.A.\" şirkətinin baş icraçı direktoru və baş meneceri cənab Alessandro Puliti ilə görüşüb.",
+          "İtaliyanın \"Saipem S.p.A.\" şirkətinin baş icraçı direktoru və baş meneceri cənab Alessandro Puliti ilə görüşdə şirkətlə əməkdaşlığın prioritet istiqamətləri,,və yaşıl keçid sahələrində həyata keçirilən layihələr, birgə fəaliyyətin şaxələndirilməsi…"
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Saipem S.p.A.",
+        "org_type": "şirkət",
+        "country": "İtaliya",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İqtisadiyyat naziri Mikayıl Cabbarov İtaliyanın \"Saipem S.p.A.\" şirkətinin baş icraçı direktoru və baş meneceri cənab Alessandro Puliti ilə görüşüb.",
+          "İtaliyanın \"Saipem S.p.A.\" şirkətinin baş icraçı direktoru və baş meneceri cənab Alessandro Puliti ilə görüşdə şirkətlə əməkdaşlığın prioritet istiqamətləri,,və yaşıl keçid sahələrində həyata keçirilən layihələr, birgə fəaliyyətin şaxələndirilməsi…"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycan İtaliya şirkəti ilə əməkdaşlığın prioritet istiqamətlərini müzakirə edib"
+        ]
+      },
+      {
+        "name": "İtaliya",
+        "country": "İtaliya",
+        "evidence_sentences": [
+          "İqtisadiyyat naziri Mikayıl Cabbarov İtaliyanın \"Saipem S.p.A.\" şirkətinin baş icraçı direktoru və baş meneceri cənab Alessandro Puliti ilə görüşüb.",
+          "İtaliyanın \"Saipem S.p.A.\" şirkətinin baş icraçı direktoru və baş meneceri cənab Alessandro Puliti ilə görüşdə şirkətlə əməkdaşlığın prioritet istiqamətləri,,və yaşıl keçid sahələrində həyata keçirilən layihələr, birgə fəaliyyətin şaxələndirilməsi…"
+        ]
+      },
+      {
+        "name": "Region",
+        "country": null,
+        "evidence_sentences": [
+          "Regionda bərpaolunan enerji potensialının reallaşdırılmasının və mövcud resurslardan səmərəli şəkildə faydalanmağın əhəmiyyətini vurğuladıq\", - deyə o qeyd edib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "görüş",
+      "description": "İqtisadiyyat naziri Mikayıl Cabbarov ilə İtaliyanın \"Saipem S.p.A.\" şirkətinin baş icraçı direktoru və baş meneceri Alessandro Puliti arasında əməkdaşlığın prioritet istiqamətləri, enerji, infrastruktur və yaşıl keçid sahələrində layihələr barədə müzakirə görüşü keçirilib.",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "Mikayıl Cabbarov",
+        "Alessandro Puliti"
+      ],
+      "participants_organizations": [
+        "Saipem S.p.A."
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "İqtisadiyyat naziri Mikayıl Cabbarov İtaliyanın \"Saipem S.p.A.\" şirkətinin baş icraçı direktoru və baş meneceri cənab Alessandro Puliti ilə görüşüb.",
+        "\"Şirkətlə əməkdaşlığın prioritet istiqamətləri, enerji, infrastruktur və \"yaşıl keçid\" sahələrində həyata keçirilən layihələr, birgə fəaliyyətin şaxələndirilməsi imkanları barədə fikirlərimizi bölüşdük.",
+        "Regionda bərpaolunan enerji potensialının reallaşdırılmasının və mövcud resurslardan səmərəli şəkildə faydalanmağın əhəmiyyətini vurğuladıq\", - deyə o qeyd edib."
+      ]
+    }
+  ],
+  "risks": []
+}

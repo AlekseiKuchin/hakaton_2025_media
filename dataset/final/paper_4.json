@@ -1,0 +1,81 @@
+{
+  "article_id": 4,
+  "language": "az",
+  "source": "report.az",
+  "category": "business",
+  "url": "https://report.az/biznes-xeberleri/azerbaycan-ve-ieit-arasinda-emekdasliq-istiqametleri-muzakire-olunub",
+  "title": "Azərbaycan və OECD arasında əməkdaşlıq istiqamətləri müzakirə olunub",
+  "entities": {
+    "persons": [
+      {
+        "name": "Səməd Bəşirli",
+        "position": "nazir müavini",
+        "role_in_story": "İqtisadiyyat nazirinin müavini, görüşdə iştirakçı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İqtisadiyyat Nazirliyinə istinadən xəbər verir ki, müzakirələr nazir müavini Səməd Bəşirli ilə OECD-nin Qlobal Əlaqələr və Əməkdaşlıq Direktorluğunun Avrasiya İdarəsinin rəhbəri Vilyam Tompson arasındakı görüşdə aparılıb."
+        ]
+      },
+      {
+        "name": "Vilyam Tompson",
+        "position": "OECD-nin Qlobal Əlaqələr və Əməkdaşlıq Direktorluğunun Avrasiya İdarəsinin rəhbəri",
+        "role_in_story": "OECD təmsilçisi, görüşdə iştirakçı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İqtisadiyyat Nazirliyinə istinadən xəbər verir ki, müzakirələr nazir müavini Səməd Bəşirli ilə OECD-nin Qlobal Əlaqələr və Əməkdaşlıq Direktorluğunun Avrasiya İdarəsinin rəhbəri Vilyam Tompson arasındakı görüşdə aparılıb."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "İqtisadi Əməkdaşlıq və İnkişaf Təşkilatı (OECD)",
+        "org_type": "beynəlxalq təşkilat",
+        "country": null,
+        "risk_types": [],
+        "evidence_sentences": [
+          "Azərbaycanla İqtisadi Əməkdaşlıq və İnkişaf Təşkilatı (OECD) arasında gələcək əməkdaşlıq istiqamətləri müzakirə edilib."
+        ]
+      },
+      {
+        "name": "İqtisadiyyat Nazirliyi",
+        "org_type": "dövlət qurumu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "İqtisadiyyat Nazirliyinə istinadən xəbər verir ki, müzakirələr nazir müavini Səməd Bəşirli ilə OECD-nin Qlobal Əlaqələr və Əməkdaşlıq Direktorluğunun Avrasiya İdarəsinin rəhbəri Vilyam Tompson arasındakı görüşdə aparılıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Azərbaycanla İqtisadi Əməkdaşlıq və İnkişaf Təşkilatı (OECD) arasında gələcək əməkdaşlıq istiqamətləri müzakirə edilib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "görüş",
+      "description": "Azərbaycan və OECD arasında əməkdaşlıq istiqamətlərinin müzakirəsi",
+      "date": null,
+      "location": null,
+      "participants_persons": [
+        "Səməd Bəşirli",
+        "Vilyam Tompson"
+      ],
+      "participants_organizations": [
+        "İqtisadiyyat Nazirliyi",
+        "İqtisadi Əməkdaşlıq və İnkişaf Təşkilatı (OECD)"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "İqtisadiyyat Nazirliyinə istinadən xəbər verir ki, müzakirələr nazir müavini Səməd Bəşirli ilə OECD-nin Qlobal Əlaqələr və Əməkdaşlıq Direktorluğunun Avrasiya İdarəsinin rəhbəri Vilyam Tompson arasındakı görüşdə aparılıb.",
+        "Tərəflər Azərbaycan və OECD arasında gələcək əməkdaşlıq istiqamətlərini, korporativ idarəetmə, maliyyə, ticarət və digər sahələrdə tərəfdaşlıq imkanlarını müzakirə ediblər."
+      ]
+    }
+  ],
+  "risks": []
+}

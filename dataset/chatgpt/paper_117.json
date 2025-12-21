@@ -1,0 +1,167 @@
+{
+  "article_id": 117,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251205012744650-Novbeti-koch-karvani-Cebrayilin-Horovlu-kendine-chatib",
+  "title": "Növbəti köç karvanı Cəbrayılın Horovlu kəndinə çatıb",
+  "entities": {
+    "persons": [
+      {
+        "name": "İlham Əliyev",
+        "position": "Prezident",
+        "role_in_story": "Qayıdan sakinlərin hərtərəfli dövlət qayğısına görə təşəkkür etdikləri dövlət başçısı",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Doğma yurda qayıdan sakinlər hərtərəfli dövlət qayğısı ilə əhatə olunduqlarına görə Prezident İlham Əliyevə və Birinci vitse-prezident Mehriban xanım Əliyevaya təşəkkür ediblər."
+        ]
+      },
+      {
+        "name": "Mehriban xanım Əliyeva",
+        "position": "Birinci vitse-prezident",
+        "role_in_story": "Qayıdan sakinlərin dövlət qayğısına görə təşəkkür etdikləri Birinci vitse-prezident",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Doğma yurda qayıdan sakinlər hərtərəfli dövlət qayğısı ilə əhatə olunduqlarına görə Prezident İlham Əliyevə və Birinci vitse-prezident Mehriban xanım Əliyevaya təşəkkür ediblər."
+        ]
+      }
+    ],
+    "organizations": [
+      {
+        "name": "Azərbaycan Respublikası",
+        "org_type": "dövlət",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərinə Böyük Qayıdışa dair I Dövlət Proqramı”na əsasən Cəbrayıl rayonu Horovlu kəndinə növbəti köç prosesi gerçəkləşib, səhər saatlarında yola salınan ailələr doğma yurdlarına qovuşub."
+        ]
+      },
+      {
+        "name": "“Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərinə Böyük Qayıdışa dair I Dövlət Proqramı”",
+        "org_type": "dövlət proqramı",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "“Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərinə Böyük Qayıdışa dair I Dövlət Proqramı”na əsasən Cəbrayıl rayonu Horovlu kəndinə növbəti köç prosesi gerçəkləşib, səhər saatlarında yola salınan ailələr doğma yurdlarına qovuşub."
+        ]
+      },
+      {
+        "name": "Azərbaycan Ordusu",
+        "org_type": "ordu",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "Onlar, həmçinin torpaqlarımızı işğaldan qurtaran rəşadətli Azərbaycan Ordusuna, qəhrəman əsgər və zabitlərimizə minnətdarlıqlarını bildirib, bu yolda canlarından keçən şəhidlərimizə rəhmət, ailələrinə səbir diləyiblər."
+        ]
+      },
+      {
+        "name": "1news.az",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az Trend-ə istinadən xəbər verir ki,​ Cəbrayıl rayonu Horovlu kəndi bugün 18 ailə olmaqla 66 nəfərə qucaq açıb."
+        ]
+      },
+      {
+        "name": "Trend",
+        "org_type": "media",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "1news.az Trend-ə istinadən xəbər verir ki,​ Cəbrayıl rayonu Horovlu kəndi bugün 18 ailə olmaqla 66 nəfərə qucaq açıb."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Horovlu kəndi",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "“Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərinə Böyük Qayıdışa dair I Dövlət Proqramı”na əsasən Cəbrayıl rayonu Horovlu kəndinə növbəti köç prosesi gerçəkləşib, səhər saatlarında yola salınan ailələr doğma yurdlarına qovuşub."
+        ]
+      },
+      {
+        "name": "Cəbrayıl rayonu",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "“Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərinə Böyük Qayıdışa dair I Dövlət Proqramı”na əsasən Cəbrayıl rayonu Horovlu kəndinə növbəti köç prosesi gerçəkləşib, səhər saatlarında yola salınan ailələr doğma yurdlarına qovuşub."
+        ]
+      },
+      {
+        "name": "Bayraq meydanı",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Eyni zamanda, Bayraq meydanından bazar kompleksinə qədər gəzinti yolları salınıb."
+        ]
+      },
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Onlar, həmçinin torpaqlarımızı işğaldan qurtaran rəşadətli Azərbaycan Ordusuna, qəhrəman əsgər və zabitlərimizə minnətdarlıqlarını bildirib, bu yolda canlarından keçən şəhidlərimizə rəhmət, ailələrinə səbir diləyiblər."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "köçürülmə",
+      "description": "“Böyük Qayıdışa dair I Dövlət Proqramı” çərçivəsində 18 ailədən ibarət 66 nəfərin Cəbrayıl rayonunun Horovlu kəndinə növbəti köçü və doğma yurda qayıdışı həyata keçirilib.",
+      "date": "2025-12-05",
+      "location": "Cəbrayıl rayonu Horovlu kəndi",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Respublikası",
+        "“Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərinə Böyük Qayıdışa dair I Dövlət Proqramı”"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "“Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərinə Böyük Qayıdışa dair I Dövlət Proqramı”na əsasən Cəbrayıl rayonu Horovlu kəndinə növbəti köç prosesi gerçəkləşib, səhər saatlarında yola salınan ailələr doğma yurdlarına qovuşub.",
+        "1news.az Trend-ə istinadən xəbər verir ki,​ Cəbrayıl rayonu Horovlu kəndi bugün 18 ailə olmaqla 66 nəfərə qucaq açıb.",
+        "Ailələr yenidən qurulan kəndə sevinc göz yaşları ilə qədəm qoyub və öz doğma yurduna qovuşaraq yaradılan gözəlliyi seyr ediblər."
+      ]
+    },
+    {
+      "event_type": "yenidənqurma və tikinti",
+      "description": "Horovlu kəndində genişmiqyaslı yenidənqurma aparılaraq fərdi evlər, məktəb, uşaq bağçası, inzibati bina, bazar kompleksi, iaşə obyektləri, tibb məntəqəsi, idman-sağlamlıq mərkəzi, park kompleksi, kəhrizlər və kommunikasiya infrastrukturu tikilib və bərpa edilib.",
+      "date": null,
+      "location": "Cəbrayıl rayonu Horovlu kəndi",
+      "participants_persons": [],
+      "participants_organizations": [
+        "Azərbaycan Respublikası"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Qeyd edək ki, kəndin ümumi sahəsi 248 hektardır.",
+        "Birinci mərhələdə 94 hektar ərazidə 334 fərdi ev inşa edilib.",
+        "Evlər 2, 3, 4, 5 otaqlıdır və müasir kommunikasiya şəbəkəsi –su, işıq, qaz, Günəş panelləri, yüksəksürətli internetlə təmin olunub.",
+        "Kənddaxili yollara asfalt döşənib.",
+        "624 şagird yerlik məktəb binasının, 220 yerlik körpələr evi-uşaq bağçasının, ikimərtəbəli inzibati binanın, bazar kompleksinin, çoxfunksiyalı iaşə obyektlərinin, tibb məntəqəsinin və idman-sağlamlıq mərkəzinin tikintisi həyata keçirilib.",
+        "Kənddə tarixən istifadə olunmuş, işğal dövründə dağıdılmış “Əsgər”, “Şığı”, “Orta”, “Gülqasım” və “Xəlifə” kəhrizləri bərpa edilib.",
+        "Horovlu kəndində 4,4 hektar ərazidə park kompleksi də inşa olunub.",
+        "Eyni zamanda, Bayraq meydanından bazar kompleksinə qədər gəzinti yolları salınıb.",
+        "3,1 hektar yaşıllıq ərazisində zeytun, çinar və Eldar şamı ağacları əkilib."
+      ]
+    },
+    {
+      "event_type": "ictimai reaksiya",
+      "description": "Doğma yurda qayıdan sakinlər dövlət qayğısına görə Prezident İlham Əliyevə, Birinci vitse-prezident Mehriban Əliyevaya və Azərbaycan Ordusuna təşəkkür və minnətdarlıq ifadə ediblər.",
+      "date": null,
+      "location": "Cəbrayıl rayonu Horovlu kəndi",
+      "participants_persons": [
+        "İlham Əliyev",
+        "Mehriban xanım Əliyeva"
+      ],
+      "participants_organizations": [
+        "Azərbaycan Ordusu"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "Doğma yurda qayıdan sakinlər hərtərəfli dövlət qayğısı ilə əhatə olunduqlarına görə Prezident İlham Əliyevə və Birinci vitse-prezident Mehriban xanım Əliyevaya təşəkkür ediblər.",
+        "Onlar, həmçinin torpaqlarımızı işğaldan qurtaran rəşadətli Azərbaycan Ordusuna, qəhrəman əsgər və zabitlərimizə minnətdarlıqlarını bildirib, bu yolda canlarından keçən şəhidlərimizə rəhmət, ailələrinə səbir diləyiblər."
+      ]
+    }
+  ],
+  "risks": []
+}

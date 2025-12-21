@@ -1,0 +1,53 @@
+{
+  "article_id": 86,
+  "language": "az",
+  "source": "1news.az",
+  "category": "incidents",
+  "url": "https://1news.az/az/news/20251210114434443-ABB-bu-defe-sehiyye-sektorunu-arashdirdi",
+  "title": "ABB bu dəfə səhiyyə sektorunu araşdırdı!",
+  "entities": {
+    "persons": [],
+    "organizations": [
+      {
+        "name": "ABB",
+        "org_type": "bank",
+        "country": "Azərbaycan",
+        "risk_types": [],
+        "evidence_sentences": [
+          "ABB daha bir araşdırma-hesabatını ictimaiyyətlə bölüşüb.",
+          "Azərbaycanda bu təcrübəni ilk dəfə məhz ABB tətbiq edib.",
+          "ABB-nin müasir, faydalı və universal məhsul və xidmətləri barədə məlumatları Bankın filial və şöbələrindən əldə etmək olar."
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "name": "Azərbaycan",
+        "country": "Azərbaycan",
+        "evidence_sentences": [
+          "Bu baxımdan Azərbaycanın səhiyyə sektorundakı vəziyyətin təhlili də çox aktualdır.",
+          "Azərbaycanda bu təcrübəni ilk dəfə məhz ABB tətbiq edib."
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_type": "hesabat nəşri",
+      "description": "ABB səhiyyə sektoruna həsr olunmuş yeni araşdırma-hesabat hazırlayıb və ictimaiyyətə təqdim edib",
+      "date": null,
+      "location": "Azərbaycan",
+      "participants_persons": [],
+      "participants_organizations": [
+        "ABB"
+      ],
+      "related_risk_types": [],
+      "evidence_sentences": [
+        "ABB daha bir araşdırma-hesabatını ictimaiyyətlə bölüşüb.",
+        "Bankın hazırladığı yeni hesabat səhiyyə sektoruna həsr edilib.",
+        "ABB-nin təqdim etdiyi hesabatda ölkəmizin demoqrafik göstəriciləri, səhiyyə xərcləri, insanların ömür müddəti, xəstəliklərdən ölüm səbəbləri, xəstə vətəndaşların sayı, müalicə-profilaktika xidmətləri və s. ilə bağlı detallı məlumatlar, sektorda aparılan islahatları dəstəkləyən təkliflər var."
+      ]
+    }
+  ],
+  "risks": []
+}
