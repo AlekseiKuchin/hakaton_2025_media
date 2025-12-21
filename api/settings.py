@@ -19,7 +19,7 @@ class Settings(BaseSettings):
 
     model_backend: str = "hf"
     model_path: str = "gqpbar/az-ner-xlm-roberta"
-    model_load_timeout_seconds: int = 600
+    model_load_timeout_seconds: int = 12000
 
 
 def get_settings() -> Settings:
