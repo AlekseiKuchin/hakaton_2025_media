@@ -7,7 +7,6 @@ requires-python = ">=3.13"
 dependencies = [
     "bs4>=0.0.2",
     "fastapi>=0.115.6",
-    "datasets>=4.0.0",
     "huggingface-hub>=0.27.1",
     "numpy>=2.2.0",
     "openai>=1.54.3",
@@ -15,12 +14,18 @@ dependencies = [
     "pydantic-settings>=2.7.1",
     "python-dotenv>=1.0.1",
     "requests>=2.32.5",
-    "seqeval>=1.2.2",
     "torch>=2.6.0",
     "tqdm>=4.66.5",
     "transformers>=4.48.0",
     "types-requests>=2.32.4.20250913",
     "uvicorn>=0.34.0",
+]
+
+[project.optional-dependencies]
+# Dependencies required only for training/evaluating the NER model locally.
+train = [
+    "datasets>=4.0.0",
+    "seqeval>=1.2.2",
 ]
 
 [tool.mypy]

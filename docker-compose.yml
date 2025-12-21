@@ -2,7 +2,7 @@ services:
   db:
     image: postgres:16.11-alpine3.23
     ports:
-      - "5432:5432"
+      - "55432:5432"
     container_name: psql_db
     volumes:
       - ./pgdata:/var/lib/postgresql/data/pgdata
