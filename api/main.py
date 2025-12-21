@@ -1,5 +1,4 @@
 import logging
-import threading
 from datetime import datetime
 from typing import Optional
 
@@ -29,40 +28,18 @@ def create_app() -> FastAPI:
         app.state.db_pool = pool
         with get_conn(pool) as conn:
             ensure_schema(conn)
-        print(
-            f"[startup] NER model loading: backend={settings.model_backend} path={settings.model_path} "
-            f"timeout={settings.model_load_timeout_seconds}s",
-            flush=True,
+        # Load model once at startup and wait as long as needed.
+        logger.info(
+            "Loading NER model (backend=%s, path=%s)...",
+            settings.model_backend,
+            settings.model_path,
         )
-        exc_holder: list[BaseException] = []
-
-        def _load() -> None:
-            try:
-                logger.info(
-                    "Loading NER model (backend=%s, path=%s)...",
-                    settings.model_backend,
-                    settings.model_path,
-                )
-                load_model_or_raise(
-                    backend=settings.model_backend,
-                    model_path=settings.model_path,
-                )
-                logger.info("NER model loaded successfully.")
-                print("[startup] NER model loaded successfully.", flush=True)
-            except BaseException as exc:  # noqa: BLE001
-                exc_holder.append(exc)
-
-        t = threading.Thread(target=_load, daemon=True)
-        t.start()
-        t.join(timeout=settings.model_load_timeout_seconds)
-        if t.is_alive():
-            raise RuntimeError(
-                f"NER model loading timed out after {settings.model_load_timeout_seconds}s "
-                f"(backend={settings.model_backend}, path={settings.model_path})."
-            )
-        if exc_holder:
-            print(f"[startup] NER model load failed: {exc_holder[0]!r}", flush=True)
-            raise exc_holder[0]
+        logger.info(
+            f"[startup] NER model loading: backend={settings.model_backend} path={settings.model_path}",
+        )
+        load_model_or_raise(backend=settings.model_backend, model_path=settings.model_path)
+        logger.info("NER model loaded successfully.")
+        logger.info("[startup] NER model loaded successfully.")
 
     @app.on_event("shutdown")
     def _shutdown() -> None:
