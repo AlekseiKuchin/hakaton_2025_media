@@ -4,6 +4,7 @@ from pathlib import Path
 from typing import Dict, List, Tuple
 
 import numpy as np
+import torch
 from datasets import Dataset, DatasetDict
 from seqeval.metrics import classification_report, f1_score, precision_score, recall_score
 from transformers import (
@@ -144,6 +145,9 @@ def train_model(data_dir: Path, output_dir: Path, model_name="xlm-roberta-base")
     """Обучение NER модели."""
     print(f"Начинаем обучение модели {model_name}")
 
+    use_cuda = torch.cuda.is_available()
+    device_name = torch.cuda.get_device_name(0) if use_cuda else "CPU"
+
     # Подготовка данных
     print("\n📊 Подготовка датасета...")
     dataset, tag_list, tag2id, id2tag = prepare_dataset(data_dir)
@@ -177,8 +181,8 @@ def train_model(data_dir: Path, output_dir: Path, model_name="xlm-roberta-base")
         eval_strategy="epoch",
         save_strategy="epoch",
         learning_rate=2e-5,
-        per_device_train_batch_size=4,  # Уменьшено с 16 до 4
-        per_device_eval_batch_size=8,    # Уменьшено с 16 до 8
+        per_device_train_batch_size=8 if use_cuda else 4,
+        per_device_eval_batch_size=16 if use_cuda else 8,
         num_train_epochs=10,
         weight_decay=0.01,
         save_total_limit=2,
@@ -189,7 +193,8 @@ def train_model(data_dir: Path, output_dir: Path, model_name="xlm-roberta-base")
         logging_dir=str(output_dir / "logs"),
         logging_steps=10,
         report_to=["none"],
-        use_cpu=True,  # Используем CPU для стабильности
+        use_cpu=not use_cuda,
+        fp16=use_cuda,
     )
 
     data_collator = DataCollatorForTokenClassification(tokenizer)
