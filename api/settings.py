@@ -17,12 +17,9 @@ class Settings(BaseSettings):
     api_host: str = "0.0.0.0"
     api_port: int = 8000
 
-    # NER inference (optional)
-    # - disabled: always return 503 for NER
-    # - mock: return empty entities
-    # - hf: try to load HuggingFace pipeline from model_path
-    model_backend: str = "disabled"
-    model_path: str = "models/xlm-roberta-ner/checkpoint-582"
+    model_backend: str = "hf"
+    model_path: str = "gqpbar/az-ner-xlm-roberta"
+    model_load_timeout_seconds: int = 600
 
 
 def get_settings() -> Settings:

@@ -4,7 +4,7 @@
 
 В репозитории добавлен REST API, который:
 - принимает новый текст и (опционально) сохраняет его в Postgres;
-- извлекает сущности (PER/ORG/LOC) через NER backend (пока можно в режиме `mock`);
+- извлекает сущности (PER/ORG/LOC) через HuggingFace NER модель;
 - ищет статьи по тексту и/или по сущностям.
 
 #### Запуск через Docker Compose
@@ -52,11 +52,11 @@ curl "http://localhost:8000/v1/news/search?q=bank&limit=5"
 
 #### Включение реальной NER модели
 
-По умолчанию в Docker стоит `MODEL_BACKEND=mock` (возвращает пустые сущности).
-Чтобы включить HuggingFace inference, нужно:
-- поставить зависимости `transformers` + `torch`;
-- положить модель в путь `MODEL_PATH`;
-- выставить `MODEL_BACKEND=hf`.
+По умолчанию API использует HuggingFace модель:
+- `MODEL_BACKEND=hf`
+- `MODEL_PATH=gqpbar/az-ner-xlm-roberta`
+
+Модель публичная, поэтому токен не нужен. При старте API **скачает и загрузит** модель; если не получится — сервис не поднимется.
 
 
 ### Быстрый запуск:

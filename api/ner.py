@@ -39,29 +39,7 @@ def extract_entities(
     backend: str,
     model_path: str,
 ) -> list[ExtractedEntity]:
-    backend = (backend or "disabled").strip().lower()
-
-    if backend == "mock":
-        return []
-
-    if backend == "disabled":
-        raise NerError(
-            "NER backend is disabled. Set MODEL_BACKEND=hf and provide MODEL_PATH (and install transformers/torch) to enable."
-        )
-
-    if backend != "hf":
-        raise NerError(f"Unknown MODEL_BACKEND={backend!r}. Use one of: disabled, mock, hf.")
-
-    try:
-        from transformers import pipeline  # type: ignore
-    except Exception as exc:  # pragma: no cover
-        raise NerError(
-            f"transformers is not installed ({exc}). Install transformers/torch or set MODEL_BACKEND=mock."
-        ) from exc
-
-    # Lazy pipeline init (module-level cache without global mutable types)
-    # Note: simplest for prototype; can be replaced by explicit caching later.
-    ner = pipeline("ner", model=model_path, aggregation_strategy="simple")
+    ner = load_model_or_raise(backend=backend, model_path=model_path)
     raw: list[dict[str, Any]] = ner(text)
 
     out: list[ExtractedEntity] = []
@@ -82,4 +60,46 @@ def extract_entities(
             )
         )
     return out
+
+
+_CACHED_BACKEND: Optional[str] = None
+_CACHED_MODEL_PATH: Optional[str] = None
+_CACHED_PIPELINE: Any = None
+
+
+def load_model_or_raise(*, backend: str, model_path: str) -> Any:
+    """Load and cache HuggingFace NER pipeline (fail-fast if unavailable)."""
+    backend = (backend or "").strip().lower()
+    if backend != "hf":
+        raise NerError(f"Only MODEL_BACKEND='hf' is supported. Got {backend!r}.")
+
+    global _CACHED_BACKEND, _CACHED_MODEL_PATH, _CACHED_PIPELINE  # noqa: PLW0603
+    if _CACHED_PIPELINE is not None and _CACHED_BACKEND == backend and _CACHED_MODEL_PATH == model_path:
+        return _CACHED_PIPELINE
+
+    try:
+        from transformers import pipeline  # type: ignore
+    except Exception as exc:  # pragma: no cover
+        raise NerError(f"transformers is not installed: {exc}") from exc
+
+    try:
+        # Prefer snapshot_download for clearer errors and caching semantics.
+        try:
+            from huggingface_hub import snapshot_download  # type: ignore
+            from huggingface_hub.utils import logging as hf_logging  # type: ignore
+
+            hf_logging.set_verbosity_info()
+
+            local_path = snapshot_download(repo_id=model_path)
+            ner = pipeline("ner", model=local_path, aggregation_strategy="simple")
+        except Exception:
+            # Fallback: let transformers handle local paths / repo_id directly.
+            ner = pipeline("ner", model=model_path, aggregation_strategy="simple")
+    except Exception as exc:
+        raise NerError(f"Failed to load HF model {model_path!r}: {exc}") from exc
+
+    _CACHED_BACKEND = backend
+    _CACHED_MODEL_PATH = model_path
+    _CACHED_PIPELINE = ner
+    return ner
 

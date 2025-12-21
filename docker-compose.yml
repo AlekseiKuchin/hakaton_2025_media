@@ -23,18 +23,17 @@ services:
     container_name: media_api
     ports:
       - "8000:8000"
+    volumes:
+      - ./hf_cache:/root/.cache/huggingface
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-postgres}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
       POSTGRES_DB: ${POSTGRES_DB:-news}
       POSTGRES_HOST: db
       POSTGRES_PORT: 5432
-      # NER backend is optional:
-      # - disabled: 503 on /v1/process-text
-      # - mock: returns empty entities
-      # - hf: requires transformers/torch and a model at MODEL_PATH
-      MODEL_BACKEND: ${MODEL_BACKEND:-mock}
-      MODEL_PATH: ${MODEL_PATH:-models/xlm-roberta-ner/checkpoint-582}
+      MODEL_BACKEND: ${MODEL_BACKEND:-hf}
+      MODEL_PATH: ${MODEL_PATH:-gqpbar/az-ner-xlm-roberta}
+      MODEL_LOAD_TIMEOUT_SECONDS: ${MODEL_LOAD_TIMEOUT_SECONDS:-600}
     depends_on:
       db:
         condition: service_healthy
