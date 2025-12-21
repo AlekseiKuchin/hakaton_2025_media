@@ -22,7 +22,7 @@ services:
     build: .
     container_name: media_api
     ports:
-      - "8000:8000"
+      - "9000:8000"
     volumes:
       - ./hf_cache:/root/.cache/huggingface
     environment:
