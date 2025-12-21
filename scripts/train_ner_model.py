@@ -108,7 +108,14 @@ def tokenize_and_align_labels(examples, tokenizer, label_all_tokens=True):
 
 def compute_metrics(pred, id2tag):
     """Вычисление метрик для NER."""
-    predictions, labels = pred
+    if isinstance(pred, tuple) and len(pred) == 2:
+        predictions, labels = pred
+    else:
+        predictions = getattr(pred, "predictions", None)
+        labels = getattr(pred, "label_ids", None)
+        if predictions is None or labels is None:
+            raise ValueError("Unsupported prediction object format for compute_metrics()")
+
     predictions = np.argmax(predictions, axis=2)
 
     true_predictions = [
