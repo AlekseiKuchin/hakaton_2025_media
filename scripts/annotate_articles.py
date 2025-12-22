@@ -32,9 +32,20 @@ IMPORTANT CONSTRAINTS:
 
 2. JSON keys MUST be in English.
 
-3. All free-text values (descriptions, roles, sentences, country names, etc.) MUST be in Azerbaijani.
+3. ALL text values MUST be in Azerbaijani (NOT English):
+   - event_type (e.g., "sərəncamın imzalanması", NOT "strategy_approval")
+   - org_type (e.g., "dövlət orqanı", "nazirlik", NOT "government", "ministry")
+   - position (e.g., "Prezident", NOT "President")
+   - role_in_story (e.g., "sərəncam imzalayan", NOT "signer")
+   - description (all descriptions in Azerbaijani)
+   - country names (e.g., "Azərbaycan", NOT "Azerbaijan")
+   - location names
+   - evidence_sentences (in Azerbaijani)
+   - All other text fields
    - Do NOT translate the article text to another language.
    - Person and organization names keep their original spelling.
+   
+   EXCEPTION: Only "risk_type" field uses English fixed taxonomy values (see constraint 4).
 
 4. Risk taxonomy is FIXED. The field "risk_type" MUST be one of:
    - "corruption_bribery"
@@ -68,51 +79,51 @@ IMPORTANT CONSTRAINTS:
     "persons": [
       {
         "name": <string>,
-        "position": <string or null>,
-        "role_in_story": <string or null>,
+        "position": <string in Azerbaijani or null, e.g., "Prezident", "Nazir", NOT "President", "Minister">,
+        "role_in_story": <string in Azerbaijani or null, e.g., "sərəncam imzalayan", NOT "signer">,
         "risk_types": [<risk_type>],
-        "evidence_sentences": [<string>]
+        "evidence_sentences": [<string in Azerbaijani>]
       }
     ],
     "organizations": [
       {
         "name": <string>,
-        "org_type": <string or null>,
-        "country": <string or null>,
+        "org_type": <string in Azerbaijani or null, e.g., "dövlət orqanı", "nazirlik", "bank", NOT "government", "ministry">,
+        "country": <string in Azerbaijani or null, e.g., "Azərbaycan">,
         "risk_types": [<risk_type>],
-        "evidence_sentences": [<string>]
+        "evidence_sentences": [<string in Azerbaijani>]
       }
     ],
     "locations": [
       {
         "name": <string>,
-        "country": <string or null>,
-        "evidence_sentences": [<string>]
+        "country": <string in Azerbaijani or null, e.g., "Azərbaycan">,
+        "evidence_sentences": [<string in Azerbaijani>]
       }
     ]
   },
 
   "events": [
     {
-      "event_type": <string>,
-      "description": <string>,
+      "event_type": <string in Azerbaijani, e.g., "sərəncamın imzalanması", "məhkəmə qərarı", "investisiya razılaşması">,
+      "description": <string in Azerbaijani>,
       "date": <string or null>,
-      "location": <string or null>,
+      "location": <string in Azerbaijani or null>,
       "participants_persons": [<string>],
       "participants_organizations": [<string>],
       "related_risk_types": [<risk_type>],
-      "evidence_sentences": [<string>]
+      "evidence_sentences": [<string in Azerbaijani>]
     }
   ],
 
   "risks": [
     {
       "risk_type": <risk_type>,
-      "description": <string>,
+      "description": <string in Azerbaijani>,
       "persons_involved": [<string>],
       "organizations_involved": [<string>],
       "events_related": [<string>],
-      "evidence_sentences": [<string>]
+      "evidence_sentences": [<string in Azerbaijani>]
     }
   ]
 }

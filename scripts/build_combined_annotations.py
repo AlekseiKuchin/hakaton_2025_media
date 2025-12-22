@@ -29,6 +29,12 @@ def parse_args() -> argparse.Namespace:
         help="Корневой каталог датасета (по умолчанию dataset)",
     )
     parser.add_argument(
+        "--final-dir",
+        type=Path,
+        default=None,
+        help="Каталог с файлами paper_{id}.json (по умолчанию <dataset-dir>/final)",
+    )
+    parser.add_argument(
         "--ids-path",
         type=Path,
         default=DEFAULT_IDS_PATH,
@@ -167,7 +173,7 @@ def main() -> None:
     args = parse_args()
 
     dataset_dir = args.dataset_dir.resolve()
-    final_dir = dataset_dir / "final"
+    final_dir = args.final_dir or (dataset_dir / "final")
     logs_dir = dataset_dir / "logs"
     metrics_path = args.stats_path or (dataset_dir / "metrics" / "combined_annotations_stats.json")
     output_path = args.output or (final_dir / "all_annotations_by_url.json")

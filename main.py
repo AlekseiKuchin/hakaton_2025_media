@@ -6,7 +6,7 @@ if __name__ == "__main__":
         "user": "postgres",
         "password": "postgres",
         "host": "localhost",
-        "port": 5432,
+        "port": 5433,
     }
     
     # Для report.az
