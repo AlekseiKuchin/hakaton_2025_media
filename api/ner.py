@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 from dataclasses import dataclass
 from typing import Any, Optional
 
@@ -73,6 +74,8 @@ def load_model_or_raise(*, backend: str, model_path: str) -> Any:
     if backend != "hf":
         raise NerError(f"Only MODEL_BACKEND='hf' is supported. Got {backend!r}.")
 
+    os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
+
     global _CACHED_BACKEND, _CACHED_MODEL_PATH, _CACHED_PIPELINE  # noqa: PLW0603
     if _CACHED_PIPELINE is not None and _CACHED_BACKEND == backend and _CACHED_MODEL_PATH == model_path:
         return _CACHED_PIPELINE
@@ -102,4 +105,5 @@ def load_model_or_raise(*, backend: str, model_path: str) -> Any:
     _CACHED_MODEL_PATH = model_path
     _CACHED_PIPELINE = ner
     return ner
+
 

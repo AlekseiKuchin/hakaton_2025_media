@@ -33,7 +33,7 @@ services:
       POSTGRES_PORT: 5432
       MODEL_BACKEND: ${MODEL_BACKEND:-hf}
       MODEL_PATH: ${MODEL_PATH:-gqpbar/az-ner-xlm-roberta}
-      MODEL_LOAD_TIMEOUT_SECONDS: ${MODEL_LOAD_TIMEOUT_SECONDS:-600}
+      HF_HUB_DISABLE_XET: "1"
     depends_on:
       db:
         condition: service_healthy
